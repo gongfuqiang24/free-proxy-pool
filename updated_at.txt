@@ -1,8 +1,8 @@
-http_alive=390
-http_candidates=7194
-http_fast=86
-http_residential=322
-http_updated_at=2026-11-30T14:24:23Z
+http_alive=1350
+http_candidates=7698
+http_fast=422
+http_residential=1248
+http_updated_at=2026-12-01T06:07:33Z
 nodes_alive=3122
 nodes_candidates=7451
 nodes_residential=0
