@@ -1,2 +1,2 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
-23.94.237.232:10808,United States,California,Los Angeles,HostPapa,,AS36352 HostPapa,False,True,True,23.94.237.232
+92.205.186.129:1080,France,Grand Est,Strasbourg,Host Europe GmbH,Host Europe GmbH,AS21499 Host Europe GmbH,False,True,True,92.205.186.129
