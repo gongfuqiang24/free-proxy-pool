@@ -1,2 +1,2 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
-37.204.252.225:10808,Russia,Moscow,Moscow,NCNET,,AS42610 OJSC National Cable Networks,False,False,False,143.246.192.188
+23.94.237.232:10808,United States,California,Los Angeles,HostPapa,,AS36352 HostPapa,False,True,True,23.94.237.232
