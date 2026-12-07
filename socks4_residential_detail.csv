@@ -1,2 +1,2 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
-104.252.175.210:1080,United States,California,Santa Clara,Digital LLC,Digital LLC,AS211273 Cloud Software - FZCO,False,True,True,104.252.175.210
+163.5.215.52:1080,The Netherlands,North Holland,Amsterdam,IONIS,,AS200566 ANARCHY LAB S.R.L.,False,False,False,149.33.43.34
