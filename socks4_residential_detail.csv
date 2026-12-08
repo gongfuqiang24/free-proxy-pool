@@ -1,2 +1,2 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
-163.5.215.52:1080,The Netherlands,North Holland,Amsterdam,IONIS,,AS200566 ANARCHY LAB S.R.L.,False,False,False,149.33.43.34
+85.143.71.188:10808,Russia,Tomsk Oblast,Tomsk,National Research Tomsk Polytechnic University,Tomsk Polytechnic University,AS5567 National Research Tomsk Polytechnic University,False,False,True,89.124.11.17
