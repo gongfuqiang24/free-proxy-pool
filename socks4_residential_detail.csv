@@ -1,2 +1,2 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
-85.143.71.188:10808,Russia,Tomsk Oblast,Tomsk,National Research Tomsk Polytechnic University,Tomsk Polytechnic University,AS5567 National Research Tomsk Polytechnic University,False,False,True,89.124.11.17
+45.94.21.125:10808,Russia,Samara Oblast,Tolyatti,"LLC ""Tvoi Telecom""",LLC Tvoi Telecom,"AS201211 LLC ""Drugoy Telecom""",False,False,True,2.59.253.251
