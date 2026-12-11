@@ -1,2 +1,2 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
-45.94.21.125:10808,Russia,Samara Oblast,Tolyatti,"LLC ""Tvoi Telecom""",LLC Tvoi Telecom,"AS201211 LLC ""Drugoy Telecom""",False,False,True,2.59.253.251
+59.110.232.93:10801,China,Beijing,Beijing,Hangzhou Alibaba Advertising Co,"Aliyun Computing Co., LTD","AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",False,True,False,103.197.71.199
