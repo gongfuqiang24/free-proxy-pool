@@ -1,2 +1,4 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
-59.110.232.93:10801,China,Beijing,Beijing,Hangzhou Alibaba Advertising Co,"Aliyun Computing Co., LTD","AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",False,True,False,103.197.71.199
+171.226.88.123:25442,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.243.24.201
+171.226.88.123:25482,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.132
+144.168.59.44:1080,United States,California,Los Angeles,IT7 Networks Inc,IT7 Networks Inc,AS25820 IT7 Networks Inc,False,True,True,2.27.174.163
