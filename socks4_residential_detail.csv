@@ -1,2 +1,8 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
 135.106.176.251:1081,Russia,Moscow,Moscow,JSC Selectel,Selectel,AS50340 JSC Selectel,False,False,False,188.130.141.144
+171.226.88.123:25522,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.133
+171.243.24.201:25482,Vietnam,Đồng Nai Province,Bien Hoa,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.132
+171.226.88.132:25482,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.132
+171.226.88.123:25442,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.243.24.201
+171.226.88.123:25482,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.132
+171.226.88.123:25202,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.122
