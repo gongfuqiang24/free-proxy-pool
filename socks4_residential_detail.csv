@@ -1,8 +1,11 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
+171.226.88.123:25442,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.243.24.201
 171.226.88.132:25482,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.132
-171.243.24.201:25482,Vietnam,Đồng Nai Province,Bien Hoa,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.132
-171.226.88.123:25482,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.132
-171.226.88.123:25202,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.122
+171.226.88.123:25002,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.116
 171.243.24.201:25522,Vietnam,Đồng Nai Province,Bien Hoa,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.133
+171.226.88.123:25202,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.122
+171.226.88.123:25482,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.132
 171.226.88.123:25522,Vietnam,Hanoi,Hanoi,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.133
-144.24.72.155:20230,South Korea,Gangwon-do,Chuncheon,Oracle Corporation,Oracle Cloud Infrastructure (ap-chuncheon-1),AS31898 Oracle Corporation,False,True,True,169.197.142.22
+171.243.24.201:25482,Vietnam,Đồng Nai Province,Bien Hoa,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.88.132
+79.164.29.51:10808,Russia,Moscow,Moscow,CNT-network,,"AS8615 ""Central Telegraph"" Public Joint-stock Company",False,False,False,84.32.208.102
+45.94.21.125:10808,Russia,Samara Oblast,Tolyatti,"LLC ""Tvoi Telecom""",LLC Tvoi Telecom,"AS201211 LLC ""Drugoy Telecom""",False,False,True,31.77.114.114
