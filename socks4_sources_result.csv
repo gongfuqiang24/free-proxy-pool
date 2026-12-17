@@ -1,4 +1,4 @@
 url,status,count,seconds,error
-https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt,ok,460,0.024,
-https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks4.txt,ok,2101,0.023,
-https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks4&timeout=10000&country=all,ok,147,0.055,
+https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt,ok,296,0.043,
+https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks4.txt,ok,1715,0.04,
+https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks4&timeout=10000&country=all,ok,150,0.089,
