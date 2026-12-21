@@ -1,356 +1,365 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
+8.40.19.133:1080,United States,Illinois,Chicago,"Level 3 Communications, Inc.","Level 3, LLC","AS3356 Level 3 Parent, LLC",False,False,True,8.40.19.133
 159.203.61.169:1080,Canada,Ontario,Toronto,"DigitalOcean, LLC",Digital Ocean,"AS14061 DigitalOcean, LLC",False,True,True,159.203.61.169
+47.252.47.39:1080,United States,Virginia,Charlottesville,Alibaba Cloud LLC,Alibaba Cloud - US,"AS45102 Alibaba (US) Technology Co., Ltd.",False,True,True,47.252.47.39
+209.97.150.167:1080,United States,New Jersey,Clifton,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,209.97.150.167
 198.199.86.11:1080,United States,New Jersey,North Bergen,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,198.199.86.11
-198.46.249.70:1080,United States,Georgia,Marietta,HostPapa,RackNerd LLC,AS36352 HostPapa,False,True,True,198.46.249.70
-70.38.101.182:40000,Canada,Quebec,Montreal,Leaseweb Canada Inc.,iWeb Technologies Inc,AS32613 Leaseweb Canada Inc.,False,True,True,104.28.246.50
 138.68.60.8:1080,United States,California,Santa Clara,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,138.68.60.8
-172.80.122.55:20209,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.202.9
-66.231.128.103:1080,United States,Florida,Gainesville,Gainesville Regional Utilities,Cabana Beach Gainesville,AS10674 Gainesville Regional Utilities,False,False,True,66.231.128.103
-104.222.245.104:20081,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,True,144.168.115.221
-71.44.207.66:1080,United States,California,Bakersfield,Spectrum,Bright House,"AS33363 Charter Communications, Inc",False,False,True,71.44.207.66
-167.99.3.26:5451,United States,New Jersey,North Bergen,"DigitalOcean, LLC",Digital Ocean,"AS14061 DigitalOcean, LLC",False,True,True,63.141.228.118
-167.99.3.26:6291,United States,New Jersey,North Bergen,"DigitalOcean, LLC",Digital Ocean,"AS14061 DigitalOcean, LLC",False,True,True,38.69.2.214
-187.223.113.51:1080,Mexico,Baja California Sur,La Paz,Uninet S.A. de C.V.,UNINET,AS8151 Uninet S.A. de C.V.,False,False,False,187.223.113.51
-37.49.224.243:1080,The Netherlands,North Holland,Amsterdam,ESTOXY OU,ESTOXY OU,AS61254 ESTOXY OU,False,True,True,37.49.224.19
-145.220.227.13:1081,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.13
-145.220.227.36:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.36
-145.220.227.67:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,True,145.220.227.67
-145.220.227.18:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.18
-134.209.29.120:1080,United Kingdom,England,Slough,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,134.209.29.120
-145.220.227.27:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.27
-145.220.227.38:1081,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.38
-145.220.227.38:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.38
+45.61.188.134:44499,United States,Florida,Miami,FranTech Solutions,FranTech Solutions,AS53667 FranTech Solutions,False,True,True,45.61.188.134
+148.230.196.100:1080,Mexico,Quintana Roo,Tulum,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,False,148.230.196.100
+170.233.72.43:1080,France,Grand Est,Strasbourg,Dauphin Telecom,Dauphin Telecom,AS33392 Dauphin Telecom,False,False,True,170.233.72.43
+145.220.227.23:1081,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.23
 145.220.227.25:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.25
+145.220.227.38:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.38
+145.220.227.13:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.13
+145.220.227.13:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.13
+134.209.29.120:1080,United Kingdom,England,Slough,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,134.209.29.120
+181.78.74.210:1080,Colombia,Departamento de Córdoba,Montelíbano,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,False,181.78.74.210
+145.220.227.14:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.14
+145.220.227.67:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,True,145.220.227.67
 145.220.227.18:1081,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.18
 145.220.227.23:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.23
-145.220.227.38:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.38
-145.220.227.28:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,True,145.220.227.28
+82.163.195.174:1080,United Kingdom,England,Fulham,Vorboss Limited,Vorboss Limited,AS25160 Vorboss Limited,False,True,False,82.163.195.174
+145.220.227.36:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.36
+145.220.227.18:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.18
+145.220.227.2:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,True,145.220.227.2
 145.220.227.13:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.13
 145.220.227.23:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.23
-145.220.227.18:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.18
-145.220.227.2:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,True,145.220.227.2
-145.220.227.14:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.14
-145.220.227.18:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.18
+145.220.227.38:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.38
+145.220.227.27:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.27
+145.220.227.13:1081,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.13
 145.220.227.24:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,True,145.220.227.24
-145.220.227.23:1081,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.23
-145.220.227.13:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.13
-145.220.227.38:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.38
-145.220.227.34:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.34
-145.220.227.13:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.13
 145.220.227.23:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.23
+145.220.227.38:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.38
+145.220.227.34:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.34
+145.220.227.28:8080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,True,145.220.227.28
+145.220.227.38:1081,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.38
+46.232.249.209:40001,Germany,Bavaria,Nuremberg,netcup GmbH,netcup GmbH,AS197540 netcup GmbH,False,True,True,104.28.225.120
+213.176.113.24:50001,The Netherlands,North Holland,Amsterdam,Aeza Group LLC,NetCrafters OU,AS210644 AEZA GROUP LLC,False,True,True,213.176.113.24
 161.35.70.249:1080,Germany,Hesse,Frankfurt am Main,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,161.35.70.249
-167.99.3.26:5301,United States,New Jersey,North Bergen,"DigitalOcean, LLC",Digital Ocean,"AS14061 DigitalOcean, LLC",False,True,True,109.121.43.235
-178.237.3.29:1080,Italy,Lazio,Rome,Playnet S.R.L.,Calosi S.R.L.,AS13284 Playnet S.R.L.,False,False,False,178.237.2.123
-91.107.179.68:10809,Germany,Hesse,Frankfurt Am Main,Hetzner Online AG,Hetzner Online AG,AS24940 Hetzner Online GmbH,False,True,True,104.28.207.219
-176.9.107.170:1081,Germany,Saxony,Falkenstein,Hetzner Online GmbH,Hetzner,AS24940 Hetzner Online GmbH,False,True,True,217.9.244.84
-194.182.187.78:1080,Austria,Vienna,Vienna,Akenes SA,CH-EXOSCALE,AS61098 Akenes SA,False,True,True,194.182.187.78
-194.182.178.90:1080,Bulgaria,Sofia-Capital,Sofia,Akenes SA,Akenes SA,AS61098 Akenes SA,False,True,True,194.182.178.90
-176.122.106.90:1080,Ukraine,Zakarpattia Oblast,Khust,Ukrainian Telecommunication Group LLC,Ukraine telecommunication group Ltd,AS50581 Ukrainian Telecommunication Group LLC,False,False,False,176.122.106.90
+145.220.227.18:3128,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.18
+157.90.113.23:9052,Germany,Bavaria,Nuremberg,Hetzner Online GmbH,Hetzner,AS24940 Hetzner Online GmbH,False,True,True,31.58.214.139
+145.220.227.18:1080,The Netherlands,Utrecht,Utrecht,SURFnet III d,SURFnet bv,AS1101 IP-EEND BV,False,False,False,145.220.227.18
 139.162.78.109:1080,Japan,Tokyo,Tokyo,"Akamai Technologies, Inc.",Linode,AS63949 Akamai Connected Cloud,False,True,True,139.162.78.109
-212.233.147.252:1080,Bulgaria,Pleven,Pleven,OPTISPRINT3,,AS29582 Optisprint OOD,False,False,False,212.233.147.252
+45.131.118.43:1080,Bosnia and Herzegovina,Republika Srpska,Gradiska,"""Telekomunikacije Republike Srpske"" akcionarsko drustvo Banja Luka","""Telekomunikacije Republike Srpske"" akcionarsko drustvo Banja Luka","AS25144 ""Telekomunikacije Republike Srpske"" akcionarsko drustvo Banja Luka",False,False,False,45.131.118.43
 37.44.209.68:1080,Czechia,Hradec Králové Region,Lázně Bělohrad,Edera Group a.s.,CEZNET s.r.o,AS42306 EDERA Group,False,False,False,37.44.209.68
-46.174.120.163:8090,Ukraine,Lviv,Lviv,LLC EKSINTECH,"TzOV ""Biznes i Technologii""",AS3255 UARNet-Eksintech,False,False,True,46.174.120.163
-62.162.215.250:1080,North Macedonia,Grad Skopje,Skopje,MTNET,,AS6821 Makedonski Telekom AD-Skopje,False,False,False,62.162.215.250
-89.230.243.11:1080,Poland,Lesser Poland,Myślachowice,Multimedia Polska S.A.,MMP,AS21021 Multimedia Polska Sp. z o.o.,False,False,False,89.230.243.11
-95.46.6.85:1080,Ukraine,Lviv,Lviv,PE Galamay Andrey Anatolyevich,PE Galamay Andrey Anatolyevich,AS3279 PE Galamay Andrey Anatolyevich,False,False,False,95.46.6.85
-95.158.59.25:1080,Ukraine,Kyiv Oblast,Irpin,"LIMITED LIABILITY COMPANY ""BEST SOLUTIONS""",,AS35362 Best ISP,False,False,False,95.158.59.25
+46.33.34.225:1080,Ukraine,Odesa,Odesa,"TV Company ""Black Sea"" Ltd",TRK BlackSea,"AS31593 TV Company ""Black Sea"" Ltd",False,False,False,46.33.34.225
+85.117.248.36:1080,Spain,Catalonia,Olot,Connecta 1876 SLU,1 NEXIATEL,AS210086 CONNECTA 1876 SLU,False,False,True,85.117.248.36
+194.87.79.243:2333,The Netherlands,North Holland,Amsterdam,GLB Bulut Teknolojisi Limited Sirketi,GLB Bulut Teknolojisi Limited Sirketi,AS48207 GLB Bulut Teknolojisi Limited Sirketi,False,True,True,194.87.79.243
+178.57.102.50:1080,Russia,Vologda Oblast,Cherepovets,SEVER-TELECOM,,AS61403 Sever Telecom JSC,False,False,True,178.57.102.50
+188.187.3.75:1080,Russia,St. Petersburg,St Petersburg,"JSC ""ER-Telecom Holding""","JSC ""ER-Telecom Holding"" Saint-Petersburg Branch","AS51570 JSC ""ER-Telecom Holding""",False,False,True,188.187.3.75
 101.36.104.239:10808,Japan,Tokyo,Tokyo,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ucloud Information Technology,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,False,True,True,101.36.104.239
-37.110.55.67:1080,Russia,Moscow,Moscow,NCNET,,AS42610 OJSC National Cable Networks,False,False,True,37.110.55.67
-101.36.104.46:10808,Japan,Tokyo,Tokyo,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ucloud Information Technology,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,False,True,True,101.36.104.46
-185.199.97.65:1080,Ukraine,Kyiv Oblast,Vita-Poshtova,Maximum-Net LLC,Maximum-Net LLC,AS43139 Maximum-Net LLC,False,False,False,185.199.97.65
-45.150.33.190:11143,The Netherlands,North Holland,Amsterdam,Aeza Group LLC,Aeza Group LLC,AS210644 AEZA GROUP LLC,False,False,True,88.187.36.254
-178.158.198.212:1080,Ukraine,Kyiv Oblast,Petropavlivska Borshchahivka,Maximum-Net LLC,Maximum-Net LLC,AS43139 Maximum-Net LLC,False,False,False,178.158.198.212
-200.114.67.57:1080,Chile,Coquimbo Region,Salamanca,Chile TV Cable S.A.,Chile TV Cable S.A,AS270065 CHILE TV CABLE S.A.,False,False,False,200.114.67.57
-37.9.4.101:1088,Russia,St. Petersburg,St Petersburg,JSC Selectel,Selectel,AS49505 JSC Selectel,False,False,True,167.71.6.59
-188.132.222.246:1080,Türkiye,Hatay,Antakya,High Speed Telekomunikasyon ve Hab. Hiz. Ltd. Sti.,High Speed Telekomunikasyon VE Haberlesme Hizmetleri Ltd. STI,AS202561 High Speed Telekomunikasyon ve Hab. Hiz. Ltd. Sti.,False,True,False,201.4.65.67
-185.149.202.97:1080,Poland,Lesser Poland,Zakopane,Krzysztof Trzop trading as KTM Telekom,,AS62201 Krzysztof Trzop trading as KTM Telekom,False,False,False,185.149.202.97
-87.117.2.201:1080,Russia,Rostov Oblast,Kamensk-Shakhtinsky,Macroregional South,OJSC Rostelecom Macroregional Branch South,AS21479 PJSC Rostelecom,False,False,True,87.117.2.201
-130.255.95.177:4080,Iraq,Erbil Governorate,Erbil,Tarin General Trading and Setting Up Internet Device LTD,Tarin General Trading and Setting Up Internet Device LTD,AS197882 Tarin General Trading and Setting Up Internet Device LTD,False,False,True,130.255.95.177
-79.98.32.107:1080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,79.98.32.107
-172.80.125.109:20049,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.247.151
-172.80.122.50:20095,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.125.135
-172.80.122.52:20038,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.245.107
-172.80.117.44:20058,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.111.211
-172.80.117.44:20014,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.239.123
-172.80.117.43:20204,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.200.108
-5.75.249.97:1080,Germany,Saxony,Falkenstein,Hetzner Online GmbH,Hetzner,AS24940 Hetzner Online GmbH,False,True,True,5.75.249.97
-178.253.99.53:1080,Syria,Rif-dimashq,Judaydat Yābūs,190 Inetnet Service Provider,,AS29256 STE PDN Internal AS,False,False,False,178.253.99.53
-172.80.122.50:20002,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.221.130.94
-128.199.202.122:1080,Singapore,South West,Singapore,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,128.199.202.122
-172.80.122.50:20013,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.239.122
-152.249.238.32:1080,Brazil,São Paulo,Campinas,Vivo,TELEF�NICA BRASIL S.A,AS27699 TELEFÔNICA BRASIL S.A,False,False,False,152.249.238.32
-46.235.83.76:1080,Kazakhstan,Atyrau Oblisi,Atyrau,Jusan Mobile JSC,Qmobile,AS35104 QMOBILE JSC,False,False,True,46.235.83.76
-157.90.113.23:9052,Germany,Bavaria,Nuremberg,Hetzner Online GmbH,Hetzner,AS24940 Hetzner Online GmbH,False,True,True,102.206.48.64
-139.59.1.14:1080,India,Karnataka,Bengaluru,DIGITALOCEAN,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,139.59.1.14
-27.110.167.149:1080,Philippines,Metro Manila,Makati City,Philippine Long Distance Telephone Co.,Enterprise Client,AS9299 Philippine Long Distance Telephone Company,False,False,False,27.110.167.149
-193.169.146.100:1080,Ukraine,Odesa,Moloha,Telecompany LiS LTD,Telecompany LiS LTD,AS35588 Telecompany LiS LTD,False,False,False,193.169.146.100
-171.248.252.228:1080,Vietnam,Ho Chi Minh,Ho Chi Minh City,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.248.252.228
-1.1.180.176:1080,Thailand,Buriram,Prakhon Chai,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,False,1.1.180.176
-45.207.219.34:1080,Hong Kong,Kowloon,Hong Kong,Vapeline Technology,,AS401701 cognetcloud INC,False,True,False,45.207.219.34
-43.153.182.11:7777,Japan,Tokyo,Tokyo,Shenzhen Tencent Computer Systems Company Limited,Tencent Cloud Computing,"AS132203 Tencent Building, Kejizhongyi Avenue",False,True,True,43.153.182.11
-103.142.255.32:1080,Indonesia,East Java,Madiun,PT.CITRA BERDIKARI NUSANTARA,,AS139381 PT.CITRA BERDIKARI NUSANTARA,False,False,True,103.142.255.80
-123.0.24.154:9090,Bangladesh,Dhaka Division,Dhaka,Icon Infotech Limited,IIL,AS56054 Icon Infotech Limited,False,False,True,123.0.24.149
-103.17.215.9:20021,Cambodia,Phnom Penh,Phnom Penh,WiCAM Corporation Ltd,WiCAM Corporation Ltd.,AS24492 WiCAM Corporation Ltd.,False,False,True,103.17.215.9
-46.39.252.44:1080,Russia,Moscow,Moscow,Iskratelecom JSC,GC BB,AS29124 Iskratelecom JSC,False,False,False,46.39.252.44
-177.247.9.82:1080,Mexico,Mexico City,Azcapotzalco,"Mega Cable, S.A. de C.V.","Mega Cable, S.A. de C.V","AS262916 Mega Cable, S.A. de C.V.",False,False,False,177.247.9.82
-119.148.7.10:22122,Bangladesh,Dhaka Division,Dhaka,Agni Systems Limited,Agni Systems Ltd.,AS23923 Agni Systems Limited,False,False,True,119.148.7.10
-163.53.204.178:9813,India,Tamil Nadu,Namakkal,Rainbow communications India Pvt Ltd,Rainbow communications India Pvt Ltd,AS58898 Rainbow communications India Pvt Ltd,False,False,True,163.53.204.178
-80.225.224.2:10808,India,Maharashtra,Mumbai,Oracle Corporation,Oracle Cloud Infrastructure (ap-mumbai-1),AS31898 Oracle Corporation,False,True,True,80.225.224.2
-5.255.109.35:1080,The Netherlands,Flevoland,Dronten,The Infrastructure Group B.V.,TIG,AS60404 Liteserver,False,True,False,5.255.109.35
-177.253.186.46:1080,Colombia,Antioquia,Medellín,Colombia Móvil,Palacio Salas Oscar Dario,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,False,177.253.186.46
-58.186.234.187:1080,Vietnam,Hanoi,Hanoi,FPT Telecom Company,Vietnam Internet Network Information Center,AS18403 FPT Telecom Company,False,False,False,58.186.234.187
-103.191.218.119:69,Indonesia,West Java,Kuningan,PT Replay Inti Media,PT Replay Inti Media,AS149930 PT Replay Inti Media,False,False,True,103.191.218.119
-61.155.3.26:8090,China,Jiangsu,Nanjing,Chinanet,Chinanet JS,AS4134 CHINANET BACKBONE,False,False,True,64.118.131.41
-115.127.53.114:1080,Bangladesh,Dhaka Division,Dhaka,BRACNet Limited,bracNet,AS24342 BRACNet Limited,False,False,True,115.127.53.114
-101.53.238.37:1080,Pakistan,Punjab,Lahore,Cyber Internet Services Pakistan,Cyber Internet Services (Private) Limited,AS9541 Cyber Internet Services (Pvt) Ltd.,False,False,True,149.40.242.118
-129.222.104.120:1080,Niger,Niamey,Niamey,Space Exploration Technologies Corporation,"SpaceX Services, Inc.",AS14593 Space Exploration Technologies Corporation,False,False,False,129.222.104.120
-102.0.41.60:1080,Kenya,Kilifi County,Mariakani,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,True,102.0.41.60
-124.41.204.50:1080,Nepal,Bagmati Province,Kathmandu,WorldLink Communications,,AS17501 WorldLink Communications Pvt Ltd,False,False,False,124.41.204.50
-176.62.229.17:1080,Czechia,Hradec Králové Region,Trutnov,IP4ISP z.s.p.o,NECOSS s.r.o,AS49985 IP4ISP z.s.p.o,False,False,True,176.62.229.17
-167.99.3.26:5085,United States,New Jersey,North Bergen,"DigitalOcean, LLC",Digital Ocean,"AS14061 DigitalOcean, LLC",False,True,True,163.223.225.178
-95.156.200.29:1080,Germany,Rheinland-Pfalz,Rodenbach,K-net Telekommunikation GmbH,K-net Telekommunikation GmbH,AS210298 K-net Telekommunikation GmbH,False,True,False,95.156.200.29
-177.253.163.98:1080,Colombia,Antioquia,Medellín,Colombia Móvil,Agrocomercial Cagir EU,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,False,177.253.163.98
-167.99.3.26:7144,United States,New Jersey,North Bergen,"DigitalOcean, LLC",Digital Ocean,"AS14061 DigitalOcean, LLC",False,True,True,160.191.167.51
-167.99.3.26:6250,United States,New Jersey,North Bergen,"DigitalOcean, LLC",Digital Ocean,"AS14061 DigitalOcean, LLC",False,True,True,103.161.17.223
-130.94.43.234:1080,Singapore,North West,Singapore,Light Node Limited,,AS154177 LIGHT NODE LIMITED,False,False,False,163.29.141.211
-91.92.155.207:1080,Switzerland,Zurich,Zurich,Akenes SA,Exoscale,AS61098 Akenes SA,False,True,True,91.92.155.207
-129.222.104.87:1080,Niger,Niamey,Niamey,Space Exploration Technologies Corporation,"SpaceX Services, Inc.",AS14593 Space Exploration Technologies Corporation,False,False,False,129.222.104.87
-77.89.198.166:1080,Moldova,Chișinău Municipality,Chisinau,Orange Moldova Network,,AS25454 ORANGE MOLDOVA S.A.,False,False,False,77.89.198.166
-45.137.98.74:1080,Germany,Hesse,Frankfurt am Main,Ferdinand Zink trading as Tube-Hosting,,AS49581 Ferdinand Zink trading as Tube-Hosting,False,True,False,45.137.98.74
-113.255.106.159:1080,Hong Kong,Eastern District,Chai Wan,HGC Global Communications Limited,HGC Global Communications Limited,AS9304 HGC Global Communications Limited,False,False,False,113.255.106.159
-185.242.233.211:5555,Hong Kong,Sha Tin,Fo Tan,Cloudie Limited,TEN,AS55933 Cloudie Limited,False,True,False,43.230.9.133
-192.109.219.92:1080,Albania,Tirana,Tirana,Roland Delia trading as NEWAVE,neWave,AS207876 Roland Delia trading as NEWAVE,False,False,False,192.109.219.92
-213.27.29.153:51000,Russia,Rostov Oblast,Rostov-on-Don,Rostov-GSPD,,AS8359 MTS PJSC,True,False,True,213.27.29.153
-177.99.218.187:1080,Brazil,Rio Grande do Sul,Porto Alegre,TELEFÔNICA BRASIL S.A,Global Village Telecom,AS18881 TELEFÔNICA BRASIL S.A,False,False,False,177.99.218.187
-188.173.84.36:1080,Romania,Ialomița County,Slobozia,SC NextGen Communications SRL,SLOBOZIA-NEXTGEN,AS48161 NEXTGEN COMMUNICATIONS SRL,False,False,False,188.173.84.36
-124.41.252.82:1080,Nepal,Bagmati Province,Hetauda,WorldLink Communications,,AS17501 WorldLink Communications Pvt Ltd,False,False,False,124.41.252.82
-77.76.158.243:1080,Bulgaria,Vratsa,Vratsa,InterCity,Mihailov-TV Ltd.,AS31029 M-REAL NET Ltd.,False,False,False,77.76.158.243
-45.207.198.78:1080,Hong Kong,Kowloon,Hong Kong,Vapeline Technology,,AS401701 cognetcloud INC,False,True,False,45.207.198.78
-101.0.4.241:1080,Indonesia,East Java,Surabaya,PT. Universal Broadband,,AS55670 PT. Universal Broadband,False,False,False,101.0.4.62
-178.205.98.80:1080,Russia,Tatarstan Republic,Kazan',TATTELECOM,,"AS28840 PJSC ""TATTELECOM""",False,False,False,178.205.98.80
-144.168.111.211:20174,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.195.86
-144.168.111.211:20126,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.122.54
-82.144.219.59:1080,Ukraine,Kyiv City,Kyiv,Volia Primary,,"AS25229 PRIVATE JOINT STOCK COMPANY ""DATAGROUP""",False,False,False,82.144.219.59
-5.255.117.250:1080,The Netherlands,Flevoland,Dronten,The Infrastructure Group B.V.,TIG,AS60404 Liteserver,False,True,True,5.255.117.250
-172.80.122.55:20004,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.239.115
-206.246.26.65:1080,United States,Oklahoma,Claremore,KAMO Electric Cooperative,KoehlerPro Wireless,"AS27258 KAMO Electric Cooperative, Inc.",False,False,True,69.27.128.209
-43.231.114.52:1080,Mongolia,Ulaanbaatar,Ulan Bator,Intelligent Tools,MONGOLIA-ITOOLS,AS63962 iTools JSC,False,False,False,43.231.114.52
-194.44.116.31:8090,Ukraine,Lviv,Lviv,LLC EKSINTECH,"TzOV ""Biznes i Technologii""",AS3255 UARNet-Eksintech,False,False,False,194.44.116.31
-104.222.245.104:20194,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,True,69.87.200.102
-172.80.122.52:20001,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.239.114
-91.144.9.131:1080,Syria,Damascus Governorate,Damascus,STE Public Data Network Backbone and LIR,,AS29256 STE PDN Internal AS,False,False,True,91.144.9.130
-104.222.242.139:20089,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.118.5
-104.222.242.137:20211,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.204.50
-43.242.227.10:9051,India,Maharashtra,Panvel,Tier 4 Cloud Services,T4C,AS146943 Tier 4 Cloud Services,False,True,True,192.42.116.17
-197.211.242.45:1080,Zimbabwe,Harare,Harare,Zimbabwe Online,ZOL Cust Assignments,AS37332 Zimbabwe Online,True,False,False,197.211.242.45
-183.80.218.13:1080,Vietnam,Hanoi,Hanoi,FPT Telecom Company,Vietnam Internet Network Information Center,AS18403 FPT Telecom Company,False,False,False,183.80.218.13
-103.18.78.156:1080,Indonesia,West Java,Bogor,PT Usaha Adi Sanggoro,,AS55701 PT. Usaha Adisanggoro,False,False,True,103.213.131.231
-103.81.110.190:1080,Indonesia,Banten,Serang,PT Fiber Data Nusantara,PT Fiber Data Nusantara,AS150958 PT Fiber Data Nusantara,False,False,False,103.81.110.114
-203.189.135.140:1080,Cambodia,Kandal,Phumĭ Kândal,COGETEL Co,,"AS23673 Cogetel Online, Cambodia, ISP",False,False,True,203.189.135.140
-182.253.143.241:10810,Indonesia,Central Java,Semarang,Biznet Networks,Prepaid,AS17451 BIZNET NETWORKS,False,False,False,182.253.143.241
-38.147.191.16:1081,Hong Kong,Kowloon,Hong Kong,Xnnet LLC,,AS6134 XNNET LLC,False,False,True,38.147.191.16
-102.17.10.229:1080,Madagascar,Vakinankaratra,Antsirabe,Telecom Malagasy,Telecom Malagasy,AS37054 Telecom Malagasy,False,False,False,102.17.10.229
-115.75.38.173:1080,Vietnam,Bình Dương Province,Thuận An,VIETELxdsl,xDSL Services,AS7552 Viettel Group,False,False,False,115.75.38.173
-150.228.188.60:1080,Philippines,National Capital Region,Manila,Space Exploration Technologies Corporation,SpaceX Starlink,AS14593 Space Exploration Technologies Corporation,False,False,True,150.228.188.60
-34.124.190.108:8080,Singapore,Central Singapore,Singapore,Google LLC,Google Cloud (asia-southeast1),AS396982 Google LLC,False,True,True,193.218.118.128
-118.174.255.77:1080,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,False,118.174.255.77
-144.168.118.5:20992,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,161.77.129.25
-123.58.219.171:10808,Hong Kong,Kowloon,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ucloud Information Technology (hk) Limited,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,False,True,True,123.58.219.171
-194.176.97.161:1080,Ukraine,Kyiv Oblast,Fastiv,UkrNet Fastiv Region LTD,,AS41305 UkrNet Fastiv Region LTD,False,False,False,194.176.97.161
-42.118.133.98:1080,Vietnam,Ho Chi Minh,Ho Chi Minh City,FPT Telecom Company,FPTDYNAMICIP,AS18403 FPT Telecom Company,False,False,False,42.118.133.98
-43.252.238.252:69,Indonesia,West Java,Bogor,PT Usaha Adi Sanggoro,,AS55701 PT. Usaha Adisanggoro,False,True,True,103.31.232.86
-102.0.22.222:1080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,False,102.0.22.222
-36.92.193.99:1080,Indonesia,West Java,Bekasi,Telekomunikasi Indonesia,Temporary,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.92.193.99
-201.182.226.190:1080,Costa Rica,Puntarenas Province,Jacó,Ufinet Panama S.A.,Fastnet Network Solutions,AS52468 UFINET PANAMA S.A.,False,True,False,201.182.226.190
-102.220.127.137:1080,South Africa,Western Cape,Cape Town,Mpu Communications (Pty) Ltd,Mpucomms Ispclient01,AS328912 Mpu Communications (Pty) Ltd,False,False,True,102.220.127.137
-185.47.162.118:1080,Hungary,Bács-Kiskun,Baja,V-T KOM Ipari,Comunique Telecommunications Ltd.,AS47169 Pro-M Zrt.,False,False,False,185.47.162.118
-157.85.64.237:1080,Cambodia,Phnom Penh,Phnom Penh,Angkor Data Communication Group CO,,AS38235 ANGKOR DATA COMMUNICATION,False,False,False,157.85.64.237
-5.180.40.55:1080,Kazakhstan,Almaty,Almaty,NLS Kazakhstan LLC,Beafort Limited,AS200590 NLS Kazakhstan LLC,False,False,True,5.180.40.55
-202.166.206.140:1080,Nepal,Bagmati Province,Kathmandu,WorldLink Communications,,AS17501 WorldLink Communications Pvt Ltd,False,False,False,202.166.206.140
-123.253.137.173:1080,Philippines,Bicol Region,Sorsogon City,ComClark Network & Technology Corp,Converge ICT Network,AS17639 Converge ICT Solutions Inc.,False,False,True,123.253.137.168
-103.85.159.201:1080,Bangladesh,Dhaka Division,Dhaka,EarthTelecommunication,,AS63969 Race Online Limited,False,False,False,103.85.159.201
-80.98.239.126:1080,Hungary,Pest County,Monor,2Connect Telecommunications Infrastructure & Network Services Ltd.,UPC Magyarorszag Kft,AS21334 2Connect Telecommunications Infrastructure & Network Services Ltd.,False,False,False,80.98.239.126
-185.174.17.62:1080,Hungary,Zala County,Cserszegtomaj,ZNET Telekom,,AS57389 ZNET Telekom Zrt,False,False,False,185.174.17.62
-194.44.255.112:8090,Ukraine,Lviv,Lviv,LLC EKSINTECH,"TzOV ""Biznes i Technologii""",AS3255 UARNet-Eksintech,False,False,True,194.44.255.112
-202.166.217.14:1080,Nepal,Bagmati Province,Kathmandu,WorldLink Communications,,AS17501 WorldLink Communications Pvt Ltd,False,False,False,202.166.217.14
-118.71.172.208:1080,Vietnam,Hanoi,Hanoi,Vietnam Internet Network Information Center,,AS18403 FPT Telecom Company,False,False,False,118.71.172.208
-81.181.194.200:1080,Moldova,Chișinău Municipality,Chisinau,Lookin-Link SRL Network,Lookin-link SRL,AS201148 Lookin-link SRL,False,False,False,81.181.194.200
-67.204.153.223:1080,United States,Oregon,Bend,TDS TELECOM,TDS TELECOM,AS4181 TDS TELECOM,False,False,True,67.204.153.223
-158.101.99.182:1080,United States,Virginia,Ashburn,Oracle Corporation,Oracle Cloud Infrastructure (us-ashburn-1),AS31898 Oracle Corporation,False,True,True,158.101.99.182
-109.100.133.66:1080,Romania,Timiș County,Timișoara,Romtelecom1,,AS9050 Orange Romania S.A.,False,False,False,109.100.133.66
-167.99.3.26:5614,United States,New Jersey,North Bergen,"DigitalOcean, LLC",Digital Ocean,"AS14061 DigitalOcean, LLC",False,True,True,116.96.200.110
-180.148.4.168:1080,Vietnam,Ho Chi Minh City (HCMC),Bến Cát,VNTT,,AS45557 Vietnam Technology and Telecommunication JSC,False,False,False,180.148.4.168
-103.112.139.98:1080,Indonesia,Banten,Serang,PT Trans Link Internasional,PT Pisangmas Rayatama Perkasa,AS153803 PT Trans Link Internasional,False,False,True,103.112.139.98
-82.207.9.122:1080,Ukraine,Kyiv City,Kyiv,DATA-CENTER,JSC Ukrtelecom,"AS6849 JSC ""Ukrtelecom""",False,True,False,82.207.9.122
-5.78.181.0:9052,United States,Oregon,Hillsboro,Hetzner Online GmbH,HETZNER-DC,AS212317 Hetzner Online GmbH,False,True,True,102.206.51.82
-62.162.71.220:1080,North Macedonia,Strumica,Strumica,MTNET,,AS6821 Makedonski Telekom AD-Skopje,False,False,False,62.162.71.220
-92.36.202.20:1080,Bosnia and Herzegovina,Federation of Bosnia and Herzegovina,Sarajevo,BH Telecom d.d. Sarajevo,Users With Static,AS9146 BIHNET Autonomus System,False,False,False,92.36.202.20
-89.43.133.56:1080,Syria,Idlib Governorate,Ḩīsh,High Speed For Internet Services L.L.C,HU Pantel INT,AS216472 High Speed For Internet Services L.L.C,False,False,True,79.98.34.53
-172.80.122.50:20000,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.221.130.90
-172.80.122.50:20133,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.125.100
-104.221.130.90:20038,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,True,104.222.245.107
-206.246.26.1:1080,United States,Oklahoma,Claremore,KAMO Electric Cooperative,KoehlerPro Wireless,"AS27258 KAMO Electric Cooperative, Inc.",False,False,True,69.27.128.209
-172.80.127.162:20002,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.221.130.94
-81.211.116.10:1080,Russia,Tatarstan Republic,Nizhnekamsk,"PJSC ""Vimpelcom""",OJSC Vimpelcom B2O et B2B Client static IP pool,"AS3216 PJSC ""Vimpelcom""",False,False,True,81.211.116.10
-104.221.130.94:20184,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.202.3
-104.222.242.134:20019,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.242.131
-172.80.117.43:20087,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.118.14
-104.222.247.147:20184,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.202.3
-72.201.182.119:1080,United States,Arizona,Phoenix,Cox Communications Inc.,Cox Communications,"AS22773 Cox Communications, LLC",False,False,False,72.201.182.119
-189.90.114.12:1080,Brazil,Minas Gerais,Leopoldina,Brasilnet Telecomunicações Ltda ME,Brasilnet Telecomunicações Ltda ME,AS262808 Brasilnet Telecomunicações Ltda ME,False,False,False,189.90.114.12
-178.253.103.92:1080,Syria,Aleppo Governorate,Aleppo,190 Inetnet Service Provider,,AS29256 STE PDN Internal AS,False,False,False,178.253.103.92
-144.168.125.135:20173,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.195.93
-148.230.196.100:1080,Mexico,Quintana Roo,Tulum,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,False,148.230.196.100
-116.50.209.234:1080,Philippines,Metro Manila,Manila,"Eastern Telecommunications Philippines, Inc.","Eastern Telecommunications Philippines, Inc","AS9658 Eastern Telecoms Phils., Inc.",False,False,False,116.50.209.234
-176.119.168.162:1080,Russia,St. Petersburg,St Petersburg,PJSC Rostelecom,PJSC Rostelecom,AS12389 PJSC Rostelecom,True,False,True,176.119.168.162
-210.245.52.136:2080,Vietnam,Hanoi,Hanoi,FPT Telecom Company,Vietnam Internet Network Information Center,AS18403 FPT Telecom Company,False,False,True,210.245.52.136
-103.82.246.255:1080,Indonesia,West Java,Ciputat,PT Master Star Network,PT Aswatama Jaya Mandiri,AS142370 PT Master Star Network,False,False,True,103.82.246.255
-122.54.37.2:1080,Philippines,Metro Manila,Makati City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,False,122.54.37.2
-42.118.147.247:1080,Vietnam,Hanoi,Hanoi,FPT Telecom Company,Vietnam Internet Network Information Center,AS18403 FPT Telecom Company,False,False,False,42.118.147.247
-1.1.176.212:1080,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,False,1.1.176.212
-103.103.146.149:7080,Indonesia,Bangka–Belitung Islands,Pangkalpinang,ARTAMEDIANET,,AS136861 PT. ARTAMEDIA CITRA TELEMATIKA INDONESIA,False,False,True,103.103.146.161
-103.150.108.34:1080,Indonesia,Banten,South Tangerang,PT iForte Global Internet,,AS17995 PT iForte Global Internet,False,False,False,103.150.108.34
-118.179.27.153:1080,Bangladesh,Dhaka Division,Motijheel,bdHUB,bdHUB,AS58656 bdHUB Limited,False,False,False,118.179.27.154
-102.0.35.228:1080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,False,102.0.35.228
-150.228.196.104:1080,Solomon Islands,Honiara,Honiara,Space Exploration Technologies Corporation,SpaceX Starlink,AS14593 Space Exploration Technologies Corporation,False,False,False,150.228.196.104
-129.222.104.48:1080,Niger,Niamey,Niamey,Space Exploration Technologies Corporation,"SpaceX Services, Inc.",AS14593 Space Exploration Technologies Corporation,False,False,False,129.222.104.48
-177.253.195.147:1080,Colombia,Antioquia,Medellín,Colombia Móvil,Inversiones Agudelo Orozco,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,False,177.253.195.147
-41.72.200.122:1080,Kenya,Kiambu County,Karuri,Maintainer Liquid Telecommunications Operations Limited,,AS30844 Liquid Telecommunications Ltd,False,False,False,41.72.200.122
-103.9.185.109:1080,Bangladesh,Dhaka Division,Dhaka,Bangla Trac Communications Ltd.,Bangla Trac Communications Ltd- ISP and Cloud Services,AS63967 Bangla Trac Communications Ltd (ISP and Cloud Services),False,True,True,103.9.185.109
-45.207.198.253:1080,Hong Kong,Kowloon,Hong Kong,Vapeline Technology,,AS401701 cognetcloud INC,False,True,False,45.207.198.78
-62.33.159.119:1080,Russia,Kursk Oblast,Kursk,TRANS-TELECOM,LLC Baikal Dialog,AS20485 Joint Stock Company TransTeleCom,False,False,False,62.33.159.102
-143.105.48.163:1080,Mozambique,Cidade de Maputo,Maputo,Space Exploration Technologies Corporation,SpaceX Starlink,AS14593 Space Exploration Technologies Corporation,False,False,True,143.105.48.163
-178.237.2.126:1080,Italy,Lazio,Rome,Playnet S.R.L.,Calosi,AS13284 Playnet S.R.L.,False,False,True,178.237.2.123
-79.98.46.212:1080,Italy,Lazio,Pomezia,Ehinet Srl,Ehinet Srl,AS43989 Ehinet Srl,False,False,False,79.98.46.212
-223.254.131.51:10802,Hong Kong,Tsuen Wan District,Tsuen Wan,"CONRADIT, LLC",The Media Network Ltd,"AS40004 CONRADIT, LLC",False,False,False,223.254.131.51
-5.58.230.141:1080,Ukraine,Ternopil Oblast,Ternopil,Columbus,Lanet Network Ltd,"AS16223 MAXNET TELECOM, LTD",False,False,False,5.58.230.141
-178.158.196.154:1080,Ukraine,Kyiv Oblast,Petropavlivska Borshchahivka,Maximum-Net LLC,Maximum-Net LLC,AS43139 Maximum-Net LLC,False,False,False,178.158.196.154
-176.62.237.51:1080,Czechia,Central Bohemia,Příbram,IP4ISP z.s.p.o,LuckyNet s.r.o.,AS49985 IP4ISP z.s.p.o,False,False,True,176.62.237.51
-91.237.241.106:1080,Ukraine,Lviv,Yavoriv,NETSTAR,Suprovich Natalya Petrivna PE,AS3255 UARNet-Eksintech,False,False,False,91.237.241.106
-139.100.1.94:1080,Ukraine,Ivano-Frankivsk Oblast,Bolekhiv,ZAHID,Zahid LLC,AS219204 NET-ZAHID LLC,False,False,False,139.100.1.94
-89.135.23.198:1080,Hungary,Veszprém megye,Veszprém,2Connect Telecommunications Infrastructure & Network Services Ltd.,One Hungary Ltd,AS21334 2Connect Telecommunications Infrastructure & Network Services Ltd.,False,False,False,89.135.23.198
-193.106.61.86:1080,Ukraine,Kharkiv Oblast,Kharkiv,ISP6,FOP Petrusha Anton Alexsandrovich,"AS50281 ""STUDNET TELECOM"" LLC",False,False,False,193.106.61.86
-103.106.191.252:1080,Hong Kong,Central and Western,Central,cognetcloud INC,I LAYER LIMITED,AS401696 cognetcloud INC,False,True,True,103.106.191.252
-47.247.131.242:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.131.242
-128.201.229.215:1080,Brazil,Santa Catarina,Blumenau,Netvis Telecom,Netvis Telecom,AS265898 NETVIS TELECOM,False,False,False,128.201.229.215
-139.100.18.39:1080,Ukraine,Vinnytsia,Vinnytsia,Quicknet LLC,Quicknet LLC,AS211190 QUICKNET LLC,False,False,False,139.100.18.39
-46.214.152.30:1080,Romania,Suceava,Radauti,SC NextGen Communications SRL,SC NextGen Communications SRL,AS48161 NEXTGEN COMMUNICATIONS SRL,False,False,False,46.214.152.30
-62.162.237.162:1080,North Macedonia,Grad Skopje,Skopje,Makedonski Telekom AD-Skopje,ADSL-MTNET,AS6821 Makedonski Telekom AD-Skopje,False,False,False,62.162.237.162
-118.68.65.80:1080,Vietnam,Hanoi,Hanoi,FPT Telecom Company,Vietnam Internet Network Information Center,AS18403 FPT Telecom Company,False,False,False,118.68.65.80
-45.234.16.129:1080,Brazil,Pará,Santarém Novo,RED SHOPPING INFORMATICA PARAGOMINAS LTDA,RED SHOPPING INFORMATICA PARAGOMINAS LTDA,AS267336 RED SHOPPING INFORMATICA PARAGOMINAS LTDA,False,False,False,45.234.16.129
-172.80.117.43:20058,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.111.211
-5.199.239.69:1080,Ukraine,Lviv,Lviv,TELCOM,Telecomunikatsiina Companiya Ltd,"AS49984 ""Telecomunikatsiina Companiya"" Ltd",False,False,False,5.199.239.69
-104.222.245.104:20118,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,True,172.80.117.43
-144.168.125.131:20191,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.200.105
-104.222.242.137:20067,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.111.220
-152.70.237.238:3128,South Korea,Seoul,Seoul,Oracle Corporation,Oracle Cloud Infrastructure (ap-seoul-1),AS31898 Oracle Corporation,False,True,True,104.28.217.213
-41.72.199.210:1080,Kenya,Nairobi County,Imara Daima Estate,Maintainer Liquid Telecommunications Operations Limited,,AS30844 Liquid Telecommunications Ltd,False,False,False,41.72.199.210
+65.21.252.66:10806,Finland,Uusimaa,Helsinki,Hetzner Online GmbH,Hetzner,AS24940 Hetzner Online GmbH,False,True,True,187.14.242.80
+216.51.177.106:1080,United States,Iowa,Boone,Aureon Network Services,Aureon Network Services,AS5056 Aureon Network Services,False,False,True,216.51.177.106
 148.230.242.66:1080,Mexico,Jalisco,Guadalajara,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,False,148.230.242.66
-102.211.145.29:1080,Kenya,Nairobi County,Nairobi,Unwired Communications Ltd,,AS328490 Unwired Communications Limited,False,False,False,102.68.77.165
-115.74.200.4:1080,Vietnam,Ho Chi Minh,Ho Chi Minh City,VIETELxdsl,xDSL Services,AS7552 Viettel Group,False,False,True,115.74.200.4
-174.64.199.79:4145,United States,Florida,Pensacola,Cox Communications Inc.,Cox Communications Inc.,"AS22773 Cox Communications, LLC",False,False,True,174.64.199.79
-1.1.176.87:1080,Thailand,Bangkok,Pathum Wan,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,False,1.1.176.87
-203.189.155.68:1080,Cambodia,Phnom Penh,Phnom Penh,COGETEL Co,Cogetel Ltd,"AS23673 Cogetel Online, Cambodia, ISP",False,False,True,203.189.155.68
-164.160.137.40:1080,Comoros,Grande Comore,Moroni,TELECOM COMORES S.A (TELCO S.A),,AS328061 TELECOM COMORES S.A (TELCO S.A),True,False,False,164.160.137.40
-103.36.11.18:8199,Indonesia,Banten,Rangkasbitung,PT Awinet Global Mandiri,,AS133360 PT Awinet Global Mandiri,False,False,True,103.36.11.18
-102.207.176.52:1080,Comoros,Grande Comore,Moroni,TELECOM COMORES S.A (TELCO S.A),Daghonet,AS328061 TELECOM COMORES S.A (TELCO S.A),False,False,False,102.207.176.52
-105.224.81.184:1080,South Africa,Gauteng,Pretoria,Telkom SA Ltd,Telkom Internet Broadband 105,AS37457 Telkom SA Ltd.,False,False,False,105.224.81.184
-177.253.115.250:1080,Colombia,Bogota D.C.,Bogotá,Colombia Móvil,Inmunizadora De Maderas Serrano Gomez SA,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,False,177.253.115.250
-124.41.240.190:1080,Nepal,Bagmati Province,Hetauda,WorldLink Communications,,AS17501 WorldLink Communications Pvt Ltd,False,False,False,124.41.240.190
-123.253.0.66:1080,Bangladesh,Khulna Division,Khulna,DB Technologies,DB Technologies,AS9288 DB Technologies,False,False,False,123.253.3.19
-197.232.77.212:1080,Kenya,Nairobi County,Nairobi,Jamii Telecommunications Limited,Faiba Home,AS36866 Jamii Telecommunications Limited,False,False,False,197.232.77.212
-45.192.98.172:1080,Hong Kong,Central and Western,Central,Vapeline Technology,,AS401701 cognetcloud INC,False,True,True,45.192.98.172
-103.148.44.169:1080,Indonesia,Jambi,Sarolangun,PT BUANA VISUALNET SENTRA,,AS139982 PT Buana Visualnet Sentra,False,False,False,103.148.44.169
-47.247.131.98:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.131.98
-213.231.6.18:1080,Ukraine,Odesa,Odesa,"TOV TRK ""Briz""",Briz,AS34661 BREEZE NETWORK,False,False,False,213.231.6.18
-47.247.130.50:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.130.50
-89.168.67.102:1080,Germany,Hesse,Frankfurt am Main,Oracle Corporation,Oracle Cloud Infrastructure (eu-frankfurt-1),AS31898 Oracle Corporation,False,True,True,89.168.67.102
-104.222.242.139:20005,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.221.130.91
-102.0.11.6:1080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,False,102.0.11.6
-45.188.125.183:1080,Mexico,San Luis Potosí,Ciudad Valles,Digy Networks,Digy Networks,AS265606 DIGY NETWORKS,False,False,False,45.188.125.183
-175.29.174.122:1080,Bangladesh,Dhaka Division,Dhaka,Access Telecom (BD) Ltd,Access Telecom (BD) Ltd,AS17469 Access Telecom (BD) Ltd.,False,False,False,175.29.174.122
-195.66.181.58:1080,Montenegro,Podgorica,Podgorica,Crnogorski Telekom a.d.Podgorica,Elkos ILL,AS8585 Crnogorski Telekom a.d.Podgorica,False,False,False,195.66.181.58
-163.61.54.211:1080,Indonesia,North Sulawesi,Passi,PT NETWORK SOLUTION PERSADA,Indonesia Network Information Center,AS153577 PT NETWORK SOLUTION PERSADA,False,False,True,163.61.54.211
-129.222.104.149:1080,Niger,Niamey,Niamey,Space Exploration Technologies Corporation,"SpaceX Services, Inc.",AS14593 Space Exploration Technologies Corporation,False,False,False,129.222.104.149
-216.234.216.39:1080,Malawi,Central Region,Lilongwe,Space Exploration Technologies Corporation,SpaceX Starlink,AS14593 Space Exploration Technologies Corporation,False,False,True,216.234.216.39
-46.99.181.38:1080,Kosovo,Pristina,Pristina,IPKO Telecommunications LLC,IPKO,AS21246 IPKO Telecommunications LLC,False,False,False,46.99.181.38
-95.84.178.39:1080,Russia,Moscow,Moscow,NCNET,,AS42610 OJSC National Cable Networks,False,False,True,95.84.178.39
-177.253.144.138:1080,Colombia,Antioquia,Medellín,EPM Telecomunicaciones S.A. E.S.P.,Colombia Móvil,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,False,177.253.144.138
-178.158.197.164:1080,Ukraine,Kyiv Oblast,Petropavlivska Borshchahivka,Maximum-Net LLC,Maximum-Net LLC,AS43139 Maximum-Net LLC,False,False,False,178.158.197.164
-177.20.183.4:1080,Brazil,São Paulo,Piracicaba,PORTAL QUEOPS TELECOMUNICAÇÕES E SERVIÇOS,Portal Queops Telecomunicacoes Ltda,AS263035 PORTAL QUEOPS TELECOMUNICACOES LTDA,False,False,False,177.20.180.108
-72.131.213.139:1080,United States,Texas,Austin,Spectrum,Board USA,AS11427 Charter Communications Inc,False,False,True,72.131.213.139
-103.155.185.26:1088,Bangladesh,Dhaka Division,Dhaka,BCL Online Service,A M Kamal Uddin Selim,AS141181 BCL Online Service,False,False,True,103.155.185.103
-104.222.245.109:20148,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.127.163
-38.244.29.162:1080,United States,California,Los Angeles,NetLab Global,NetLab Global,AS979 NetLab Global,False,False,False,38.213.238.252
-47.247.131.82:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.131.82
-104.222.242.132:20000,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,True,104.221.130.90
-104.222.239.115:20136,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.125.103
-68.104.184.104:1080,United States,Arizona,Phoenix,Cox Communications Inc.,Cox Communications Inc,"AS22773 Cox Communications, LLC",False,False,True,68.104.184.104
-85.153.171.121:1080,Turkey,Istanbul,Beyoğlu,Superonline Iletisim Hizmetleri A.S.,Superonline Iletisim Hizmetleri,AS34984 Superonline Iletisim Hizmetleri A.S.,False,False,False,85.153.171.121
-102.207.252.20:1080,Nigeria,Lagos,Lagos,Fibernet Broadband Ltd,Fibernet Broadband Ltd,AS329487 Fibernet Broadband Ltd,False,False,False,102.207.252.20
-178.253.103.252:1080,Syria,Aleppo Governorate,Aleppo,190 Inetnet Service Provider,,AS29256 STE PDN Internal AS,False,False,False,178.253.103.252
-113.176.118.150:1080,Vietnam,Da Nang,Da Nang,VNPT,Vietnam Posts and Telecommunications Group,AS45899 VNPT Corp,False,False,True,113.176.118.150
-65.21.252.66:10805,Finland,Uusimaa,Helsinki,Hetzner Online GmbH,Hetzner,AS24940 Hetzner Online GmbH,False,True,True,138.199.60.34
-203.126.132.126:1080,Singapore,Central Singapore,Singapore,SingNet Pte Ltd,SingNet Pte Ltd,AS3758 SingNet,False,False,False,203.126.132.126
-103.151.75.21:2025,Bangladesh,Rajshahi Division,Shibganj,Md Kamrul Islam,,AS135341 Orange Communication,False,False,True,45.117.62.24
-45.198.20.28:1080,Indonesia,West Java,Bekasi,PT IKHLAS CIPTA TEKNOLOGI,,AS140457 PT Ikhlas Cipta Teknologi,False,False,True,45.198.20.28
-61.7.143.134:1080,Thailand,Suphan Buri,Suphan Buri,National Telecom Public Company Limited,National Telecom Public Company Limited,AS131090 National Telecom Public Company Limited,False,False,False,61.7.143.134
-46.19.105.157:1080,France,Pays de la Loire,Saint-Hilaire de Talmont,Eurofiber France SAS,Eurofiber France,AS200780 Eurofiber France SAS,False,False,False,46.19.105.157
-47.247.130.122:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.130.122
-66.94.112.133:1088,United States,Washington,Seattle,Contabo Inc.,Contabo Inc,AS40021 Contabo Inc.,False,True,True,66.94.112.133
-118.71.50.229:1080,Vietnam,Hanoi,Hanoi,Vietnam Internet Network Information Center,,AS18403 FPT Telecom Company,False,False,False,118.71.50.229
-109.107.166.207:30385,The Netherlands,North Holland,Amsterdam,Servers Tech Fzco,Servers Tech Fzco,AS216071 SERVERS TECH FZCO,False,True,True,109.107.166.207
-149.88.72.174:5555,Hong Kong,Kwai Tsing District,Kwai Chung,cognetcloud INC,"HONGKONG CLOUD NETWORK TECHNOLOGY CO., LIMITED",AS401696 cognetcloud INC,False,True,True,149.88.72.174
-68.183.7.53:9100,The Netherlands,North Holland,Amsterdam,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,5.2.69.86
-43.131.25.228:9000,Germany,Hesse,Frankfurt am Main,Aceville Pte.ltd,,"AS132203 Tencent Building, Kejizhongyi Avenue",False,True,True,43.131.25.228
-47.247.129.162:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.129.162
-185.151.86.121:3699,Ukraine,Cherkasy Oblast,Horodyshche,Omega Telecom,Omega Telecom LLC,AS199995 Omega Telecom LLC,False,False,True,31.128.249.254
-62.162.197.140:1080,North Macedonia,Strumica,Strumica,Makedonski Telekom AD-Skopje,MTNET,AS6821 Makedonski Telekom AD-Skopje,False,False,False,62.162.197.140
-36.37.224.122:1080,Cambodia,Phnom Penh,Phnom Penh,"VIETTEL (CAMBODIA) PTE., LTD","Viettel (cambodia) Pte., Ltd.",AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.,False,False,False,36.37.224.122
-37.128.252.5:1080,Taiwan,Taiwan,Taipei,Akile LTD,Akile LTD,AS61112 AKILE LTD,False,False,True,37.128.252.5
-47.247.130.62:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.130.62
-104.248.151.220:57554,Singapore,South West,Singapore,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,104.248.151.220
-201.4.65.79:46266,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,191.44.71.166
-131.222.244.3:9999,Türkiye,Istanbul,Istanbul,E Sim international LLC,E Sim international LLC,AS214095 E Sim international LLC,False,False,True,131.222.244.3
-188.233.187.89:1080,Russia,Volgograd Oblast,Volgograd,"CJSC ""ER-Telecom Holding"" Volgograd branch","JSC ""ER-Telecom Holding"" Volgograd Branch","AS39435 JSC ""ER-Telecom Holding""",False,False,True,188.233.187.89
-172.80.117.43:20040,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.245.109
-188.17.153.86:11080,Russia,Perm Krai,Perm,Rostelecom networks,Dynamic distribution IPs for broadband services,AS12389 PJSC Rostelecom,False,False,True,188.17.153.86
-217.113.119.222:1080,Russia,Samara Oblast,Tolyatti,Infoline networks,Infoline Ltd.,AS8416 InfoLada Ltd,False,False,True,217.113.119.222
-177.26.117.41:1080,Brazil,São Paulo,São Paulo,Vivo,TELEF�NICA BRASIL S.A,AS26599 TELEFÔNICA BRASIL S.A,False,False,False,177.26.117.41
-188.132.249.148:2026,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,Guneydogu Telekom int.bil. ve ilt. hiz. tic. ltd. sti,AS216472 High Speed For Internet Services L.L.C,False,False,True,188.132.249.148
-45.127.223.206:1080,India,Rajasthan,Kota,Champion Computers,Kappa  Private Limited,AS45433 Kappa Internet Services Private Limited,False,False,False,45.127.223.206
-123.253.63.150:1250,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.174
-192.232.48.27:1080,Indonesia,Lampung,Pringsewu,PT Axindo Infinitas Network,,AS142201 PT Axindo Infinitas Network,False,False,True,192.232.48.69
+178.253.99.68:1080,Syria,Damascus Governorate,Damascus,190 Inetnet Service Provider,,AS29256 STE PDN Internal AS,False,False,False,178.253.99.68
+91.243.98.96:2080,Russia,Rostov Oblast,Rostov-on-Don,"Special Engineering and Design Bureau ""Orbita"" JSC","Special Engineering and Design Bureau ""Orbita"" JSC",AS61360 ISP Orbita JSC,False,False,True,91.243.98.96
+20.83.154.79:7070,United States,Virginia,Boydton,Microsoft Corporation,Microsoft Azure Cloud (eastus),AS8075 Microsoft Corporation,False,True,True,20.83.154.79
+123.58.219.171:10808,Hong Kong,Kowloon,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ucloud Information Technology (hk) Limited,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,False,True,True,123.58.219.171
+81.23.182.162:1080,Russia,Samara Oblast,Tolyatti,Infoline networks,,AS8416 InfoLada Ltd,False,False,True,81.23.182.162
+130.255.95.177:4080,Iraq,Erbil Governorate,Erbil,Tarin General Trading and Setting Up Internet Device LTD,Tarin General Trading and Setting Up Internet Device LTD,AS197882 Tarin General Trading and Setting Up Internet Device LTD,False,False,True,130.255.95.177
+101.36.104.46:10808,Japan,Tokyo,Tokyo,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ucloud Information Technology,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,False,True,True,101.36.104.46
+185.242.233.211:5555,Hong Kong,Sha Tin,Fo Tan,Cloudie Limited,TEN,AS55933 Cloudie Limited,False,True,False,43.230.9.133
+91.237.241.106:1080,Ukraine,Lviv,Yavoriv,NETSTAR,Suprovich Natalya Petrivna PE,AS3255 UARNet-Eksintech,False,False,False,91.237.241.106
+121.169.46.116:1090,South Korea,Gyeonggi-do,Suwon,Korea Telecom,Sudogwongangnambonbujang,AS4766 Korea Telecom,False,False,True,121.169.46.116
+94.228.240.23:1080,Russia,Moscow,Moscow,TZ-Telecom Address,JSC TZ-Telecom,AS15672 OOO Telecom TZ,False,False,True,94.228.240.23
+128.199.202.122:1080,Singapore,South West,Singapore,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,128.199.202.122
+138.199.25.13:3904,Singapore,North West,Singapore,DataCamp Limited,Cdn77 SGP,AS60068 Datacamp Limited,False,True,True,138.199.25.13
+148.230.168.184:1080,Mexico,Jalisco,Zapopan2,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,False,148.230.168.184
+199.180.129.49:1080,Indonesia,Jakarta,Jakarta,Wowrack.com,PT. Wowrack Indonesia,AS58381 Wow Internet Indonesia,False,True,True,199.180.129.49
+83.172.43.66:1080,Russia,Tomsk Oblast,Tomsk,NEOTELECOM,,AS44417 JSC Neotelecom,False,False,True,83.172.43.66
+212.112.106.79:1080,Kyrgyzstan,Bishkek,Bishkek,AKNET Ltd.,AkNet,AS12764 AKNET Ltd.,False,False,False,212.112.106.79
+183.80.218.13:1080,Vietnam,Hanoi,Hanoi,FPT Telecom Company,Vietnam Internet Network Information Center,AS18403 FPT Telecom Company,False,False,False,183.80.218.13
+103.76.149.140:1080,Indonesia,Jakarta,Jakarta,PT. Java Digital Nusantara,Javadigital,AS135477 PT. Java Digital Nusantara,False,False,True,103.76.149.140
+78.154.184.205:1080,Ukraine,Lviv,Lviv,Eurotranstelecom,,AS35320 Eurotranstelecom Ltd,False,False,False,78.154.184.205
+157.20.27.117:1080,India,Maharashtra,Mumbai,Intech Online Private Limited,Manndeshi Guru NET Private Limited,AS58678 Intech Online Private Limited,False,False,True,157.20.27.117
+90.150.21.88:1080,Russia,Yamalo-Nenets,Salekhard,YANFES deaprtment,Dynamic distribution IPs for broadband services,AS12389 PJSC Rostelecom,False,False,True,90.150.21.88
+43.247.36.82:1080,Indonesia,West Java,Bekasi,Maxindo,,AS38320 PT Maxindo Mitra Solusi,False,False,False,43.247.36.82
 77.95.58.139:1080,Kyrgyzstan,Bishkek,Bishkek,ElCat LIR,,AS42837 Extra Line LLC,False,False,False,77.95.58.139
-197.248.17.131:1080,Kenya,Nairobi County,Nairobi,Safaricom Limited,Safaricom Limited,AS37061 Safaricom Limited,False,False,False,197.248.17.131
+70.190.151.206:1080,United States,Arizona,Phoenix,Cox Communications Inc.,Cox Communications,"AS22773 Cox Communications, LLC",False,False,False,70.190.151.206
+1.1.176.212:1080,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,False,1.1.176.212
+203.189.155.68:1080,Cambodia,Phnom Penh,Phnom Penh,COGETEL Co,Cogetel Ltd,"AS23673 Cogetel Online, Cambodia, ISP",False,False,True,203.189.155.68
 80.72.180.122:1080,Kyrgyzstan,Bishkek,Bishkek,OJSC Kyrgyztelecom,,AS12997 OJSC Kyrgyztelecom,False,False,True,80.72.180.122
-103.125.148.219:1080,Philippines,Mimaropa,Bagong Sikat,NewMountainView Satellite Corporation,Terraserv Technologies Inc,AS135345 NewMountainView Satellite Corporation,False,False,False,103.125.148.219
-152.67.221.233:8008,South Korea,Gangwon-do,Chuncheon,Oracle Corporation,Oracle Cloud Infrastructure (ap-chuncheon-1),AS31898 Oracle Corporation,False,True,True,104.28.239.59
-1.10.186.131:1080,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,False,1.10.186.131
 154.126.213.152:1080,South Africa,Northern Cape,Kimberley,JENNY INTERNET (PTY) LTD,JennySHO2,AS327750 JENNY INTERNET (PTY) LTD,False,False,True,154.126.213.152
-118.179.205.174:2080,Bangladesh,Dhaka Division,Dhaka,dhakaCom Limited,DhakaCom Limited,AS23956 AmberIT Limited,False,False,True,118.179.205.174
-188.113.171.120:1080,Russia,Sakhalin Oblast,Yuzhno-Sakhalinsk,Sakhalin Cable Telesystems Ltd,Sakhalin Cable Telesystems Ltd,AS51004 Sakhalin Cable Telesystems Ltd,False,False,True,188.113.171.120
-202.5.56.148:1080,Bangladesh,Chittagong,Chittagong,BBTS-NEW,,AS45326 Broad Band Telecom Services Ltd,False,False,False,202.5.56.148
-203.126.132.154:1080,Singapore,Central Singapore,Singapore,SingNet Pte Ltd,SingNet Pte Ltd,AS3758 SingNet,False,False,False,203.126.132.154
-123.136.128.178:1080,India,Uttar Pradesh,Noida,Tikona Infinet Ltd.,TIKONAINFINET,AS45528 Tikona Infinet Ltd.,False,False,False,123.136.128.178
-102.0.22.208:1080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,False,102.0.22.208
-102.223.120.77:1080,Comoros,Anjouan,Pajé,TELECOM COMORES S.A (TELCO S.A),Ubiquiti 2 Entreprise,AS328061 TELECOM COMORES S.A (TELCO S.A),False,False,False,102.223.120.77
-104.223.85.184:1080,Canada,Ontario,Toronto,HostPapa,,AS36352 HostPapa,False,True,True,104.223.85.170
-104.222.247.147:20162,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.195.90
-187.251.233.237:1080,Mexico,Chiapas,Tuxtla Gutiérrez,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,False,187.251.233.237
-45.198.11.115:1082,Indonesia,Central Java,Colomadu,PT Jaringan Lintas Artha,,AS142386 PT JARINGAN LINTAS ARTHA,False,False,True,45.198.11.115
-104.221.130.94:20063,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.111.215
-69.87.202.3:20074,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.115.214
-23.141.116.9:9000,Vietnam,Hanoi,Dương Nội,Minium NET LLC,Location Powell LLC,AS153391 MINIUM NET LLC,False,True,True,23.141.116.9
-144.168.125.131:20990,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,198.3.125.8
+47.245.99.1:1080,Singapore,North West,Singapore,"Alibaba (US) Technology Co., Ltd.",Alibaba.com LLC,"AS45102 Alibaba (US) Technology Co., Ltd.",False,True,True,58.27.202.26
+103.118.85.75:1080,Bangladesh,Rajshahi Division,Joypur Hāt,Abuzz IT Limited,ABUZZITLIMITED,AS137961 MD. Mokhlesur Rahman,False,False,True,103.118.85.128
+210.87.93.117:1080,Indonesia,Lampung,Menggala,PT Indo Telemedia Solusi,PT. INDONET DATA BERSAMA,AS149360 PT Indo Telemedia Solusi,False,False,False,210.87.93.117
+45.137.98.74:1080,Germany,Hesse,Frankfurt am Main,Ferdinand Zink trading as Tube-Hosting,,AS49581 Ferdinand Zink trading as Tube-Hosting,False,True,False,45.137.98.74
+58.186.234.187:1080,Vietnam,Hanoi,Hanoi,FPT Telecom Company,Vietnam Internet Network Information Center,AS18403 FPT Telecom Company,False,False,False,58.186.234.187
+65.21.252.66:10802,Finland,Uusimaa,Helsinki,Hetzner Online GmbH,Hetzner,AS24940 Hetzner Online GmbH,False,True,True,37.77.56.132
+178.237.2.126:1080,Italy,Lazio,Rome,Playnet S.R.L.,Calosi,AS13284 Playnet S.R.L.,False,False,True,178.237.2.123
+110.76.144.112:1080,Indonesia,West Nusa Tenggara,Juranalas,PT Pika Media Komunika,,AS140481 PT Tonggak Teknologi Netikom,False,True,True,110.76.144.112
+102.0.36.204:1080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,False,102.0.36.204
+78.187.157.235:1080,Türkiye,Erzincan,Erzincan,Turk Telekomunikasyon A.S,TurkTelecom,AS9121 Turk Telekomunikasyon Anonim Sirketi,False,False,True,78.187.157.235
+102.0.36.82:1080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,False,102.0.36.82
+178.237.2.123:1080,Italy,Lazio,Rome,Playnet S.R.L.,Calosi,AS13284 Playnet S.R.L.,False,False,True,178.237.2.123
+202.166.206.140:1080,Nepal,Bagmati Province,Kathmandu,WorldLink Communications,,AS17501 WorldLink Communications Pvt Ltd,False,False,False,202.166.206.140
+195.151.240.233:10808,Russia,Moscow,Moscow,ROSPRINT,LLC Equant /Russia,AS2854 LLC Orange Business Services,False,False,False,95.85.230.80
+116.50.209.234:1080,Philippines,Metro Manila,Manila,"Eastern Telecommunications Philippines, Inc.","Eastern Telecommunications Philippines, Inc","AS9658 Eastern Telecoms Phils., Inc.",False,False,False,116.50.209.234
+80.225.224.2:10808,India,Maharashtra,Mumbai,Oracle Corporation,Oracle Cloud Infrastructure (ap-mumbai-1),AS31898 Oracle Corporation,False,True,True,80.225.224.2
+185.199.97.65:1080,Ukraine,Kyiv Oblast,Vita-Poshtova,Maximum-Net LLC,Maximum-Net LLC,AS43139 Maximum-Net LLC,False,False,False,185.199.97.65
+221.133.129.35:1080,South Korea,Seoul,Seoul,SK Broadband Co Ltd,TBROAD DobongGangbukGwangjinSeongdong,AS9689 SK Broadband Co Ltd,False,False,True,221.133.129.35
+103.125.148.219:1080,Philippines,Mimaropa,Bagong Sikat,NewMountainView Satellite Corporation,Terraserv Technologies Inc,AS135345 NewMountainView Satellite Corporation,False,False,False,103.125.148.219
+103.155.185.26:1088,Bangladesh,Dhaka Division,Dhaka,BCL Online Service,A M Kamal Uddin Selim,AS141181 BCL Online Service,False,False,True,103.155.185.41
+103.17.215.9:20021,Cambodia,Phnom Penh,Phnom Penh,WiCAM Corporation Ltd,WiCAM Corporation Ltd.,AS24492 WiCAM Corporation Ltd.,False,False,True,103.17.215.9
+78.26.220.137:1080,Ukraine,Odesa,Odesa,Renome-Service: Joint Multimedia Cable Network,,AS34187 LLC Renome-Service,False,False,False,78.26.220.137
+109.100.133.66:1080,Romania,Timiș County,Timișoara,Romtelecom1,,AS9050 Orange Romania S.A.,False,False,False,109.100.133.66
+103.252.171.251:1080,India,Maharashtra,Nagpur,UCN CABLE NETWORK PVT. LTD,UCN Cable Network Pvt. Ltd.,AS133007 UCN CABLE NETWORK PVT. LTD,False,False,False,103.252.171.251
+217.67.182.6:1080,Russia,Moscow,Moscow,Mastertel ISP,,AS29226 JSC Mastertel,False,False,True,217.67.182.6
+202.166.217.14:1080,Nepal,Bagmati Province,Kathmandu,WorldLink Communications,,AS17501 WorldLink Communications Pvt Ltd,False,False,False,202.166.217.14
+115.75.38.173:1080,Vietnam,Bình Dương Province,Thuận An,VIETELxdsl,xDSL Services,AS7552 Viettel Group,False,False,False,115.75.38.173
+94.45.85.252:1080,Ukraine,Kyiv City,Kyiv,"""Sunline.net.ua"" LTD",sunline.net.ua,"AS47678 ""Sunline.net.ua"" LTD",False,False,False,94.45.85.252
+62.204.35.81:1080,United States,Georgia,Atlanta,BlueVPS OU,BlueVPS OU,AS62005 BlueVPS OU,False,True,False,62.204.35.198
+176.62.237.51:1080,Czechia,Central Bohemia,Příbram,IP4ISP z.s.p.o,LuckyNet s.r.o.,AS49985 IP4ISP z.s.p.o,False,False,True,176.62.237.51
+92.36.202.20:1080,Bosnia and Herzegovina,Federation of Bosnia and Herzegovina,Sarajevo,BH Telecom d.d. Sarajevo,Users With Static,AS9146 BIHNET Autonomus System,False,False,False,92.36.202.20
+202.74.203.17:1080,New Zealand,Auckland,Auckland,Devoli LTD,DevoliEngine,AS45177 Devoli,False,False,True,202.74.203.17
+95.31.52.151:1080,Russia,Bryansk Oblast,Bryansk,"PJSC ""Vimpelcom""",Corbina Broadband,"AS8402 PJSC ""Vimpelcom""",False,False,True,195.178.4.154
+178.253.99.241:1080,Syria,Damascus Governorate,Damascus,190 Inetnet Service Provider,,AS29256 STE PDN Internal AS,False,False,False,178.253.99.241
+103.103.146.149:7080,Indonesia,Bangka–Belitung Islands,Pangkalpinang,ARTAMEDIANET,,AS136861 PT. ARTAMEDIA CITRA TELEMATIKA INDONESIA,False,False,True,103.103.146.161
+94.41.108.161:1080,Russia,Bashkortostan Republic,Sterlitamak,"JSC ""Ufanet""",JSC Ufanet,"AS24955 JSC ""Ufanet""",False,False,True,94.41.108.161
+213.27.29.153:51000,Russia,Rostov Oblast,Rostov-on-Don,Rostov-GSPD,,AS8359 MTS PJSC,True,False,True,213.27.29.153
+95.31.19.190:1080,Russia,Moscow,Moscow,CORBINA-BROADBAND,,"AS8402 PJSC ""Vimpelcom""",False,False,True,195.178.4.147
+27.110.158.162:1080,Philippines,Metro Manila,Makati City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,False,27.110.158.162
+213.109.69.84:1080,Kyrgyzstan,Bishkek,Bishkek,AKNET Ltd.,AKNET Ltd.,AS12764 AKNET Ltd.,False,False,False,213.109.69.84
+119.46.180.250:1080,Thailand,Bangkok,Din Daeng,True Internet Corporation CO. Ltd.,"True Internet Co., Ltd.","AS7470 TRUE INTERNET Co.,Ltd.",False,False,False,119.46.180.250
+163.223.231.121:59118,Vietnam,Gia Lai,Phù Mỹ,Tino Group Joint Stock Company,Le Gia Technology Company Limited,AS135983 Tino Group Joint Stock Company,False,False,True,163.223.231.121
+183.81.51.219:1080,Vietnam,Hanoi,Hanoi,FPT Telecom Company,Vietnam Internet Network Information Center,AS18403 FPT Telecom Company,False,False,False,183.81.51.219
+37.53.66.116:1080,Ukraine,Kyiv City,Kyiv,UKRTELECOM,JSC Ukrtelecom,"AS6849 JSC ""Ukrtelecom""",False,False,False,37.53.66.116
+212.112.115.242:1080,Kyrgyzstan,Bishkek,Bishkek,AKNET Ltd.,Kyrgyz -Turkey University,AS12764 AKNET Ltd.,False,False,False,212.112.115.242
+87.76.138.212:1080,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,False,87.76.138.212
+103.142.255.32:1080,Indonesia,East Java,Madiun,PT.CITRA BERDIKARI NUSANTARA,,AS139381 PT.CITRA BERDIKARI NUSANTARA,False,False,True,103.142.255.81
+61.247.178.146:1080,Bangladesh,Dhaka Division,Dhaka,OptiMax Communication Ltd,OptiMax Communication Ltd,AS38031 OptiMax Communication Ltd.,False,False,True,61.247.178.145
+163.223.231.155:59152,Vietnam,Gia Lai,Phù Mỹ,Tino Group Joint Stock Company,Le Gia Technology Company Limited,AS135983 Tino Group Joint Stock Company,False,False,True,163.223.231.155
+95.56.242.36:1080,Kazakhstan,Almaty,Almaty,JSC Kazakhtelecom,ITSpace,AS9198 JSC Kazakhtelecom,False,False,False,89.218.13.124
+178.158.198.212:1080,Ukraine,Kyiv Oblast,Petropavlivska Borshchahivka,Maximum-Net LLC,Maximum-Net LLC,AS43139 Maximum-Net LLC,False,False,False,178.158.198.212
+132.145.50.180:80,United Kingdom,England,London,Oracle Corporation,Oracle Cloud Infrastructure (uk-london-1),AS31898 Oracle Corporation,False,True,False,132.145.50.180
+148.227.101.68:1080,Colombia,Bogota D.C.,Bogota,Starlink Chile SPA,Starlink Colombia,AS14593 Space Exploration Technologies Corporation,False,False,False,148.227.101.68
+62.33.159.119:1080,Russia,Kursk Oblast,Kursk,TRANS-TELECOM,LLC Baikal Dialog,AS20485 Joint Stock Company TransTeleCom,False,False,False,62.33.159.102
+189.90.114.12:1080,Brazil,Minas Gerais,Leopoldina,Brasilnet Telecomunicações Ltda ME,Brasilnet Telecomunicações Ltda ME,AS262808 Brasilnet Telecomunicações Ltda ME,False,False,False,189.90.114.12
+213.6.241.27:1080,Palestine,Ramallah and al-Bireh Governorate,Ramallah,Palestine Telecommunications Company,DSL -PALTEL,AS12975 PALTEL Autonomous System,False,False,False,213.6.241.27
+79.136.112.244:1080,Sweden,Västra Götaland County,Gothenburg,Bahnhof Internet,Bahnhof AB,AS8473 Bahnhof AB,False,False,False,79.136.112.244
+115.127.53.114:1080,Bangladesh,Dhaka Division,Dhaka,BRACNet Limited,bracNet,AS24342 BRACNet Limited,False,False,True,115.127.53.114
+158.101.99.182:1080,United States,Virginia,Ashburn,Oracle Corporation,Oracle Cloud Infrastructure (us-ashburn-1),AS31898 Oracle Corporation,False,True,True,158.101.99.182
+129.222.104.24:1080,Niger,Niamey,Niamey,Space Exploration Technologies Corporation,"SpaceX Services, Inc.",AS14593 Space Exploration Technologies Corporation,False,False,False,129.222.104.24
+5.167.171.79:1080,Russia,Kirov Oblast,Kirov,"CJSC ""ER-Telecom Holding"" Kirov branch","JSC ""ER-Telecom Holding"" Kirov Branch","AS41727 JSC ""ER-Telecom Holding""",False,False,True,5.167.171.79
+103.81.70.71:1080,Bangladesh,Dhaka Division,Dhaka,"Independent Univeristy, Bangladesh","Independent Univeristy, Bangladesh","AS136134 Independent Univeristy, Bangladesh",False,False,True,103.81.70.71
+102.17.10.229:1080,Madagascar,Vakinankaratra,Antsirabe,Telecom Malagasy,Telecom Malagasy,AS37054 Telecom Malagasy,False,False,False,102.17.10.229
+193.33.157.114:1080,Syria,Aleppo Governorate,Aleppo,High Speed For Internet Services L.L.C,Enflow B.V,AS216472 High Speed For Internet Services L.L.C,False,False,True,79.98.32.55
+81.211.26.237:1080,Russia,Moscow,Moscow,"PJSC ""Vimpelcom""",Sovintel EDN,"AS3216 PJSC ""Vimpelcom""",False,False,True,81.211.26.237
+102.17.212.117:1080,Madagascar,Analamanga,Antananarivo,Telecom Malagasy,Telma Madagascar,AS37054 Telecom Malagasy,False,False,False,102.17.212.117
+103.96.233.10:1080,Afghanistan,Kabul,Kabul,Easy Connect- ISP,Easyconnectisp,AS133894 Easy Connect- ISP,False,False,True,103.96.233.10
+47.247.129.182:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.129.182
+103.191.218.119:69,Indonesia,West Java,Kuningan,PT Replay Inti Media,PT Replay Inti Media,AS149930 PT Replay Inti Media,False,False,True,103.191.218.119
+103.176.187.228:9090,India,Maharashtra,Pune,Limerick Technologies Pvt Ltd,Msa14,AS138311 Limerick Technologies Pvt Ltd,False,False,True,103.176.187.228
+124.41.240.190:1080,Nepal,Bagmati Province,Hetauda,WorldLink Communications,,AS17501 WorldLink Communications Pvt Ltd,False,False,False,124.41.240.190
+176.197.114.86:1080,Russia,Kemerovo Oblast,Prokopyevsk,Goodline.info,,AS39927 E-Light-Telecom Ltd.,False,False,True,176.197.114.86
+182.253.143.241:10810,Indonesia,Central Java,Semarang,Biznet Networks,Prepaid,AS17451 BIZNET NETWORKS,False,False,False,182.253.143.241
+89.168.67.102:1080,Germany,Hesse,Frankfurt am Main,Oracle Corporation,Oracle Cloud Infrastructure (eu-frankfurt-1),AS31898 Oracle Corporation,False,True,True,89.168.67.102
+103.101.233.73:1080,India,Maharashtra,Navi Mumbai,Netbeats Infoway Pvt. Ltd.,Netbeats Infoway Pvt. Ltd.,AS137004 Netbeats Infoway Pvt. Ltd.,False,False,False,103.123.157.2
+94.19.13.170:1080,Russia,St. Petersburg,St Petersburg,SkyNet LLC,SkyNet Networks,AS35807 SkyNet Ltd.,False,False,True,94.19.13.170
+185.47.162.118:1080,Hungary,Bács-Kiskun,Baja,V-T KOM Ipari,Comunique Telecommunications Ltd.,AS47169 Pro-M Zrt.,False,False,False,185.47.162.118
+149.88.72.174:5555,Hong Kong,Kwai Tsing District,Kwai Chung,cognetcloud INC,"HONGKONG CLOUD NETWORK TECHNOLOGY CO., LIMITED",AS401696 cognetcloud INC,False,True,True,149.88.72.174
+162.254.178.133:1080,Canada,Ontario,Ignace,Celerity Telecom,Celerity Telecom,AS397128 Celerity Telecom,False,False,True,162.254.178.133
+103.144.174.124:1080,Indonesia,Banten,Tangerang,PT. Indonesia Comnets Plus,,AS9341 PT INDONESIA COMNETS PLUS,False,False,True,103.144.174.124
+180.148.4.168:1080,Vietnam,Ho Chi Minh City (HCMC),Bến Cát,VNTT,,AS45557 Vietnam Technology and Telecommunication JSC,False,False,False,180.148.4.168
+71.44.207.66:1080,United States,California,Bakersfield,Spectrum,Bright House,"AS33363 Charter Communications, Inc",False,False,True,71.44.207.66
+79.98.32.62:1080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,79.98.32.62
+183.106.215.208:1080,South Korea,Gyeongsangbuk-do,Yeongyang-gun,Korea Telecom,Kornet,AS4766 Korea Telecom,False,False,True,59.24.42.101
+34.124.190.108:8080,Singapore,Central Singapore,Singapore,Google LLC,Google Cloud (asia-southeast1),AS396982 Google LLC,False,True,True,171.25.193.81
 47.247.130.14:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.130.14
-104.222.245.109:20040,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.245.109
-69.87.200.101:20991,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,161.77.166.213
-69.87.200.101:20084,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.115.222
-31.14.20.246:1080,Romania,Buzău County,Râmnicu Sărat,Smart Enkrpyted,SC Smart Enkrypted SRL,AS9050 Orange Romania S.A.,False,False,False,31.14.20.246
-92.205.186.129:1080,France,Grand Est,Strasbourg,Host Europe GmbH,Host Europe GmbH,AS21499 Host Europe GmbH,False,True,True,92.205.186.129
-103.124.174.101:1080,India,Haryana,Safidon,Shirsty Internet Services Pvt Ltd,Shirsty  Pvt Ltd,AS137085 ANONET COMMUNICATIONS PVT LTD,False,False,False,103.124.174.101
-43.130.38.45:51029,United States,California,Santa Clara,Shenzhen Tencent Computer Systems Company Limited,Tencent Cloud Computing,"AS132203 Tencent Building, Kejizhongyi Avenue",False,True,True,43.130.38.45
-47.247.129.190:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.129.190
-47.247.130.10:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.130.10
-144.24.72.155:20211,South Korea,Gangwon-do,Chuncheon,Oracle Corporation,Oracle Cloud Infrastructure (ap-chuncheon-1),AS31898 Oracle Corporation,False,True,True,149.88.106.74
+89.239.8.172:1080,Czechia,Liberec Region,Jablonec nad Nisou,smerovani Grepnet,GREPA Networks s.r.o.,"AS44489 STARNET, s.r.o.",False,False,False,89.239.8.172
+118.70.151.55:1080,Vietnam,Hanoi,Hanoi,Vietnam Internet Network Information Center,,AS18403 FPT Telecom Company,False,False,True,118.70.151.55
+188.17.153.86:11080,Russia,Perm Krai,Perm,Rostelecom networks,Dynamic distribution IPs for broadband services,AS12389 PJSC Rostelecom,False,False,True,188.17.153.86
+129.222.104.91:1080,Niger,Niamey,Niamey,Space Exploration Technologies Corporation,"SpaceX Services, Inc.",AS14593 Space Exploration Technologies Corporation,False,False,False,129.222.104.91
+102.220.127.137:1080,South Africa,Western Cape,Cape Town,Mpu Communications (Pty) Ltd,Mpucomms Ispclient01,AS328912 Mpu Communications (Pty) Ltd,False,False,True,102.220.127.137
+183.80.198.19:1080,Vietnam,Hanoi,Hanoi,FPT Telecom Company,Vietnam Internet Network Information Center,AS18403 FPT Telecom Company,False,False,False,183.80.198.19
+62.162.215.250:1080,North Macedonia,Grad Skopje,Skopje,MTNET,,AS6821 Makedonski Telekom AD-Skopje,False,False,False,62.162.215.250
+31.128.185.48:1080,Ukraine,Volyn,Kovel,PE UAinet,PE UAinet,AS50648 PE UAinet,False,False,False,31.128.185.48
+171.240.119.156:18440,Vietnam,Haiphong,Haiphong,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.240.116.1
+91.151.195.138:1080,Russia,St. Petersburg,St Petersburg,Resource-M LLC,NODEX Limited,AS29329 Resource-M LLC,False,False,True,91.151.195.138
+37.128.252.5:1080,Taiwan,Taiwan,Taipei,Akile LTD,Akile LTD,AS61112 AKILE LTD,False,False,True,37.128.252.5
+177.20.181.224:1080,Brazil,São Paulo,Piracicaba,PORTAL QUEOPS TELECOMUNICAÇÕES E SERVIÇOS,Portal Queops Telecomunicacoes Ltda,AS263035 PORTAL QUEOPS TELECOMUNICACOES LTDA,False,False,False,177.20.181.226
+199.168.131.234:1080,United States,Indiana,Lapel,"On-Ramp Indiana, Inc.","On-Ramp Indiana, Inc.","AS14333 On-Ramp Indiana, Inc. (ORI.NET)",False,False,True,199.168.131.234
+95.84.178.39:1080,Russia,Moscow,Moscow,NCNET,,AS42610 OJSC National Cable Networks,False,False,True,95.84.178.39
+204.8.189.118:1080,United States,Missouri,Poplar Bluff,Big River Telephone,Big River Telephone,"AS27419 Big River Telephone Company, LLC",False,False,True,204.8.189.118
+185.143.176.162:1080,Georgia,Samegrelo and Zemo Svaneti,Zugdidi,LLC Ordunet,Ordunet Corporate,AS203136 LLC Ordunet,False,False,False,185.143.176.162
+123.253.63.117:1151,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.75
+213.79.5.192:1080,Russia,Moscow,Moscow,VelNet,,"AS30854 Velnet Telecom, LLC",False,False,True,213.79.5.192
+45.192.98.172:1080,Hong Kong,Central and Western,Central,Vapeline Technology,,AS401701 cognetcloud INC,False,True,True,45.192.98.172
+177.253.83.186:1080,Colombia,Bogota D.C.,Bogotá,Colombia Móvil,Club Del Comercio De Bogota,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,False,177.253.83.186
+170.82.230.106:1080,Brazil,Ceará,Itapajé,Megganet Internet E Informatica Ltda,Megganet Internet E Informatica Ltda,AS266458 MEGGANET INTERNET E INFORMATICA LTDA,False,False,False,170.82.230.106
+118.68.3.58:1080,Vietnam,Hanoi,Hanoi,FPT Telecom Company,Vietnam Internet Network Information Center,AS18403 FPT Telecom Company,False,False,False,118.68.3.58
+103.180.123.201:1080,Indonesia,Jakarta,South Jakarta,PT Indo Telemedia Solusi,PT Indo Telemedia Solusi,AS149360 PT Indo Telemedia Solusi,False,False,False,103.180.123.201
+101.99.23.101:1080,Vietnam,Ho Chi Minh,Thủ Đức,CMC Telecom Infrastructure Company,CMCTELECOM,AS45903 CMC Telecom Infrastructure Company,False,False,False,14.248.84.147
+31.128.185.98:1080,Ukraine,Volyn,Kovel,PE UAinet,PE UAinet,AS50648 PE UAinet,False,False,False,31.128.185.98
+138.2.216.186:1080,United States,Virginia,Ashburn,Oracle Corporation,Oracle Cloud Infrastructure (us-ashburn-1),AS31898 Oracle Corporation,False,True,True,138.2.216.186
+175.100.74.26:1080,Cambodia,Phnom Penh,Phnom Penh,"VIETTEL (CAMBODIA) PTE., LTD","Viettel (cambodia) Pte., Ltd.",AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.,False,False,False,175.100.74.26
+102.208.114.108:1080,Nigeria,Lagos,Lagos,Linkorg Networks LTD,Linkorg Networks LTD,AS329460 Linkorg Networks LTD,False,False,False,102.208.114.108
+46.99.181.38:1080,Kosovo,Pristina,Pristina,IPKO Telecommunications LLC,IPKO,AS21246 IPKO Telecommunications LLC,False,False,False,46.99.181.38
+188.132.249.148:2026,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,Guneydogu Telekom int.bil. ve ilt. hiz. tic. ltd. sti,AS216472 High Speed For Internet Services L.L.C,False,False,True,188.132.249.148
+62.220.49.233:1080,Russia,Astrakhan Oblast,Astrakhan,JSC Trunk,Astrakhan ISP Company,AS8359 MTS PJSC,False,False,True,62.220.49.233
+177.253.209.58:1080,Colombia,Antioquia,Medellín,EPM Telecomunicaciones S.A. E.S.P.,Colombia Móvil,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,False,177.253.209.58
+94.232.62.170:1080,Russia,Chuvash Republic,Cheboksary,Infanet Ltd.,Infanet Ltd,AS48089 Infanet Ltd.,False,False,True,94.232.62.170
+102.209.18.158:1080,Kenya,Nairobi County,Nairobi,Vennet Solutions Limited,Vennet Solutions Limited,AS329437 VENNET SOLUTIONS LIMITED,False,False,False,102.209.18.158
+212.115.235.223:1080,Ukraine,Dnipropetrovsk Oblast,Pidhorodnye,"ISP ""Fregat""",,AS15377 TRADITIONAL LLC,False,False,True,212.115.235.223
+163.53.204.178:9813,India,Tamil Nadu,Namakkal,Rainbow communications India Pvt Ltd,Rainbow communications India Pvt Ltd,AS58898 Rainbow communications India Pvt Ltd,False,False,True,163.53.204.178
+47.247.130.50:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.130.50
+177.26.117.41:1080,Brazil,São Paulo,São Paulo,Vivo,TELEF�NICA BRASIL S.A,AS26599 TELEFÔNICA BRASIL S.A,False,False,False,177.26.117.41
+178.253.99.48:1080,Syria,Rif-dimashq,Judaydat Yābūs,190 Inetnet Service Provider,,AS29256 STE PDN Internal AS,False,False,False,178.253.99.48
+95.46.6.85:1080,Ukraine,Lviv,Lviv,PE Galamay Andrey Anatolyevich,PE Galamay Andrey Anatolyevich,AS3279 PE Galamay Andrey Anatolyevich,False,False,False,95.46.6.85
+190.218.162.253:1080,Panama,Provincia de Panamá,Panama City,Cable Onda,Cable Onda,AS18809 Cable Onda,False,False,False,190.218.162.253
+185.98.2.220:1080,Bosnia and Herzegovina,Federation of Bosnia and Herzegovina,Siroki Brijeg,JP HT d.d. Mostar,Siroki Brijeg,AS20875 JP HT d.d. Mostar,False,False,False,185.98.2.220
+194.44.130.218:1080,Ukraine,Lviv,Lviv,LLC EKSINTECH,UARNet Lutsk,AS3255 UARNet-Eksintech,False,False,False,194.44.130.218
+81.211.12.53:1080,Russia,Moscow,Moscow,EDN Sovintel,,"AS3216 PJSC ""Vimpelcom""",False,False,True,81.211.12.53
+91.144.9.131:1080,Syria,Damascus Governorate,Damascus,STE Public Data Network Backbone and LIR,,AS29256 STE PDN Internal AS,False,False,True,91.144.9.130
+129.222.104.120:1080,Niger,Niamey,Niamey,Space Exploration Technologies Corporation,"SpaceX Services, Inc.",AS14593 Space Exploration Technologies Corporation,False,False,False,129.222.104.120
+65.21.252.66:10808,Finland,Uusimaa,Helsinki,Hetzner Online GmbH,Hetzner,AS24940 Hetzner Online GmbH,False,True,True,45.130.87.2
+144.168.125.135:20144,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.125.110
+152.70.237.238:3128,South Korea,Seoul,Seoul,Oracle Corporation,Oracle Cloud Infrastructure (ap-seoul-1),AS31898 Oracle Corporation,False,True,True,104.28.217.213
+47.247.130.26:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.130.26
+138.255.231.124:1080,Brazil,Piauí,Curimatá,Link Brasil Ltda,Econect Telecom Ltda,AS263995 LINK BRASIL LTDA,False,False,False,138.255.231.124
+103.239.201.50:58765,Philippines,Metro Manila,San Juan,Sky Cable Corporation,TRI PH,AS17970 SKYBroadband SKYCable Corporation,False,False,True,103.239.201.50
+124.248.177.44:1080,Cambodia,Phnom Penh,Phnom Penh,"COGETEL Co., Ltd",Cogetel Ltd,"AS23673 Cogetel Online, Cambodia, ISP",False,False,True,124.248.177.44
+128.75.240.11:1080,Russia,Volgograd Oblast,Volgograd,SOVAM-B2O,,"AS3216 PJSC ""Vimpelcom""",False,False,True,128.75.240.11
+170.80.16.69:1080,Nicaragua,Managua Department,Managua,Ufinet Panama S.A.,"Ufinet Nicaragua, S.A",AS52468 UFINET PANAMA S.A.,False,False,False,170.80.16.69
+91.106.247.198:1080,Türkiye,Istanbul,Istanbul,Vodafone Net Iletisim Hizmetler,VFNET Wholesale,AS15924 Vodafone Net Iletisim Hizmetler AS,False,False,False,91.106.247.198
+61.7.143.134:1080,Thailand,Suphan Buri,Suphan Buri,National Telecom Public Company Limited,National Telecom Public Company Limited,AS131090 National Telecom Public Company Limited,False,False,False,61.7.143.134
+123.0.24.154:9090,Bangladesh,Dhaka Division,Dhaka,Icon Infotech Limited,IIL,AS56054 Icon Infotech Limited,False,False,True,123.0.24.149
+177.253.196.99:1080,Colombia,Antioquia,Medellín,EPM Telecomunicaciones S.A. E.S.P.,Colombia Móvil,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,False,177.253.196.99
+123.253.63.43:1291,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.215
+82.207.9.122:1080,Ukraine,Kyiv City,Kyiv,DATA-CENTER,JSC Ukrtelecom,"AS6849 JSC ""Ukrtelecom""",False,True,False,82.207.9.122
+124.120.108.240:1080,Thailand,Bangkok,Bangkok,True Internet Corporation CO. Ltd.,Truebb,AS17552 True Online,False,False,False,124.120.108.240
+197.211.192.146:1080,Zimbabwe,Harare,Harare,Maintainer Liquid Telecommunications Operations Limited,,AS37332 Zimbabwe Online,False,False,False,197.211.192.146
+188.0.153.235:1080,Kazakhstan,Mangystau,Aktau,Jusan Mobile JSC,Qmobile,AS35104 QMOBILE JSC,False,False,True,188.0.153.235
+130.12.45.198:1080,Finland,Uusimaa,Helsinki,Zhouyisat Communications under Anton Levin infrastructure FI,ZhouyiSat Communications,AS50053 VDSka hosting,False,True,False,130.12.45.198
+148.230.166.45:1080,Mexico,Tamaulipas,Ciudad Victoria,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,False,148.230.166.45
+188.113.171.120:1080,Russia,Sakhalin Oblast,Yuzhno-Sakhalinsk,Sakhalin Cable Telesystems Ltd,Sakhalin Cable Telesystems Ltd,AS51004 Sakhalin Cable Telesystems Ltd,False,False,True,188.113.171.120
+123.253.63.42:1090,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.14
+178.210.130.125:1080,Ukraine,Lviv,Lviv,TELCOM,Telecomunikatsiina Companiya Ltd,"AS49984 ""Telecomunikatsiina Companiya"" Ltd",False,False,False,178.210.130.125
+124.41.252.82:1080,Nepal,Bagmati Province,Hetauda,WorldLink Communications,,AS17501 WorldLink Communications Pvt Ltd,False,False,False,124.41.252.82
+86.122.55.7:1080,Romania,Constanța County,Constanța,RCS & RDS,RCS & RDS Business,AS8708 RCS & RDS,False,False,False,86.122.55.7
+109.95.175.64:1080,Poland,Warmia-Masuria,Kurzętnik,TVK ELtronik Brodnica,"Eltronik ""Media"" Sp. z o.o. - Sp.k.",AS43420 Eltronik Sp. z o.o.,False,False,True,109.95.175.64
+118.71.50.229:1080,Vietnam,Hanoi,Hanoi,Vietnam Internet Network Information Center,,AS18403 FPT Telecom Company,False,False,False,118.71.50.229
+177.253.232.13:1080,Colombia,Antioquia,Medellín,Colombia Móvil,PH RIO VERDE LIVING SUITES,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,False,177.253.232.13
+123.253.63.238:1228,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.152
+103.105.55.68:1080,Indonesia,Central Java,Banyumas,PT. Mega Artha Lintas Data,,AS136873 MEGADATA-ISP,False,False,True,103.165.157.148
+185.174.17.62:1080,Hungary,Zala County,Cserszegtomaj,ZNET Telekom,,AS57389 ZNET Telekom Zrt,False,False,False,185.174.17.62
+117.201.242.124:1080,India,Himachal Pradesh,Karauli,BSNL Internet,NIB,AS9829 National Internet Backbone,False,False,False,117.201.242.124
+144.168.125.131:20122,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.122.50
+123.253.63.35:1197,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.121
+123.253.63.85:1242,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.166
+3.112.2.13:10808,Japan,Tokyo,Tokyo,Amazon Technologies Inc.,AWS EC2 (ap-northeast-1),"AS16509 Amazon.com, Inc.",False,True,False,3.112.2.13
+95.3.92.2:1080,Türkiye,Istanbul,Başakşehir,Turk Telekomunikasyon Anonim Sirketi,TurkTelekom,AS9121 Turk Telekomunikasyon Anonim Sirketi,False,False,True,95.3.92.2
+41.72.199.210:1080,Kenya,Nairobi County,Imara Daima Estate,Maintainer Liquid Telecommunications Operations Limited,,AS30844 Liquid Telecommunications Ltd,False,False,False,41.72.199.210
+47.247.130.18:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.130.18
+188.132.150.241:1080,Turkey,Istanbul,Istanbul,High Speed For Internet Services L.L.C,Guneydogu Telekom Int. Bil. VE Ilt. Hiz. Tic. Ltd. STI,AS216472 High Speed For Internet Services L.L.C,False,False,True,201.4.64.5
+144.168.118.8:20174,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.195.86
+46.39.252.44:1080,Russia,Moscow,Moscow,Iskratelecom JSC,GC BB,AS29124 Iskratelecom JSC,False,False,False,46.39.252.44
+129.222.104.48:1080,Niger,Niamey,Niamey,Space Exploration Technologies Corporation,"SpaceX Services, Inc.",AS14593 Space Exploration Technologies Corporation,False,False,False,129.222.104.48
+192.232.48.24:1080,Indonesia,Lampung,Pringsewu,PT Axindo Infinitas Network,,AS142201 PT Axindo Infinitas Network,False,False,True,192.232.48.24
+14.195.126.126:1080,India,Telangana,Hyderabad,Tata Tele Services GSM,Tata Teleservices Limited -GSM Division,AS45820 Tata Teleservices ISP AS,False,False,False,14.195.126.126
+103.180.123.111:1080,Indonesia,Jakarta,South Jakarta,PT Indo Telemedia Solusi,PT Indo Telemedia Solusi,AS149360 PT Indo Telemedia Solusi,False,False,True,103.180.123.111
+41.72.200.122:1080,Kenya,Kiambu County,Karuri,Maintainer Liquid Telecommunications Operations Limited,,AS30844 Liquid Telecommunications Ltd,False,False,False,41.72.200.122
+124.120.43.227:1080,Thailand,Bangkok,Bangkok,TRUEBB,,AS17552 True Online,False,False,False,124.120.43.227
+144.168.118.11:20163,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.127.172
+80.98.239.126:1080,Hungary,Pest County,Monor,2Connect Telecommunications Infrastructure & Network Services Ltd.,UPC Magyarorszag Kft,AS21334 2Connect Telecommunications Infrastructure & Network Services Ltd.,False,False,False,80.98.239.126
+222.252.11.60:1080,Vietnam,Hanoi,Hanoi,VietNam Post and Telecom Corporation,Hanoi Post and Telecom Company,AS45899 VNPT Corp,False,False,False,222.252.11.60
+144.168.111.216:20148,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.127.163
+123.253.63.65:1169,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.93
+103.158.96.36:1080,Indonesia,West Java,Cibogor,PT Dinar Wahana Gemilang,PT Dinar Wahana Gemilang,AS141130 PT Dinar Wahana Gemilang,False,False,True,103.158.97.243
+43.231.114.52:1080,Mongolia,Ulaanbaatar,Ulan Bator,Intelligent Tools,MONGOLIA-ITOOLS,AS63962 iTools JSC,False,False,False,43.231.114.52
+43.242.227.10:9053,India,Maharashtra,Panvel,Tier 4 Cloud Services,T4C,AS146943 Tier 4 Cloud Services,False,True,True,185.220.101.18
+102.0.42.116:1080,Kenya,Kwale County,Ukunda,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,False,102.0.42.116
+160.119.151.50:1080,Uganda,Central Region,Kampala,Home,,AS328198 Blue Crane Communications (U) Ltd,False,False,False,160.119.151.50
+195.66.181.58:1080,Montenegro,Podgorica,Podgorica,Crnogorski Telekom a.d.Podgorica,Elkos ILL,AS8585 Crnogorski Telekom a.d.Podgorica,False,False,False,195.66.181.58
+103.180.255.130:1080,India,Rajasthan,Jaipur,Ishan's Network,Ydik Nature Care Products Private Limited,AS45117 Ishan's Network,False,False,False,103.180.255.130
+102.0.15.6:1080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,False,102.0.15.6
+167.235.241.17:1080,Germany,Saxony,Falkenstein,Hetzner Online GmbH,Hetzner,AS24940 Hetzner Online GmbH,False,True,False,167.235.241.17
+103.118.85.146:1080,Bangladesh,Dhaka Division,Dhaka,Abuzz IT Limited,ABUZZITLIMITED,AS137961 MD. Mokhlesur Rahman,False,False,True,103.118.85.128
+124.41.204.50:1080,Nepal,Bagmati Province,Kathmandu,WorldLink Communications,,AS17501 WorldLink Communications Pvt Ltd,False,False,False,124.41.204.50
+144.168.118.11:20160,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.127.171
+212.112.105.250:1080,Kyrgyzstan,Bishkek,Bishkek,AKNET Ltd.,Aknet105,AS12764 AKNET Ltd.,False,False,False,212.112.105.250
+144.168.118.11:20095,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.125.135
+144.168.118.5:20003,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.221.130.92
+144.168.111.215:20202,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.204.55
+144.168.118.11:20992,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,161.77.129.25
+123.253.63.80:1146,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.70
+47.247.130.238:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.130.238
+140.238.43.53:54322,Japan,Tokyo,Tokyo,Oracle Corporation,Oracle Cloud Infrastructure (ap-tokyo-1),AS31898 Oracle Corporation,False,True,True,140.238.43.53
+144.168.115.219:20163,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.127.172
+144.168.118.11:20141,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.125.106
+103.85.159.201:1080,Bangladesh,Dhaka Division,Dhaka,EarthTelecommunication,,AS63969 Race Online Limited,False,False,False,103.85.159.201
+144.168.115.219:20084,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.115.222
+102.69.146.59:7080,Nigeria,Lagos,Ifako,IP Express Ltd,,AS328451 IP Express Ltd,False,False,True,102.69.146.59
+123.253.63.128:1090,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.14
+123.253.63.179:1106,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.30
+144.168.118.5:20024,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.242.136
+123.253.63.62:1173,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.97
+144.168.115.219:20081,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.115.221
+144.168.118.5:20014,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.239.123
+144.168.118.5:20001,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.239.114
+144.168.111.215:20024,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.242.136
+144.168.115.215:20030,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.242.142
+200.114.66.176:1080,Chile,Coquimbo Region,Salamanca,Chile TV Cable S.A.,Chile TV Cable S.A,AS270065 CHILE TV CABLE S.A.,False,False,False,200.114.66.176
+103.106.191.252:1080,Hong Kong,Central and Western,Central,cognetcloud INC,I LAYER LIMITED,AS401696 cognetcloud INC,False,True,True,103.106.191.252
+123.253.63.131:1133,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.57
+144.168.111.215:20209,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.202.9
+144.168.111.215:20136,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.125.103
+154.72.202.230:1080,Uganda,Central Region,Kampala,National Information Technology Authority Uganda,,AS327724 National Information Technology Authority Uganda,False,False,False,154.72.202.230
+47.85.9.228:10800,United States,Virginia,Charlottesville,Alibaba.com LLC,"Midwest Cable, Delta Centric LLC, Zenlayer Inc","AS45102 Alibaba (US) Technology Co., Ltd.",False,True,True,47.85.9.228
+144.168.115.219:20118,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.117.43
+104.222.245.104:20202,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,True,69.87.204.55
+144.168.111.215:20080,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.115.220
+144.168.115.219:20093,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.118.6
+144.168.115.219:20022,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.242.134
+144.168.111.216:20209,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.202.9
+34.215.163.194:10810,United States,Oregon,Boardman,"Amazon.com, Inc.",AWS EC2 (us-west-2),"AS16509 Amazon.com, Inc.",False,True,False,182.253.17.254
+46.62.246.93:9050,Finland,Uusimaa,Helsinki,Hetzner Online GmbH,HETZNER-DC,AS24940 Hetzner Online GmbH,False,True,True,192.42.116.96
+141.11.103.66:1080,France,Île-de-France,Vélizy-Villacoublay,Yorkhost SAS,,AS199415 YORKHOST SAS,False,True,False,82.21.200.150
+144.168.111.215:20063,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.111.215
+144.168.111.215:20012,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.239.121
+123.253.63.174:1157,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.81
+69.87.204.55:20097,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.125.132
+213.6.193.90:1080,Palestine,Gaza Governorate,Gaza,Palestine Telecommunications Company,DSL -PALTEL,AS12975 PALTEL Autonomous System,False,False,False,213.6.193.90
+69.87.202.10:20075,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.115.215
+87.249.245.96:1080,Russia,Udmurtiya Republic,Izhevsk,Izhevsk Network Technologies Ltd,IZHNET,AS35558 Izhevsk Network Technologies Ltd,False,False,True,87.249.245.96
+172.80.117.44:20175,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.200.109
+123.253.63.153:1230,Thailand,Bangkok,Sai Mai,Colodee Digital Network CO,Colodee Digital Network CO,"AS136523 COLODEE DIGITAL NETWORK CO.,LTD.",False,False,False,123.253.63.154
+69.87.200.108:20136,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.125.103
+144.168.111.215:20097,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.125.132
+144.168.118.5:20118,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.117.43
+69.87.200.108:20207,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.204.62
+185.135.81.149:9060,Russia,Novosibirsk Oblast,Novosibirsk,Adman LLC,ADMAN,AS57494 Adman LLC,False,True,True,185.220.101.180
+144.168.118.11:20183,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.202.14
+144.168.118.11:20083,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.118.11
+5.255.117.250:1080,The Netherlands,Flevoland,Dronten,The Infrastructure Group B.V.,TIG,AS60404 Liteserver,False,True,True,5.255.117.250
+130.94.43.234:1080,Singapore,North West,Singapore,Light Node Limited,,AS154177 LIGHT NODE LIMITED,False,False,False,192.192.45.195
+130.94.43.234:11080,Singapore,North West,Singapore,Light Node Limited,,AS154177 LIGHT NODE LIMITED,False,False,False,192.192.45.195
+69.87.200.99:20136,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.125.103
+172.80.122.52:20193,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.195.89
+144.168.118.5:20209,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.202.9
+69.87.204.53:20028,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.242.140
+144.168.125.131:20048,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.247.150
+144.168.125.131:20191,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.200.105
+69.87.202.5:20170,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.200.100
+69.87.200.101:20159,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.125.98
+69.87.200.101:20089,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.118.5
+69.87.200.101:20122,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.122.50
+69.87.200.101:20020,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.242.132
+172.80.125.106:20185,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.202.4
+172.80.125.107:20084,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.115.222
+69.87.200.101:20079,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.115.219
+69.87.195.85:20109,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.117.34
+69.87.195.86:20109,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.117.34
+144.168.125.135:20038,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.245.107
+172.80.125.107:20097,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.125.132
+47.247.130.230:1080,India,Haryana,Gurugram,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,False,False,False,47.247.130.230
+144.168.111.211:20043,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.222.245.99
+69.87.202.3:20207,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.204.62
+144.168.111.215:20000,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,104.221.130.90
+172.80.122.55:20193,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.195.89
+172.80.122.55:20095,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.125.135
+172.80.122.50:20084,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,144.168.115.222
+144.168.118.5:20171,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.200.104
+172.80.122.52:20142,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,172.80.125.108
+172.80.122.53:20170,United States,California,Los Angeles,eSited Solutions,eSited Solutions,AS22552 eSited Solutions,False,False,False,69.87.200.100
