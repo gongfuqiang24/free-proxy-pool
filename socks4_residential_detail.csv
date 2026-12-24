@@ -1,3 +1,2 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
 171.243.26.242:25522,Vietnam,Đồng Nai Province,Bien Hoa,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.92.213
-170.168.15.43:10808,Russia,Bashkortostan Republic,Ufa,MT FINANCE LLC,MT FINANCE LLC,AS214822 MT FINANCE LLC,False,False,False,131.123.42.6
