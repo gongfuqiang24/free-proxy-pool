@@ -1,0 +1,7 @@
+proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
+170.168.15.43:10808,Russia,Bashkortostan Republic,Ufa,MT FINANCE LLC,MT FINANCE LLC,AS214822 MT FINANCE LLC,False,False,False,131.123.42.6
+171.243.26.106:25522,Vietnam,Đồng Nai Province,Bien Hoa,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.92.213
+171.243.24.202:25522,Vietnam,Đồng Nai Province,Bien Hoa,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.92.213
+210.77.27.162:7890,China,Beijing,Beijing,Chinese Science & Technology Network,Beijing Primezone Technologies Inc.,AS7497 Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),False,False,False,161.8.177.42
+171.243.26.242:25522,Vietnam,Đồng Nai Province,Bien Hoa,Viettel Corporation,VIETEL,AS7552 Viettel Group,False,False,False,171.226.92.213
+115.79.230.97:5001,Vietnam,Ho Chi Minh,Ho Chi Minh City,VIETELftth,,AS7552 Viettel Group,False,False,False,171.227.29.19
