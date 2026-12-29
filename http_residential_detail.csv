@@ -1,468 +1,608 @@
 proxy,country,region,city,isp,org,asn,mobile,hosting,known_proxy,exit_ip
-138.68.60.8:3128,United States,California,Santa Clara,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,138.68.60.8
-20.98.234.24:8080,United States,Virginia,Boydton,Microsoft Corporation,Microsoft Azure Cloud (eastus2),AS8075 Microsoft Corporation,False,True,True,20.98.234.24
-54.147.32.7:3128,United States,Virginia,Ashburn,Amazon Technologies Inc.,AWS EC2 (us-east-1),"AS14618 Amazon.com, Inc.",False,True,False,54.147.32.7
-138.68.60.8:8080,United States,California,Santa Clara,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,138.68.60.8
-198.199.86.11:3128,United States,New Jersey,North Bergen,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,198.199.86.11
 209.97.150.167:3128,United States,New Jersey,Clifton,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,209.97.150.167
+198.199.86.11:3128,United States,New Jersey,North Bergen,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,198.199.86.11
+168.235.81.158:80,United States,New Jersey,Piscataway,InMotion Hosting,RAMNODE,"AS3842 InMotion Hosting, Inc.",False,True,False,168.235.81.158
 159.203.61.169:3128,Canada,Ontario,Toronto,"DigitalOcean, LLC",Digital Ocean,"AS14061 DigitalOcean, LLC",False,True,True,159.203.61.169
-184.70.113.34:3128,Canada,Alberta,Calgary,Shaw Communications,Shaw Communications,AS6327 Shaw Communications,False,False,True,184.70.113.34
-134.209.29.120:3128,United Kingdom,England,Slough,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,134.209.29.120
+38.76.251.115:999,Dominican Republic,Santo Domingo Province,Santo Domingo Oeste,Cogent Communications,Linkzone SRL,"AS274105 LINKZONE, S.R.L.",False,False,True,38.76.251.114
+138.68.60.8:3128,United States,California,Santa Clara,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,138.68.60.8
+186.31.197.3:8080,Colombia,Bogota D.C.,Bogotá,ETB - Colombia,ETB - Colombia,AS19429 ETB - Colombia,False,False,True,186.31.197.3
 165.154.162.73:8888,United States,California,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ucloud Information Technology,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,False,True,True,165.154.162.73
-161.35.70.249:3128,Germany,Hesse,Frankfurt am Main,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,161.35.70.249
-46.232.249.209:40001,Germany,Bavaria,Nuremberg,netcup GmbH,netcup GmbH,AS197540 netcup GmbH,False,True,True,104.28.193.121
-70.38.101.182:40000,Canada,Quebec,Montreal,Leaseweb Canada Inc.,iWeb Technologies Inc,AS32613 Leaseweb Canada Inc.,False,True,True,104.28.214.50
-85.192.24.212:80,Germany,Hesse,Frankfurt am Main,Aeza Group LLC,Aeza Group LLC,AS210644 AEZA GROUP LLC,False,True,False,85.192.24.212
-34.96.238.40:8080,Hong Kong,Central and Western District,Hong Kong,Google LLC,Google Cloud (asia-east2),AS396982 Google LLC,False,True,True,34.96.238.40
-45.43.60.220:8080,Japan,Tokyo,Tokyo,Zenlayer Inc,UCLOUD,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,False,True,True,45.43.60.220
-176.111.37.5:39811,Hong Kong,Kowloon City,Tsim Sha Tsui,Cogento Backbone Limited,Cogento Backbone Limited,AS214743 Cogento Backbone Limited,False,False,True,176.111.37.5
-89.213.106.98:999,Mexico,Guanajuato,San Luis de la Paz,Wifimax Connection S.a.s De C.V,Wifimax Connection,AS270176 WIFIMAX CONNECTION S.A.S DE C.V,False,False,True,89.213.106.98
-128.199.202.122:8080,Singapore,South West,Singapore,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,128.199.202.122
-165.22.99.36:8018,Singapore,South West,Singapore,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,165.22.99.36
-154.26.238.196:80,United States,California,Rancho Cucamonga,Starcloud Global Pte. LTD,Kurun Cloud Inc,AS8796 FASTNET DATA INC,False,True,False,154.26.238.196
-45.190.87.46:999,Ecuador,Los Ríos,Vinces,Rimtel S.A.S.,,AS274063 RIMTEL S.A.,False,False,True,45.190.87.41
-49.213.59.105:8082,Indonesia,Lampung,Bandaragung,PT GUNUNG SUGIH BESAR NETWORK,PT GUNUNG SUGIH BESAR NETWORK,AS139653 PT GUNUNG SUGIH BESAR NETWORK,False,False,True,49.213.59.13
-45.198.10.169:9191,Indonesia,Central Java,Colomadu,PT Jaringan Lintas Artha,,AS142386 PT JARINGAN LINTAS ARTHA,False,False,True,45.198.11.189
-34.229.190.39:1961,United States,Virginia,Ashburn,"Amazon.com, Inc.",AWS EC2 (us-east-1),"AS14618 Amazon.com, Inc.",False,True,True,192.42.116.105
-45.6.224.76:1256,Ecuador,Tungurahua Province,Ambato,Teneda Corporación CIA. LTDA,Teneda Corporación CIA. LTDA,AS265724 Teneda Corporación CIA. LTDA,False,False,True,45.6.224.82
-38.226.243.161:8080,Indonesia,West Java,Cikampek,PT Putra Garsel Interkoneksi,,AS152032 PT Putra Garsel Interkoneksi,False,False,True,38.226.243.161
-141.94.22.37:3128,France,Hauts-de-France,Gravelines,OVH SAS,OVH,AS16276 OVH SAS,False,True,True,141.94.22.37
-187.102.211.202:3128,Peru,Lima Province,Lima,INTEL COMUNICACIONES PERÚ SAC,INTEL COMUNICACIONES PERÚ SAC,AS270006 INTEL COMUNICACIONES PERÚ SAC,False,False,True,38.211.154.24
-171.5.20.30:8080,Thailand,Phuket,Phuket,Advanced Wireless Network Company Limited,Triple T Broadband Public Company Limited,AS138524 Advanced Wireless Network Company Limited,False,False,False,171.5.20.30
-167.250.50.53:999,Venezuela,Distrito Federal,Caracas,"CORPORACIÓN GALA IT, C.A.",,"AS263767 CORPORACIÓN GALA IT, C.A.",False,False,True,38.76.138.92
-139.59.1.14:8080,India,Karnataka,Bengaluru,DIGITALOCEAN,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,139.59.1.14
-139.59.1.14:80,India,Karnataka,Bengaluru,DIGITALOCEAN,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,139.59.1.14
-102.244.78.61:8086,Cameroon,North Region,Garoua,Orange CAM INTERNET,Orange Cameroun SA,AS36912 Orange Cameroun SA,True,False,True,102.244.78.57
-102.244.78.61:8082,Cameroon,North Region,Garoua,Orange CAM INTERNET,Orange Cameroun SA,AS36912 Orange Cameroun SA,True,False,True,102.244.78.57
-102.244.78.61:8083,Cameroon,North Region,Garoua,Orange CAM INTERNET,Orange Cameroun SA,AS36912 Orange Cameroun SA,True,False,True,102.244.78.57
-102.244.78.61:8087,Cameroon,North Region,Garoua,Orange CAM INTERNET,Orange Cameroun SA,AS36912 Orange Cameroun SA,True,False,True,102.244.78.57
-190.12.150.244:999,Ecuador,Esmeraldas,Quininde,Servitelconet Cia. Ltda.,Onetelecom Cia.ltda,AS271795 ONETELECOM CIA.LTDA.,False,False,True,190.12.150.244
-102.244.78.61:8085,Cameroon,North Region,Garoua,Orange CAM INTERNET,Orange Cameroun SA,AS36912 Orange Cameroun SA,True,False,True,102.244.78.57
-102.244.78.61:8081,Cameroon,North Region,Garoua,Orange CAM INTERNET,Orange Cameroun SA,AS36912 Orange Cameroun SA,True,False,True,102.244.78.57
-115.248.66.131:3129,India,Rajasthan,Jaipur,Reliance Communications Limited,Reliance Communications Limited,AS18101 Reliance Communications Ltd.DAKC MUMBAI,False,False,True,115.248.66.131
-92.124.222.138:81,Russia,Buryatiya Republic,Ulan-Ude,"OJSC ""Sibirtelecom""",OJSC Sibirtelecom,AS12389 PJSC Rostelecom,False,False,False,92.124.222.138
-103.14.111.188:8080,Indonesia,Jakarta,Jakarta,PT Asia Teknologi Solusi,,AS56233 PT Asia Teknologi Solusi,False,False,True,103.14.111.188
-109.172.80.158:443,The Netherlands,South Holland,Rotterdam,"RACKTECH CO., LTD.","RACKTECH CO., LTD","AS199884 RACKTECH CO., LTD.",False,False,False,104.28.219.183
-203.177.217.222:8082,Philippines,Bicol Region,Aroroy,Globe Telecom,Globe Telecom,AS4775 Globe Telecoms,False,False,True,203.177.128.50
-103.165.41.114:3128,Indonesia,East Java,Surabaya,PT iForte Global Internet,Solusinet,AS17995 PT iForte Global Internet,False,False,True,103.165.41.114
-190.94.213.234:999,Venezuela,Distrito Federal,Caracas,IFX Networks Venezuela C.A.,IFX Networks Venezuela C.A,AS8053 IFX Networks Venezuela C.A.,False,False,True,190.94.213.234
-190.97.227.9:999,Venezuela,Miranda,Mamporal,Viginet C.A,,AS263703 VIGINET C.A,False,False,True,190.97.227.14
-58.69.182.53:8085,Philippines,Metro Manila,Quezon City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,58.69.182.53
-38.95.89.180:999,Dominican Republic,Nacional,Santo Domingo,"TELECABLE DOMINICANO, S.A.","TELECABLE DOMINICANO, S.A.","AS272112 TELECABLE DOMINICANO, S.A.",False,False,False,38.95.89.178
-31.76.89.26:8080,Finland,Uusimaa,Helsinki,U1 DIGITAL SERVICES LTD,u1host Finland,AS213877 U1 DIGITAL SERVICES LTD,False,True,True,31.76.89.26
-103.82.246.23:6080,Indonesia,West Java,Ciputat,PT Master Star Network,PT Aswatama Jaya Mandiri,AS142370 PT Master Star Network,False,False,True,103.82.246.23
-113.192.2.24:8081,Indonesia,East Java,Situbondo,PT Merak Lintas Nusantara,PT Merak Lintas Nusantara,AS152061 PT Merak Lintas Nusantara,False,False,False,113.192.2.24
-113.53.29.68:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,113.53.29.68
-116.80.46.251:6000,Japan,Tokyo,Shinjuku,InfoSphere,"NTTPC Communications, Inc","AS2514 NTT PC Communications, Inc.",False,False,True,116.80.46.251
-187.251.224.167:80,Mexico,Guanajuato,San José de Durán,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,True,187.251.224.167
-103.148.83.110:8889,Bangladesh,Dhaka Division,Purba Narsinghapur,Jannat Mir Internet Service,Md Sumon Hossen Mir,AS140087 Jannat Mir Internet Service,False,False,True,103.148.83.158
-113.160.235.248:19132,Vietnam,Hanoi,Hanoi,VietNam Post and Telecom Corporation,Vietnam Posts and Telecommunications Group,AS45899 VNPT Corp,False,False,True,113.160.235.248
-165.225.66.42:11588,Switzerland,Zurich,Zurich,Zscaler Switzerland GmbH,"ZSCALER, INC.",AS62044 Zscaler Switzerland GmbH,False,True,False,165.225.67.52
-103.204.46.2:8090,Indonesia,East Java,Pacitan,PT Wifa Lintas Data,Wifa,AS151585 PT Wifa Lintas Data,False,False,True,103.204.46.10
-165.225.66.42:11589,Switzerland,Zurich,Zurich,Zscaler Switzerland GmbH,"ZSCALER, INC.",AS62044 Zscaler Switzerland GmbH,False,True,False,165.225.67.52
-182.253.109.33:8080,Indonesia,Central Java,Semarang,Biznet Networks,Biznet Gamers,AS17451 BIZNET NETWORKS,False,False,True,182.253.109.33
-186.33.0.203:999,Guatemala,Guatemala,Guatemala City,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,186.33.0.203
-83.221.12.137:81,Russia,Krasnodar Krai,Krasnodar,TELECOMSERVIS,Telecomservis Ltd,"AS34150 JSC ""ER-Telecom Holding""",False,False,False,83.221.12.137
-186.96.15.70:8080,Mexico,San Luis Potosí,Soledad de Graciano Sánchez,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,True,186.96.15.70
-182.253.73.13:443,Indonesia,Bali,Denpasar,BIZNET,,AS17451 BIZNET NETWORKS,False,False,True,182.253.73.11
-103.155.199.228:8080,Indonesia,West Java,Sumedang,PT Lintas Jaringan Nusantara,PT Lintas Jaringan Nasional,AS58821 PT Lintas Jaringan Nusantara,False,False,False,103.155.199.228
-112.207.171.185:8082,Philippines,Metro Manila,Paranaque City,Philippine Long Distance Telephone Co.,,AS9299 Philippine Long Distance Telephone Company,False,False,False,112.207.171.185
-85.112.65.130:8080,Lebanon,Beirut,Beirut,TerraNet sal,,AS39010 TerraNet sal,False,False,True,85.112.65.130
-179.84.72.179:8085,Brazil,São Paulo,São Paulo,Vivo,TELEF�NICA BRASIL S.A,AS26599 TELEFÔNICA BRASIL S.A,False,False,True,179.84.72.179
-210.87.93.74:8080,Indonesia,Lampung,Menggala,PT Indo Telemedia Solusi,PT. INDONET DATA BERSAMA,AS149360 PT Indo Telemedia Solusi,False,False,False,210.87.93.74
-210.8.69.106:808,Australia,New South Wales,Forest Lodge,AAPT Limited,AAPT Limited,AS7600 Escape.net,False,False,False,210.8.69.106
-201.139.115.206:8082,Mexico,Puebla,San Andrés Cholula,Kiwi Networks S A P I de CV,Kiwi Networks,AS263114 Kiwi Networks,False,False,True,201.139.115.206
-138.252.253.3:8080,Indonesia,South Kalimantan,Kandangan,PT Adhifa Nasha Saqeena,Indonesia Network Information Center,AS139257 PT Adhifa Nasha Saqeena,False,False,False,138.252.253.3
-103.188.168.225:8080,Indonesia,West Java,Karawang,PT Lintas Jaringan Nusantara,PT Trinity Telekomunikasi Indonesia,AS149725 PT Lintas Jaringan Nusantara,False,False,True,103.188.168.225
-84.44.39.159:9090,Turkey,Istanbul,Şişli,Vodafone Net Iletisim Hizmetler,Borusan Telekom,AS15924 Vodafone Net Iletisim Hizmetler AS,False,False,True,31.155.6.130
-181.129.183.19:53281,Colombia,Santander Department,Bucaramanga,EPM Telecomunicaciones S.A. E.S.P.,EPM Telecomunicaciones S.A. E.S.P,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,True,181.129.183.19
-197.232.158.189:41890,Kenya,Nairobi County,Nairobi,Jamii Telecommunications Limited,Faiba Business,AS36866 Jamii Telecommunications Limited,False,False,True,197.232.158.189
-110.76.147.27:1080,Indonesia,Central Java,Kutoarjo,PT Pika Media Komunika,,AS140481 PT Tonggak Teknologi Netikom,False,True,True,110.76.147.29
-190.94.212.64:999,Venezuela,Distrito Federal,Caracas,IFX Networks Venezuela C.A.,IFX Networks Venezuela C.A,AS8053 IFX Networks Venezuela C.A.,False,False,True,190.94.212.64
-103.155.199.76:8080,Indonesia,West Java,Sumedang,PT Lintas Jaringan Nusantara,PT Lintas Jaringan Nasional,AS58821 PT Lintas Jaringan Nusantara,False,False,False,103.155.199.76
-191.36.128.69:8080,Brazil,São Paulo,São Paulo,Netfi serviços de comunicações ltda epp,DimasNet Provedor de Internet Ltda,AS263332 Netfi serviços de comunicações ltda epp,False,False,True,191.36.128.62
-37.187.109.70:10111,France,Hauts-de-France,Roubaix,OVH SAS,OVH SAS,AS16276 OVH SAS,False,True,True,37.187.109.70
-96.30.79.84:8081,Thailand,Nakhon Ratchasima,Nakhon Ratchasima,Symphony Communication Public Company Limited,Symphony Communication Plc.,AS136393 Symphony Communication (Thailand) PCL.,False,False,True,96.30.79.84
-1.10.248.239:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,1.10.248.239
-212.252.71.20:8080,Turkey,Kilis,Kilis,GUNEYDOGUTELEKOM,Guneydogu Telekom Internet Bilisim VE Iletisim HIZ TIC LTD,AS34984 Superonline Iletisim Hizmetleri A.S.,False,False,True,212.252.71.20
-49.149.12.124:8081,Philippines,Northern Mindanao,Cagayan de Oro,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,False,122.3.158.170
-125.27.192.162:8081,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23974 Ministry of education,False,False,True,125.27.192.162
-124.217.0.75:8082,Philippines,Central Visayas,Cebu City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,124.217.0.75
-206.135.47.106:999,Mexico,Guanajuato,Los Ramírez,GTT Americas,Ientc S De RL De CV,AS28458 IENTC S DE RL DE CV,False,False,True,206.135.47.106
-200.110.218.11:999,Argentina,Buenos Aires,Guernica,CPS,CPS,AS11014 CPS,False,False,True,45.172.19.154
-103.146.170.193:83,India,Telangana,Nalgonda,Thrishul Broadband Private Ltd,Thrishul Broadband Private Ltd,AS139510 Thrishul Broadband Private Ltd,False,False,True,103.146.170.252
-180.191.137.33:8082,Philippines,Central Visayas,Cebu City,Globe Telecom,,AS4775 Globe Telecoms,False,False,True,180.191.137.33
-49.213.59.106:8082,Indonesia,Lampung,Bandaragung,PT GUNUNG SUGIH BESAR NETWORK,PT GUNUNG SUGIH BESAR NETWORK,AS139653 PT GUNUNG SUGIH BESAR NETWORK,False,False,True,49.213.59.13
-191.5.38.6:54121,Brazil,Minas Gerais,Betim,Sempre Telecomunicacoes Ltda,Sempre Telecomunicacoes Ltda,AS28198 SEMPRE TELECOMUNICACOES LTDA,False,False,True,191.5.38.6
-45.188.229.143:999,Ecuador,Azuay,Cuenca,LOJANOS TELECOMUNICACIONES (ASTRONETV) CIA. LTDA,LOJANOS TELECOMUNICACIONES (ASTRONETV) CIA. LTDA,AS269852 LOJANOS TELECOMUNICACIONES (ASTRONETV) CIA. LTDA,False,False,False,181.78.196.39
-45.229.17.62:999,Ecuador,Los Ríos,San Juan,Turbonet S.A.,,AS271967 TURBONET S.A.,False,False,True,45.229.17.57
+18.246.59.210:3128,United States,Oregon,Boardman,"Amazon.com, Inc.",AWS EC2 (us-west-2),"AS16509 Amazon.com, Inc.",False,True,False,18.246.59.210
+34.105.252.3:3128,United Kingdom,England,London,Google LLC,Google Cloud (europe-west2),AS396982 Google LLC,False,True,True,34.105.164.240
+134.209.29.120:3128,United Kingdom,England,Slough,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,134.209.29.120
+179.1.196.133:999,Colombia,Nariño,Pasto,Internexa S.a. E.S.P,Internexa S.a. E.S.P,AS18678 INTERNEXA S.A. E.S.P,False,False,True,179.1.196.133
+209.14.115.9:999,Colombia,Departamento del Caquetá,Curillo,Cogent Communications,Azteca Comunicaciones Colombia S. A. S,AS262186 TV AZTECA SUCURSAL COLOMBIA,False,False,True,191.97.10.117
+138.117.85.221:999,Colombia,Huila Department,Garzón,Sinergy Soluciones Integrales,Sinergy Soluciones Integrales,AS265688 SINERGY SOLUCIONES INTEGRALES,False,False,True,138.117.85.214
+45.174.242.145:999,Mexico,Campeche,San Pablo Pixtún,Sistemas Y Soluciones De Campeche SAS De CV,Sistemas Y Soluciones De Campeche SAS De CV,AS265583 SISTEMAS Y SOLUCIONES DE CAMPECHE SAS DE CV,False,False,False,45.174.242.145
 45.229.17.61:999,Ecuador,Los Ríos,San Juan,Turbonet S.A.,,AS271967 TURBONET S.A.,False,False,True,45.229.17.57
-103.18.77.77:1080,Indonesia,West Java,Bogor,PT Usaha Adi Sanggoro,,AS55701 PT. Usaha Adisanggoro,False,False,True,103.18.77.77
-181.78.95.30:999,Paraguay,Asuncion,Asunción,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,181.78.95.30
-103.125.212.130:8080,Indonesia,Jakarta,West Jakarta,SOLUSINET,,AS17995 PT iForte Global Internet,False,False,True,103.125.212.130
-103.175.238.206:8082,Indonesia,West Java,Pamanukan,PT Uliz Netmedia Solusindo,PT Uliz Netmedia Solusindo,AS147122 PT Uliz Netmedia Solusindo,False,False,True,103.175.238.206
-1.20.101.35:80,Thailand,Ubon Ratchathani,Phibun Mangsahan,TOT Public Company Limited,TOT Mobile Co LTD,AS23969 TOT Public Company Limited,False,False,True,1.20.101.35
-131.100.19.5:4321,Brazil,Tocantins,Colinas do Tocantins,Cleyton De Sales Costa - ME,Maria Neusa Pereira De Sousa E CIA Ltda EPP,AS61753 MARIA NEUSA PEREIRA DE SOUSA E CIA LTDA EPP,False,False,True,131.100.19.5
-115.78.135.4:3334,Vietnam,Ho Chi Minh,Ho Chi Minh City,VIETELftth,,AS7552 Viettel Group,False,False,True,115.78.135.4
-109.224.242.98:8080,Türkiye,Hatay,Reyhanlı,High Speed For Internet Services L.L.C,High Speed Internet Services L.L.C,AS216472 High Speed For Internet Services L.L.C,False,False,True,109.224.242.55
+195.178.56.35:8080,Serbia,Belgrade,Belgrade,TELEKOM SRBIJA a.d.,Smederevo,AS8400 TELEKOM SRBIJA a.d.,False,False,True,195.178.33.86
+8.242.153.163:999,Colombia,Cundinamarca,Gachancipá,CTL Colombia,Asociacion De Copropietarios De LA Antena Parabolica De Gachancipa APG,"AS3549 Level 3 Parent, LLC",False,False,True,8.242.153.162
+185.238.238.169:58080,Poland,Lower Silesia,Kończyce,LUKASZ KUZMINSKI trading as RADIO,RADIO,AS207221 LUKASZ KUZMINSKI trading as RADIO-NET,False,False,True,185.238.236.99
+161.35.70.249:3128,Germany,Hesse,Frankfurt am Main,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,161.35.70.249
+46.232.249.209:40001,Germany,Bavaria,Nuremberg,netcup GmbH,netcup GmbH,AS197540 netcup GmbH,False,True,True,104.28.193.122
+16.145.13.16:3128,United States,Oregon,Boardman,"Amazon.com, Inc.",AWS EC2 (us-west-2),"AS16509 Amazon.com, Inc.",False,True,False,16.145.13.16
+177.184.195.168:8080,Brazil,Federal District,Brasília,Fibrion Internet Ltda,Fibrion Internet Ltda,AS273490 FIBRION INTERNET LTDA,False,False,True,187.62.210.8
 201.139.115.206:8080,Mexico,Puebla,San Andrés Cholula,Kiwi Networks S A P I de CV,Kiwi Networks,AS263114 Kiwi Networks,False,False,True,201.139.115.206
-45.177.54.34:999,Colombia,Meta Department,Granada,Megared Telecomunicaciones S.A.S,Megared Telecomunicaciones,AS267880 MEGARED TELECOMUNICACIONES S.A.S,False,False,False,45.177.54.34
-103.178.41.46:9291,Indonesia,Central Java,Purwokerto,PT Cakrawala Media Data,PT Cakrawala Media Data,AS149321 PT Cakrawala Media Data,False,False,True,36.65.86.142
-157.15.211.48:8080,Indonesia,Banten,Serang,PT Gaisar Teknologi Bersama,PT Gaisar Teknologi Bersama,AS152393 PT Gaisar Teknologi Bersama,False,False,True,157.15.211.48
-45.5.39.89:3128,Brazil,Goiás,Santo Antônio do Descoberto,Nova Fibra,Nova Fibra,AS266080 NOVA FIBRA,False,False,False,45.5.39.89
-116.80.45.139:6000,Japan,Tokyo,Shinjuku,InfoSphere,"NTTPC Communications, Inc","AS2514 NTT PC Communications, Inc.",False,False,True,116.80.45.139
-103.179.117.230:8080,Indonesia,West Java,Cikampek,PT Pratama Asia Globalindo,PT Pratama Asia Globalindo,AS141645 PT Pratama Asia Globalindo,False,False,True,103.179.117.230
-116.80.49.179:6000,Japan,Tokyo,Shinjuku,InfoSphere,"NTTPC Communications, Inc","AS2514 NTT PC Communications, Inc.",False,False,True,116.80.49.179
-79.106.108.156:8079,Albania,Gjirokastër County,Tepelenë,ONE ALBANIA SH.A.,,AS42313 ONE ALBANIA SH.A.,False,False,True,79.106.108.146
-122.3.77.27:8082,Philippines,Calabarzon,Teresa,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,122.3.77.27
-45.167.126.128:999,Colombia,Cauca Department,Popayán,Sepcom Comunicaciones SAS,Sepcom Comunicaciones,AS269804 SEPCOM COMUNICACIONES SAS,False,False,True,45.167.126.128
-95.3.92.2:8080,Türkiye,Istanbul,Başakşehir,Turk Telekomunikasyon Anonim Sirketi,TurkTelekom,AS9121 Turk Telekomunikasyon Anonim Sirketi,False,False,True,95.3.92.2
-157.20.121.93:1111,Indonesia,Jakarta,South Jakarta,PT Core Digital Network,,AS141955 PT Timor Lintas Nusantara,False,False,False,103.166.158.79
-157.66.36.103:8080,Indonesia,Banten,Langgen,PT Trik Media Data,,AS140016 PT Trik Media Data,False,False,True,157.66.36.103
-103.130.106.97:83,India,West Bengal,Egra,Opticom Networks Private Limited,Opticom Networks Private Limited,AS138300 Opticom Networks Private Limited,False,False,True,103.130.104.62
-180.190.241.124:8082,Philippines,Western Visayas,Iloilo City,Globe Telecom,,AS132199 Globe Telecom Inc.,True,False,True,180.190.241.124
-180.191.229.193:5050,Philippines,Central Visayas,Talisay City,Globe Telecom,,AS4775 Globe Telecoms,False,False,True,180.191.229.193
-182.52.136.32:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,182.52.136.32
-181.10.138.226:8083,Argentina,Cordoba,Córdoba,Telecom Argentina S.A.,Telecom Personal Bs,AS7303 Telecom Argentina S.A.,False,False,True,200.91.34.25
-180.180.156.69:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,180.180.156.69
-103.188.252.21:8080,Indonesia,Central Java,Ungaran,PT Data Lintas Media Indonesia,PT Data Lintas Media Indonesia,AS149737 PT Data Lintas Media Indonesia,False,False,True,103.188.252.21
-102.68.132.5:19000,Libya,Tripoli,Tripoli,"LTT Autonomous System, Tripoli Libya",Schlumberger Overseas S.A,AS21003 General Post and Telecommunication Company (GPTC),False,False,True,102.68.132.5
-45.123.142.84:1111,Indonesia,Banten,Rangkasbitung,PT Anten Sarana Teknologi,PT Anten Sarana Teknologi,AS152026 PT Anten Sarana Teknologi,False,False,True,45.123.142.84
-45.177.16.131:999,Paraguay,Alto Paraná Department,Ciudad del Este,MSW S.A.,Cross Connect Paraguay S.A,AS267885 MSW S.A.,False,False,True,45.177.16.254
-103.156.75.36:8181,Indonesia,Bali,Ubud,PT Trika Global Media,PT Trika Global Media,AS141082 PT Trika Global Media,False,False,True,103.156.74.36
-101.255.107.121:1111,Indonesia,Jakarta,West Jakarta,PT Remala Abadi,,AS38511 PT Remala Abadi,False,False,True,101.255.107.122
-103.129.92.138:8082,Indonesia,Jakarta,West Jakarta,PT. Eka Mas Republik,Myrepublic,AS63859 PT. Eka Mas Republik,False,False,True,103.129.92.138
-167.249.29.105:999,Chile,Santiago Metropolitan,Santiago,Grupo Metrowan Telecom SPA,,AS64139 GRUPO METROWAN TELECOM SPA,False,False,True,167.249.29.109
-188.132.150.149:8080,Turkey,Istanbul,Istanbul,High Speed For Internet Services L.L.C,Guneydogu Telekom Int. Bil. VE Ilt. Hiz. Tic. Ltd. STI,AS216472 High Speed For Internet Services L.L.C,False,False,True,188.132.150.149
-45.229.17.162:999,Ecuador,Los Ríos,Baba,Turbonet S.A.,,AS271967 TURBONET S.A.,False,False,True,45.229.17.161
-190.121.157.41:999,Colombia,Norte de Santander Department,Chinácota,Media Commerce Partners S.A,SOTICOM,AS27951 Media Commerce Partners S.A,False,False,True,190.121.157.43
-87.192.231.122:3128,Uzbekistan,Tashkent,Tashkent,"""Uzbektelekom"" Joint Stock Company",Uztelecom,"AS8193 ""Uzbektelekom"" Joint Stock Company",False,False,True,87.192.231.122
-103.130.61.60:8081,Indonesia,West Java,West Bandung Regency,Fastama,,AS138079 PT. Fiqran Solusindo Mediatama,False,False,True,103.130.61.60
-161.246.52.57:3128,Thailand,Bangkok,Nong Chok,King Mongkut's Institute of Technology Ladkrabang,King Mongkut's Institute of Technology Ladkrabang,AS9486 King Mongkut's Institute of Technology Ladkrabang,False,False,False,161.246.52.57
-160.19.19.227:8080,Indonesia,West Java,Pamanukan,PT Indo Telemedia Solusi,PT. SMART COMPUTER SERVICE,AS149360 PT Indo Telemedia Solusi,False,False,True,160.19.19.227
-180.194.19.96:8080,Philippines,Zamboanga Peninsula,Dipolog City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,False,180.194.19.96
-103.144.54.53:8082,Indonesia,Lampung,Jabung,GURITA,,AS139419 PT GURITA CYBER NUSANTARA,False,False,True,103.144.54.53
-103.81.195.150:3125,Indonesia,West Java,Parung,PT Rtiga Global Media,,AS59150 PT Rtiga Global Media,False,False,True,103.81.195.150
-176.88.6.212:8080,Turkey,Istanbul,Istanbul,Superonline Iletisim Hizmetleri A.S.,Guneydogu Telekom Internet Bilisim VE Iletisim HIZ TIC LTD,AS34984 Superonline Iletisim Hizmetleri A.S.,False,False,True,176.88.6.212
-186.33.55.77:999,Colombia,Norte de Santander Department,Pamplona,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,186.33.55.77
-131.222.213.80:8080,Türkiye,Istanbul,Istanbul,E Sim international LLC,E Sim international LLC,AS214095 E Sim international LLC,False,False,True,131.222.213.80
-49.249.79.33:8080,India,National Capital Territory of Delhi,New Delhi,Ttsl-isp Division,Tata Teleservices Limited -GSM Division,AS45820 Tata Teleservices ISP AS,False,False,True,49.249.78.62
-183.178.50.58:8080,Hong Kong,Kwun Tong District,Kwun Tong,Hong Kong Broadband Network Limited,Hong Kong Broadband Network Limited,AS9269 Hong Kong Broadband Network Ltd.,False,False,True,183.178.50.58
-201.77.108.25:999,Mexico,Chihuahua,Ciudad Jimenez,Raul Duarte Urita,Nidix Networks S.a. De C.V,AS28431 RAUL DUARTE URITA,False,False,True,201.77.108.80
-78.9.232.205:8080,Poland,West Pomerania,Świnoujście,Netia SA,Netia,AS12741 Netia SA,False,False,True,78.9.232.205
-103.116.82.141:8080,Indonesia,West Java,Indramayu,PT SSR Digital Informatika,PT SSR Digital Informatika,AS150959 PT SSR Digital Informatika,False,False,True,103.116.82.141
-180.180.156.117:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,180.180.156.117
-103.172.152.13:8082,India,West Bengal,East Midnapore,Psnet Solutions Private Limited,Psnet Solutions Private Limited,AS146942 PSNET SOLUTIONS PRIVATE LIMITED,False,False,True,103.172.152.13
-103.155.196.20:8080,Indonesia,West Java,Sukabumi,JEMBATANDATA,,AS141071 PT Jembatan Data Pangrango,False,False,True,103.155.196.81
-103.147.134.97:8082,Indonesia,East Java,Waru,PT.MURNI MAKMUR ABADI,,AS139963 PT.MURNI MAKMUR ABADI,False,False,False,103.147.134.97
-45.229.17.146:999,Ecuador,Los Ríos,Vinces,Turbonet S.A.,Turbonet S.A,AS271967 TURBONET S.A.,False,False,False,45.229.17.146
-82.22.54.132:5050,Philippines,Eastern Visayas,Ormoc City,Code Asset LTD,Queens link technology inc,AS205489 CODE ASSET LTD,False,False,True,82.22.54.132
-205.234.123.37:8080,Türkiye,Istanbul,Istanbul,High Speed For Internet Services L.L.C,Astro link up Internet Services LLC,AS216472 High Speed For Internet Services L.L.C,False,False,True,205.234.123.37
-103.169.188.126:8080,Indonesia,East Java,Magetan,Sarana Media Cemerlang,,AS142347 PT Sarana Media Cemerlang,False,False,True,103.101.219.114
-201.7.31.179:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,201.7.31.179
-188.191.18.66:15212,Russia,Krasnodar Krai,Sochi,CrimeaCom South LLC,CrimeaCom South LLC,AS28761 CrimeaCom South LLC,False,False,True,188.191.18.66
-206.84.38.164:3128,Brazil,Pará,Belém,Cogent Communications,SISTEMAS,AS265175 AS SISTEMAS LTDA,False,False,False,206.84.38.164
-102.68.128.214:8080,Libya,Tripoli,Tripoli,"LTT Autonomous System, Tripoli Libya",Rawafed,AS21003 General Post and Telecommunication Company (GPTC),False,False,True,102.68.128.197
-49.146.230.252:9999,Philippines,Central Visayas,Cebu City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,49.146.230.252
-103.130.182.85:8080,Indonesia,Jakarta,Jakarta,PT SUPRA BOGA INDONESIA,,AS58369 PT. Fiber Networks Indonesia,False,False,True,103.130.182.85
-38.172.131.104:999,Peru,Lima Province,Lima,Conex TV E.I.R.L,Conex TV E.I.R.L,AS273133 CONEX TV E.I.R.L.,False,False,True,38.172.129.175
-103.144.54.43:8082,Indonesia,Lampung,Jabung,GURITA,,AS139419 PT GURITA CYBER NUSANTARA,False,False,True,103.144.54.69
-103.244.107.150:8080,Indonesia,West Java,Karawang,PT Sahabat Fiber Indonesia,PT Sahabat Fiber Indonesia,AS151542 PT Sahabat Fiber Indonesia,False,False,True,103.244.107.150
-186.208.81.214:3129,Brazil,Rio Grande do Sul,Passo Fundo,RazaoInfo Internet Ltda,RazaoInfo Internet Ltda,AS263077 RazaoInfo Internet Ltda,False,False,True,186.208.81.214
-45.87.140.155:8080,Russia,Moscow,Moscow,Teraline Telecom Ltd,Teraline Telecom Ltd,AS208879 Teraline Telecom Ltd,False,False,True,45.87.140.155
-116.80.43.203:6000,Japan,Tokyo,Shinjuku,InfoSphere,"NTTPC Communications, Inc","AS2514 NTT PC Communications, Inc.",False,False,True,116.80.43.203
-190.119.81.43:999,Peru,La Libertad,Chao,America Movil Peru S.A.C.,America Movil Peru S.A.C,AS12252 America Movil Peru S.A.C.,False,False,True,190.119.81.43
-103.209.10.166:8080,Indonesia,Central Kalimantan,Palangkaraya,PT Lima Cahaya Kotim,PT Lima Cahaya Kotim,AS150927 PT Lima Cahaya Kotim,False,False,True,103.209.10.162
-201.230.121.228:999,Peru,Puno,Puno,Telefonica Del Peru,PE-TDPERX12-LACNIC,AS6147 INTEGRATEL PERÚ S.A.A.,False,False,True,201.230.121.228
-110.164.128.124:8080,Thailand,Bangkok,Phaya Thai,Advanced Wireless Network Company Limited,Triple T Broadband Public Company Limited,AS45758 Advanced Wireless Network Company Limited,False,False,True,110.164.128.124
-91.236.156.30:8282,Ukraine,Poltava Oblast,Dykanka,Limited Liability Company AVATOR ISP,Limited Liability Company CENTRTELECOM,AS205318 Limited Liability Company AVATOR ISP,False,False,True,91.236.156.30
-175.158.40.224:1616,Indonesia,Jakarta,North Jakarta,Indonesia Network Information Center,,AS135478 PT. Cyberindo Aditama,False,False,True,175.158.40.224
-38.7.195.103:999,Chile,Santiago Metropolitan,Santiago,Grupo ZGH SpA,Grupo ZGH SpA,AS263702 GRUPO ZGH SPA,False,False,False,151.241.86.202
-89.251.21.144:8080,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,ipbnb,AS216472 High Speed For Internet Services L.L.C,False,False,True,89.251.21.144
-103.134.56.148:8081,Bangladesh,Dhaka Division,Mānikganj,Pallab Miatra,,AS138600 Achiever Broadband Internet,False,False,True,103.134.58.210
-40.160.36.112:999,United States,Virginia,Reston,OVH SAS,OVH US LLC,AS16276 OVH SAS,False,True,True,40.160.36.112
-103.178.3.0:8080,Indonesia,West Java,Majalengka,RSTNET,,AS141077 RSTNET,False,False,True,103.178.3.0
-154.73.28.173:8080,Libya,Tripoli,Tripoli,Rawafed,Rawafed Libya,AS21003 General Post and Telecommunication Company (GPTC),False,False,True,154.73.28.75
-1.10.248.235:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,1.10.248.235
-103.80.214.107:8181,Indonesia,East Java,Sidoarjo,PT Redi Revolusi Digital Solusi,PT Redi Revolusi Digital Solusi,AS153092 PT Redi Revolusi Digital Solusi,False,False,True,103.149.239.75
-91.191.228.126:3128,Russia,Sverdlovsk Oblast,Yekaterinburg,"LLC ""KomTehCentr""",LLC KOMTEHCENTR FTTB Customers,"AS12668 LLC ""KomTehCentr""",False,False,True,91.191.228.126
-201.4.68.113:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,201.4.68.113
-198.15.30.50:8080,Indonesia,East Java,Pamekasan,PT Trimafa Computindo Networking,Indonesia Network Information Center,AS154503 PT Trimafa Computindo Networking,False,False,True,198.15.30.50
-103.156.14.35:8080,Indonesia,South Sumatra,Kurungannyawa,PT Lintas Jaringan Nusantara,PT Lintas Jaringan Indonesia,AS58821 PT Lintas Jaringan Nusantara,False,False,True,103.156.14.35
-181.94.197.37:8080,Paraguay,Asuncion,Asunción,Núcleo S.A.,Núcleo S.A,AS27895 Núcleo S.A.,False,False,True,181.94.197.37
-189.175.93.114:999,Mexico,Nuevo León,Monterrey,Uninet S.A. de C.V,Gestión de direccionamiento UniNet,AS8151 Uninet S.A. de C.V.,False,False,False,200.188.150.112
-195.226.213.254:8888,Ukraine,Odesa,Fontanka,Private Enterprise KTV AIDA,ISP AIDA,AS197192 Private Enterprise KTV AIDA,False,False,True,195.226.213.254
-71.14.23.121:8080,United States,Alabama,Birmingham,Spectrum,Days Inn - Galleria,AS20115 Charter Communications LLC,False,False,True,71.14.23.121
-186.250.202.104:8080,Brazil,Minas Gerais,Itajubá,G6 Internet,G6 Internet,AS265911 G6 Internet,False,False,True,186.250.202.104
-89.43.135.9:8080,Syria,Aleppo Governorate,Manbij,High Speed For Internet Services L.L.C,,AS216472 High Speed For Internet Services L.L.C,False,False,True,89.43.135.9
-45.115.253.30:82,India,Haryana,Faridabad,Elxire IT Services Pvt. Ltd,Elxire IT Services Pvt. Ltd.,AS153252 ELXIRE,False,False,True,45.115.253.30
-103.133.24.5:8080,Indonesia,West Java,Bekasi,PT PHATRIA INTI PERSADA,,AS138130 PT PHATRIA INTI PERSADA,False,False,True,103.133.24.5
-36.94.72.35:3128,Indonesia,Jakarta,Jakarta,PT. Telekomunikasi Indonesia,Telekomunikasi Indonesia,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.94.72.35
-8.243.126.136:8801,Peru,Lima Province,Lima,Corporacion Tarazona Catv Sociedad Anonima Cerrada - .A.C.,Cirion Technologies Solutions,AS272106 CORPORACION TARAZONA CATV S.A.C.,False,False,True,8.243.126.136
-154.73.28.205:8080,Libya,Tripoli,Tripoli,"LTT Autonomous System, Tripoli Libya",Rawafed,AS21003 General Post and Telecommunication Company (GPTC),False,False,True,154.73.28.72
-223.25.110.250:8088,Indonesia,Central Java,Banyumas,SinergiNet,,AS136873 MEGADATA-ISP,False,False,True,223.25.110.250
-201.182.204.18:9999,Brazil,Bahia,Candeias,Conect Fiber Telecomunicacoes Ltda - ME,Conect Fiber Telecomunicacoes Ltda - ME,AS267555 CONECT FIBER TELECOMUNICACOES LTDA - ME,False,True,True,201.182.204.18
-204.186.254.106:8080,United States,New Jersey,Phillipsburg,PenTeleData Inc,"SNB Hotels, LLC",AS3737 PenTeleData Inc.,False,False,True,204.186.254.106
-38.188.201.10:999,Venezuela,Estado Trujillo,Valera,"SPEEDNET, C.A","SPEEDNET, C.A","AS273007 SPEEDNET, C.A",False,False,True,38.188.201.14
-103.171.245.124:8090,Indonesia,East Java,Ngawi,PT Data Arta Sedaya,"Amandanet, CV",AS141674 PT Data Arta Sedaya,False,False,True,103.171.245.209
-103.146.54.6:8080,Bangladesh,Dhaka Division,Tongi,Md. Sohel,,AS139850 Hi-Tec Enterprise,False,False,True,103.146.54.165
-103.120.40.122:8080,Indonesia,Aceh,Karangbaru,PT Aceh Digital Fenam,PT Aceh Digital Fenam,AS150494 PT Aceh Digital Fenam,False,False,False,103.120.40.122
-93.185.68.82:8080,Kazakhstan,Atyrau Oblisi,Atyrau,"JSC ""KazTransCom""",Kozhan LLP,AS35104 QMOBILE JSC,False,False,True,93.185.68.82
-124.105.79.237:8080,Philippines,Metro Manila,Makati City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,124.105.79.237
-185.225.40.122:8081,Syria,Homs Governorate,Homs,sy-samaweb,,AS29256 STE PDN Internal AS,False,False,True,185.225.40.122
-177.202.88.184:3128,Germany,Hesse,Frankfurt am Main,Nekobyte International Limited,Nekobyte International Limited,AS206134 NEKOBYTE INTERNATIONAL LIMITED,False,True,True,177.202.88.184
-161.248.171.26:8585,Indonesia,Lampung,Pringsewu,PT JALUR DATA INDONESIA,Indonesia Network Information Center,AS137909 PT JALUR DATA INDONESIA,False,False,True,161.248.171.26
-58.84.16.214:1231,Malaysia,Putrajaya,Putrajaya,Extreme Broadband,Extreme Broadband,AS38182 Extreme Broadband - Total Broadband Experience,False,False,True,58.84.16.214
-103.18.79.197:8085,Indonesia,West Java,Bogor,PT Usaha Adi Sanggoro,,AS55701 PT. Usaha Adisanggoro,False,False,True,103.18.79.197
-112.78.176.214:8080,Indonesia,Central Java,Tegal,Biznet Networks,PT First Asia Capital,AS17451 BIZNET NETWORKS,False,False,False,112.78.187.186
-103.138.70.145:8080,Indonesia,Riau,Pekanbaru,PT Centronet Data Indonesia,,AS138884 PT Centronet Data Indonesia,False,False,False,103.138.70.145
-103.134.26.153:8090,Bangladesh,Dhaka Division,Dhaka,Digicon Telecommunication Ltd,Stardust Telecom Ltd.,AS137967 Digicon Telecommunication Ltd,False,False,True,103.156.223.10
-103.176.97.223:3127,Indonesia,Jakarta,Jakarta,PT Global Sarana Elektronika,PT Global Sarana Elektronika,AS147131 PT Global Sarana Elektronika,False,False,True,103.176.97.223
-103.134.221.52:1111,Indonesia,West Java,Ciampea,PT GLOBAL MEDIA PRATAMA SOLUSINDO,,AS138810 PT Global Media Pratama Solusindo,False,False,True,103.134.223.5
-187.175.168.26:8080,Mexico,Yucatán,Mérida,Uninet S.A. de C.V.,Uninet S.A. de C.V,AS8151 Uninet S.A. de C.V.,False,False,True,187.175.168.26
-38.252.88.250:999,Colombia,Antioquia,Envigado,Tevecom S.A.S,TEVECOM,AS272058 VIVO TELECOMUNICACIONES S.A.S.,False,False,False,38.252.88.2
-45.238.56.249:2010,Ecuador,Guayas,Guayaquil,Ufinet Panama S.A.,Instalacion De Sistemas EN Redes Insysred S.A,AS52468 UFINET PANAMA S.A.,False,False,True,45.238.56.249
-118.69.183.149:8080,Vietnam,Ho Chi Minh,Ho Chi Minh City,Vietnam Internet Network Information Center,,AS18403 FPT Telecom Company,False,False,True,118.69.183.149
-189.203.181.34:8080,Mexico,Mexico City,Mexico City,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,True,189.203.181.34
-45.231.220.93:999,Mexico,Baja California,Tijuana,Distrokom S De RL De CV,Distrokom S De RL De CV,AS28424 DISTROKOM S DE RL DE CV,False,False,True,45.231.223.252
-178.251.111.18:8080,Ukraine,Sumy,Konotop,Dataline LLC,Shorkin RO,AS35297 Dataline LLC,False,False,True,178.251.111.18
-190.14.224.244:999,Colombia,Valle del Cauca Department,Candelaria,Media Commerce Partners S.A,URB.E,AS27951 Media Commerce Partners S.A,False,False,True,190.14.224.244
-138.122.184.167:999,Mexico,Yucatán,Mérida,Eva Virginia Castillo Chan,Eva Virginia Castillo Chan,AS270122 Eva Virginia Castillo Chan,False,False,True,23.228.91.10
-181.119.177.229:999,Guatemala,Departamento de Huehuetenango,Santa Eulalia,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,190.149.186.43
-45.65.227.97:999,Argentina,Buenos Aires F.D.,Buenos Aires,Solution LAN S.A,INTERFLASH XD,AS266725 SOLUTION LAN S.A,False,False,True,45.65.227.97
-45.198.10.53:9191,Indonesia,Central Java,Colomadu,PT Jaringan Lintas Artha,,AS142386 PT JARINGAN LINTAS ARTHA,False,False,True,45.198.10.53
-103.97.141.137:8082,Indonesia,West Java,Cianjur,PT Jembatan Data Pangrango,PT Apik Media Inovasi,AS141071 PT Jembatan Data Pangrango,False,False,True,103.97.141.137
-190.109.22.229:999,Colombia,Departamento de Bolívar,Cartagena,Liberty Networks De Colombia S.A.S,Liberty Networks De Colombia,AS262191 LIBERTY NETWORKS DE COLOMBIA S.A.S,False,False,False,190.109.22.226
-163.52.149.213:8080,Indonesia,West Java,Bandung,PT Sinergi Jaringan Telekomunikasi,,AS142202 PT Sinergi Jaringan Telekomunikasi,False,False,False,163.52.149.213
-103.144.54.73:8082,Indonesia,Lampung,Padangcermin,GURITA,,AS139419 PT GURITA CYBER NUSANTARA,False,False,True,103.144.54.73
-181.78.174.14:8080,Colombia,Bogota D.C.,Bogotá,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,181.78.174.14
-181.204.81.178:999,Colombia,Risaralda Department,Pereira,EPM Telecomunicaciones S.A. E.S.P.,Colombia Móvil,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,True,181.204.81.178
-178.217.168.164:55443,Kyrgyzstan,Bishkek,Bishkek,KRENA - Kyrgyz research and education network association,KRENA Project,AS197119 KRENA - Kyrgyz research and education network association,False,False,True,178.217.168.164
-185.174.80.7:3128,Spain,Andalusia,Zahara de los Atunes,Nolu Network S.L.,Nolu Network S.L,AS206853 NOLU NETWORK S.L.,False,False,True,185.174.80.7
-1.20.101.25:80,Thailand,Ubon Ratchathani,Phibun Mangsahan,TOT Public Company Limited,TOT Mobile Co LTD,AS23969 TOT Public Company Limited,False,False,True,1.20.101.25
-114.129.19.139:8080,Indonesia,Bali,Legian,PT Hipernet Indodata,,AS38758 PT. HIPERNET INDODATA,False,False,True,114.129.19.138
-126.209.53.120:8082,Philippines,National Capital Region,Manila,Infinivan Incoporated,APNIC,AS135607 Infinivan Incorporated,False,False,False,126.209.53.120
-190.109.1.58:8080,Colombia,Departamento de Bolívar,Cartagena,Lazus Medellin,Lazus Medellin,AS262191 LIBERTY NETWORKS DE COLOMBIA S.A.S,False,False,True,190.109.1.58
-149.40.26.243:8080,Brazil,Espírito Santo,Serra,Cogent Communications,Ayko Tecnologia Ltda,AS28323 AYKO TECNOLOGIA LTDA,False,False,False,149.40.26.243
-36.95.245.7:8090,Indonesia,Banten,Cikomara,PT. Telekomunikasi Indonesia,Telekomunikasi Indonesia,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.95.245.7
-38.10.107.117:999,Peru,Arequipa,Arequipa,MISTICOM,MISTICOM,AS272894 MISTICOM FIBRA OPTICA S.A.C.,False,False,True,38.10.107.117
-103.79.183.109:8080,Bangladesh,Khulna Division,Khulna,SPEEDNET,,AS136009 SpeedNet,False,False,True,103.79.183.109
-1.4.141.42:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,1.4.141.42
-202.159.35.84:9933,Indonesia,Jakarta,Jakarta,PT IndoInternet,,"AS9340 INDO Internet, PT",False,True,True,202.159.35.84
-179.43.96.178:8080,Peru,Arequipa,Arequipa,Misticom Fibra Optica S.A.C.,Misticom Fibra Optica S.A.C,AS272894 MISTICOM FIBRA OPTICA S.A.C.,False,False,True,179.43.96.178
-41.220.135.11:8080,Tanzania,Arusha,Arusha,Habari Node Ltd,Habari Bushlink,AS36909 Habari Node Public Limited,False,False,False,41.220.135.11
-31.57.178.152:8181,Singapore,Central Singapore,Singapore,PT Perwira Media Solusi,,AS211407 AS Perwira Media,False,False,False,201.3.126.54
-210.86.172.190:8080,Thailand,Bangkok,Prakanong,True Internet Corporation CO. Ltd.,True Internet Corporation CO. LTD,"AS7470 TRUE INTERNET Co.,Ltd.",False,False,True,210.86.172.190
-160.22.200.70:8080,Indonesia,West Java,Karawang,PT Karangmukti Global Netmedia,,AS153070 PT Karangmukti Global Netmedia,False,False,True,160.22.200.70
-103.160.202.219:8090,Indonesia,East Java,Ponorogo,PT Sembilan Mediadata Nusaraya,PT Sembilan Mediadata Nusaraya,AS141606 PT Sembilan Mediadata Nusaraya,False,False,True,103.160.202.219
-220.81.123.23:48678,South Korea,Ulsan,Nam-gu,Korea Telecom,Korea Telecom,AS4766 Korea Telecom,False,False,True,220.81.123.23
-45.188.167.25:999,Mexico,Jalisco,Ocotlán,Velocom SA De CV,Velocom SA De CV,AS265605 VELOCOM SA DE CV,False,False,True,45.188.167.25
-85.116.190.218:8080,Kazakhstan,Shymkent,Shymkent,Freedom Data Centers LLP,Freedomtelecom,AS58172 FREEDOM TELECOM LLP,False,True,False,85.116.190.218
-131.0.120.162:9292,Brazil,São Paulo,Pirapozinho,Icenet Telecomunicacoes Ltda - ME,Icenet Telecomunicacoes Ltda - ME,AS262744 ICENET TELECOMUNICACOES LTDA - ME,False,False,True,131.0.120.162
-36.88.163.36:8080,Indonesia,Jakarta,Jakarta,PT. Telekomunikasi Indonesia,Telekomunikasi Indonesia,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.88.163.36
-103.217.216.94:8080,Indonesia,West Java,Cikarang,PT. Infotama Lintas Global,,AS24529 PT. Infotama Lintas Global,False,False,True,103.217.216.94
-170.80.243.118:999,Mexico,Durango,Nuevo Ideal,TV CABLE DEL GUADIANA S.A DE C.V.,TV CABLE DEL GUADIANA S.A DE C.V,AS265525 TV CABLE DEL GUADIANA S.A DE C.V.,False,False,False,170.80.243.118
-103.65.212.184:8080,Indonesia,Yogyakarta,Yogyakarta,PT.Broadband Indonesia Pratama,,AS135449 PT. Broadband Indonesia Pratama,False,False,False,103.65.212.184
-45.149.24.194:3128,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,IPbnb LLC,AS216472 High Speed For Internet Services L.L.C,False,False,False,45.149.24.194
-103.90.67.44:8087,Indonesia,North Sumatra,Belawan,PT Rajawali Bintang Cemerlang Telkomedia,,AS150265 PT Rajawali Bintang Cemerlang Telkomedia,False,False,True,103.90.67.44
-49.149.28.3:8082,Philippines,Northern Mindanao,Cagayan de Oro,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,False,49.149.28.3
-103.146.17.148:8080,Bangladesh,Dhaka Division,Sonargaon,Md. Shohag Mia,,AS139841 STAR COMMUNICATION,False,False,True,103.146.17.150
-177.93.36.153:999,Colombia,Putumayo Department,Puerto Asís,TV AZTECA SUCURSAL COLOMBIA,TV AZTECA SUCURSAL COLOMBIA,AS262186 TV AZTECA SUCURSAL COLOMBIA,False,False,True,138.117.85.220
-190.94.212.228:999,Venezuela,Distrito Federal,Caracas,IFX Networks Venezuela C.A.,IFX Networks Venezuela C.A,AS8053 IFX Networks Venezuela C.A.,False,False,True,190.94.212.228
-1.20.101.23:8080,Thailand,Ubon Ratchathani,Phibun Mangsahan,TOT Public Company Limited,TOT Mobile Co LTD,AS23969 TOT Public Company Limited,False,False,True,1.20.101.23
-103.176.97.113:8082,Indonesia,Jakarta,Jakarta,PT Global Sarana Elektronika,PT Global Sarana Elektronika,AS147131 PT Global Sarana Elektronika,False,False,True,103.176.97.113
-146.196.109.86:8080,Indonesia,East Java,Surabaya,PT Maxindo Mitra Solusi,PT Maxindo Content Solution,AS139460 PT Maxindo Mitra Solusi,False,False,True,146.196.109.86
-103.130.61.61:8081,Indonesia,West Java,West Bandung Regency,Fastama,,AS138079 PT. Fiqran Solusindo Mediatama,False,False,True,103.130.61.61
-139.255.74.125:8080,Indonesia,Jakarta,Jakarta,PT. LINKNET,,AS9905 Linknet ASN,False,False,True,139.255.74.125
-202.58.77.239:8080,Indonesia,East Java,Blitar,PT Data Buana Nusantara,DBN,AS138886 PT Data Buana Nusantara,False,True,True,202.58.79.109
-38.172.129.170:999,Peru,Lima Province,Lima,Conex TV E.I.R.L,Conex TV E.I.R.L,AS273133 CONEX TV E.I.R.L.,False,False,True,38.172.129.175
-183.87.160.62:82,India,Maharashtra,Navi Mumbai,JPR Digital Pvt Ltd,JPR Digital Pvt. Ltd.,AS132220 JPR Digital Pvt. Ltd.,False,False,True,183.87.160.62
-103.122.64.74:8080,Indonesia,Central Kalimantan,Kotabesi,PT. Jinom Network Indonesia,PT Trans Hybrid Communication,AS138064 PT. Jinom Network Indonesia,False,False,True,103.122.64.74
-181.115.67.3:999,Honduras,Cortés Department,San Pedro Sula,"TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",SERCOM de Honduras,"AS14754 TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",False,False,True,181.119.101.114
-103.161.1.34:1111,Indonesia,West Java,Depok,METRO-RB,,AS149920 PT Metro Ring Bersama,False,False,True,103.161.1.34
-179.1.182.22:999,Colombia,Huila Department,Aipe,Internexa S.a. E.S.P,INTERCOMM DE NARIÑO,AS18678 INTERNEXA S.A. E.S.P,False,False,False,179.1.182.29
-38.210.179.39:999,Mexico,Hidalgo,Alfajayucan,Jair Lozano / Intercom Internet,Jair Lozano / Intercom Internet,AS272405 Jair Lozano,False,False,False,38.210.179.39
-1.4.141.68:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,1.4.141.68
-179.1.221.26:3128,Colombia,Arauca Department,Arauca,Internexa S.a. E.S.P,Skypro Soluciones Y Conectividad,AS18678 INTERNEXA S.A. E.S.P,False,False,True,179.1.221.26
-38.41.0.60:11201,Venezuela,Distrito Federal,Caracas,MDS TELECOM C.A.,,AS269832 MDS TELECOM C.A.,False,False,True,38.41.27.150
-45.175.139.26:999,Colombia,Antioquia,Don Matías,Servycom Colombia S.A.S,Servycom Colombia,AS267834 SERVYCOM COLOMBIA S.A.S,False,False,False,45.175.139.26
-45.226.227.217:999,Argentina,San Juan,Pocito,CORTEZ RAUL OMAR (ZETRO INTERNET),CORTEZ RAUL OMAR (ZETRO INTERNET),AS265866 CORTEZ RAUL OMAR (ZETRO INTERNET),False,False,True,45.226.227.216
-45.163.199.227:8083,Brazil,São Paulo,Turiúba,Odete A dos Santos ME,Odete A dos Santos ME,AS268565 Odete A dos Santos ME,False,False,True,45.163.196.50
-122.152.48.137:8080,Bangladesh,Sylhet Division,Maulavi Bāzār,Innovative Online Ltd,Innovative Online Ltd.,AS38562 Innovative Online Limited,False,False,False,122.152.48.137
-202.179.2.250:8080,Mongolia,Ulaanbaatar,Ulan Bator,Mongolia Telecom,MTC Network,AS9934 Mongolia Telecom,False,False,True,202.179.2.250
-45.133.107.64:81,Russia,Adygeya Republic,Tul'skiy,Art-net LLC,ART,AS216086 ART-NET LLC,False,False,True,45.133.107.246
-9.170.206.29:8080,Kenya,Nairobi,Nairobi,Space Exploration Technologies Corporation,SpaceX Starlink,AS14593 Space Exploration Technologies Corporation,False,False,False,9.170.206.29
-79.98.32.112:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,79.98.32.112
-38.183.146.97:8090,Indonesia,West Java,Bekasi,PT Ikhlas Cipta Teknologi,PT Ikhlas Cipta Teknologi,AS140457 PT Ikhlas Cipta Teknologi,False,False,True,103.153.62.168
-89.43.134.88:8080,Syria,Aleppo Governorate,Aleppo,High Speed For Internet Services L.L.C,,AS216472 High Speed For Internet Services L.L.C,False,False,True,89.43.134.88
-31.132.151.158:3128,Russia,Bryansk Oblast,Bryansk,"JSC ""ER-Telecom Holding""","JSC ""ER-Telecom Holding""","AS57044 JSC ""ER-Telecom Holding""",False,False,True,31.132.151.158
-165.101.102.27:8083,Philippines,Metro Manila,Quezon City,iRateNet Solutions,iRateNet Solutions,AS154002 iRateNet Solutions,False,False,True,165.101.102.56
-36.64.162.194:8080,Indonesia,Jakarta,Jakarta,PT. Telekomunikasi Indonesia,,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.64.162.194
-187.245.214.182:999,Mexico,Chiapas,Las Margaritas,"Mega Cable, S.A. de C.V.","Mega Cable, S.A. de C.V.","AS13999 Mega Cable, S.A. de C.V.",False,False,False,206.135.43.2
-14.102.154.205:8080,Indonesia,West Java,Bandung,SKYLINE,,"AS55653 Skyline Semesta, PT",False,False,True,14.102.154.205
-103.176.96.113:8082,Indonesia,Jakarta,Jakarta,PT Global Sarana Elektronika,PT Global Sarana Elektronika,AS147131 PT Global Sarana Elektronika,False,False,True,103.176.96.113
-177.234.217.92:999,Ecuador,Pichincha,Quito,Ufinet Panama S.A.,,AS52468 UFINET PANAMA S.A.,False,False,True,177.234.217.92
-38.137.232.153:999,Venezuela,Distrito Federal,Caracas,CORPORACIÓN GALA IT C.A,CORPORACIÓN GALA IT C.A,"AS263767 CORPORACIÓN GALA IT, C.A.",False,False,True,38.137.232.78
-182.52.136.46:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,182.52.136.46
-152.230.229.69:999,Chile,Tarapacá,Iquique,Gtd Internet S.A.,Gtd Internet S.A,AS14259 Gtd Internet S.A.,False,False,False,152.230.229.69
-45.234.218.5:8080,Brazil,Mato Grosso,Guarantã do Norte,Access Internet,Access Internet,AS267393 ACCESS INTERNET,False,False,True,45.234.218.5
-103.103.3.6:8080,India,West Bengal,Asansol,Mediatech Communication Pvt.ltd,,AS136699 Mediatech Communication Pvt.ltd.,False,False,True,103.103.3.6
-103.85.56.101:8080,Indonesia,Central Kalimantan,Tongkiling,TEENNET,PT Telekomunikasi Network Nusantara,AS150550 PT Telekomunikasi Network Nusantara,False,False,False,103.85.56.101
-201.87.244.226:5050,Brazil,Federal District,Brasília,Allrede Telecom Ltda,CSL TELECOMUNICAÇÕES E INFORMATICA LTDA,AS273683 ALLREDE TELECOM LTDA,False,False,True,201.87.244.226
-186.97.236.99:8080,Colombia,Antioquia,Medellín,EPM Telecomunicaciones S.A. E.S.P.,Colombia Móvil,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,True,186.97.236.99
-191.5.126.28:8080,Brazil,São Paulo,Olímpia,Via Fibra Internet Banda Larga EIRELI,Mais Via Fibra Internet Banda Larga LTDA,AS263537 Mais Via Fibra Internet Banda Larga LTDA,False,False,True,191.5.126.28
-45.229.17.129:999,Ecuador,Los Ríos,Vinces,Turbonet S.A.,Turbonet S.A,AS271967 TURBONET S.A.,False,False,False,45.229.17.129
-103.171.245.126:8080,Indonesia,East Java,Ngawi,PT Data Arta Sedaya,"Amandanet, CV",AS141674 PT Data Arta Sedaya,False,False,True,103.171.245.126
-182.52.113.84:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,Addresses for,AS23969 TOT Public Company Limited,False,False,True,182.52.113.84
-103.131.146.22:8080,Bangladesh,Barisal Division,Charāmaddi,Plexus Cloud,Plexus Cloud,AS138362 Md. Mobarak Hossain,False,True,False,103.131.146.22
-136.232.116.2:48976,India,Gujarat,Ahmedabad,Reliance Jio Infocomm Limited,Reliance Jio Infocomm Limited,AS55836 Reliance Jio Infocomm Limited,True,False,True,136.232.116.2
-175.100.103.170:1256,Cambodia,Phnom Penh,Phnom Penh,"VIETTEL (CAMBODIA) PTE., LTD","Viettel (cambodia) Pte., Ltd.",AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.,False,False,True,175.100.103.170
-190.153.22.112:8080,Venezuela,Distrito Federal,Caracas,"Net Uno, C.A.","Net Uno, C.A","AS11562 Net Uno, C.A.",False,False,False,190.153.22.112
-202.137.117.211:8080,Philippines,Northern Mindanao,Cagayan de Oro,DC Tech Micro Services Inc.,DctecH Microservices Incorporated,AS38553 DC Tech Micro Services Inc.,False,False,False,202.137.117.211
-116.80.43.197:6000,Japan,Tokyo,Shinjuku,InfoSphere,"NTTPC Communications, Inc","AS2514 NTT PC Communications, Inc.",False,False,True,116.80.43.197
-45.228.233.78:999,Guatemala,Quetzaltenango,Colomba,Ufinet Panama S.A.,Infinitum S.A,AS52468 UFINET PANAMA S.A.,False,False,True,45.228.233.78
-103.162.54.246:8080,Indonesia,West Java,Subang,PT Pratama Asia Globalindo,PT Pratama Asia Globalindo,AS141645 PT Pratama Asia Globalindo,False,False,False,103.162.54.246
-45.183.236.181:8085,Brazil,Mato Grosso do Sul,Água Clara,Wlan Network Ltda,Wlan Network Ltda,AS269295 WLAN NETWORK LTDA,False,False,True,45.183.236.26
-24.119.238.146:10000,United States,Arizona,Payson,"CABLE ONE, INC.",Sparklight,"AS11492 CABLE ONE, INC.",False,False,True,24.119.238.146
-89.251.21.179:8080,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,ipbnb,AS216472 High Speed For Internet Services L.L.C,False,False,True,89.251.21.179
-190.112.201.75:999,Dominican Republic,Nacional,Santo Domingo,"LAUAM MEGARED TELECOM, S.R.L.","LAUAM MEGARED TELECOM, SRL","AS272027 LAUAM MEGARED TELECOM, S.R.L.",False,False,True,206.85.1.133
-154.73.29.65:8080,Libya,Tripoli,Tripoli,Rawafed,,AS21003 General Post and Telecommunication Company (GPTC),False,False,True,154.73.28.75
-5.128.175.30:8080,Russia,Novosibirsk Oblast,Novosibirsk,Novotelecom Ltd,Novotelecom ltd.,AS31200 Novotelecom Ltd,False,False,False,188.43.96.189
-160.191.173.52:8080,Indonesia,Central Java,Salatiga,PT Citra Angkasa Lintas Media,PT Data Multimedia Nusantara,AS152003 PT Citra Angkasa Lintas Media,False,False,True,160.191.173.52
-1.20.101.20:8080,Thailand,Ubon Ratchathani,Phibun Mangsahan,TOT Public Company Limited,TOT Mobile Co LTD,AS23969 TOT Public Company Limited,False,False,True,1.20.101.20
-201.139.180.38:999,Mexico,Puebla,Puebla City,Computadoras y Servicios Especiales SA de CV,"Telecomunicaciones Autónomas Sin Límite, S.A. de C.V",AS28387 Computadoras y Servicios Especiales SA de CV,False,False,True,201.139.180.38
-176.235.143.190:18080,Türkiye,Istanbul,Istanbul,Superonline Iletisim Hizmetleri A.S.,Superonline Iletisim Hizmetleri,AS34984 Superonline Iletisim Hizmetleri A.S.,False,False,False,176.235.143.190
-160.25.222.205:8181,Indonesia,South Sumatra,Kurungannyawa,PT Telemedia Prima Nusantara,,AS153087 PT Telemedia Prima Nusantara,False,False,True,160.25.222.64
-160.191.180.123:8080,Indonesia,Central Java,Kebumen,PT.Global Media Data Prima,Indonesia Network Information Center,AS138089 PT.Global Media Data Prima,False,False,True,160.191.180.123
-45.186.106.145:3128,Guatemala,Guatemala,Palencia,Ufinet Panama S.A.,Infinitum S.A,AS52468 UFINET PANAMA S.A.,False,False,True,45.186.106.145
-110.76.147.26:1111,Indonesia,Central Java,Kutoarjo,PT Pika Media Komunika,,AS140481 PT Tonggak Teknologi Netikom,False,True,True,110.76.147.150
-45.198.11.162:9191,Indonesia,Central Java,Colomadu,PT Jaringan Lintas Artha,,AS142386 PT JARINGAN LINTAS ARTHA,False,False,True,103.172.70.153
-103.155.199.185:8080,Indonesia,West Java,Sumedang,PT Lintas Jaringan Nusantara,PT Lintas Jaringan Nasional,AS58821 PT Lintas Jaringan Nusantara,False,False,True,103.155.199.185
-45.198.11.183:9191,Indonesia,Central Java,Colomadu,PT Jaringan Lintas Artha,,AS142386 PT JARINGAN LINTAS ARTHA,False,False,True,103.172.70.153
-201.4.69.164:8080,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,153.56.247.132
-103.120.40.114:8080,Indonesia,Aceh,Karangbaru,PT Aceh Digital Fenam,PT Aceh Digital Fenam,AS150494 PT Aceh Digital Fenam,False,False,False,103.120.40.114
-180.211.93.106:8080,Indonesia,West Java,Bekasi,KINGS,,"AS45725 Kings Network Indonesia, PT",False,True,True,36.70.96.151
-185.103.134.4:8080,Russia,Moscow,Moscow,Address AS 57191,,AS215116 LLC IT Business,False,False,True,185.103.134.4
-101.255.107.122:1111,Indonesia,Jakarta,West Jakarta,PT Remala Abadi,,AS38511 PT Remala Abadi,False,False,True,101.255.107.122
-186.180.66.138:8080,Colombia,Norte de Santander Department,Cúcuta,EPM Telecomunicaciones S.A. E.S.P.,Colombia Móvil,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,True,186.180.66.138
-38.194.253.85:999,Mexico,Guanajuato,Apaseo el Alto,Cogent Communications,IENTC S de RL de CV,AS28458 IENTC S DE RL DE CV,False,False,False,38.194.253.85
-190.120.180.26:999,Argentina,Buenos Aires,Quilmes,Coseidi S.A.,Coseidi S.A,AS52409 COSEIDI S.A.,False,False,True,190.120.180.0
-177.130.25.76:8080,Brazil,Mato Grosso,Água Boa,Help Internet,Help Internet,AS52742 HELP INTERNET,False,False,True,177.130.25.76
-187.251.230.15:8080,Mexico,Puebla,Dos Ríos,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,True,187.251.230.15
-200.39.139.65:999,Chile,Valparaiso,Valparaíso,Iconex SPA,Iconex SPA,AS270024 ICONEX SPA,False,False,True,200.39.139.65
-41.180.70.2:8080,South Africa,Gauteng,Kempton Park,X-DSL Networking Solutions,,AS36916 X-DSL Networking Solutions,False,False,True,41.180.70.2
-36.66.130.147:8080,Indonesia,Jakarta,Jakarta,PT. Telekomunikasi Indonesia,,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.66.130.147
-103.136.200.129:8080,Bangladesh,Dhaka Division,Dhaka,Polly IT,Md Dalowar Hossain,AS138692 Polly IT,False,False,True,103.136.200.241
-38.121.212.134:999,Venezuela,Distrito Federal,Caracas,Cogent Communications,Galanet Solution C.A,AS266841 GALANET SOLUTION C.A.,False,False,True,38.121.212.134
-206.42.12.58:3132,Brazil,Ceará,Fortaleza,Brisanet Prestacao De Servicos De Internet Ltda,Brisanet Prestacao De Servicos De Internet Ltda,AS28126 BRISANET SERVICOS DE TELECOMUNICACOES S.A,False,False,True,206.42.12.58
-173.205.202.225:8181,United States,Indiana,Frankton,"Swayzee Telephone Company, Inc.","Swayzee Telephone Company, Inc.","AS53989 Swayzee Telephone Company, Inc.",False,False,True,23.185.192.66
-104.168.132.89:3128,United States,Washington,Seattle,HostPapa,HostPapa,AS54290 HostPapa,False,True,False,104.168.132.89
-181.204.39.202:26312,Colombia,Norte de Santander Department,Cúcuta,EPM Telecomunicaciones S.A. E.S.P.,Colombia Móvil,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,True,181.204.39.202
-9.154.240.122:8085,Indonesia,East Java,Surabaya,PT Mora Telematika Indonesia TBK,,AS63859 PT. Eka Mas Republik,False,False,True,9.154.240.122
-110.232.92.49:8080,Indonesia,West Java,Bandung,PT. Media Antar Nusa,Nusanet MDN,AS23679 PT. Media Antar Nusa,False,False,True,110.232.92.49
-1.20.101.15:80,Thailand,Ubon Ratchathani,Phibun Mangsahan,TOT Public Company Limited,TOT Mobile Co LTD,AS23969 TOT Public Company Limited,False,False,True,1.20.101.15
-38.58.117.185:8080,Indonesia,Riau Islands,Batam,PT Lintas Jaringan Nusantara,PT Lintas Jaringan Nusantara,AS58821 PT Lintas Jaringan Nusantara,False,False,False,38.58.117.185
-190.26.255.30:999,Colombia,Bogota D.C.,Bogotá,ETB - Colombia,Tecnologia Y Comunicaciones Del Llano,AS19429 ETB - Colombia,False,False,True,190.26.255.30
-181.78.175.66:999,Colombia,Bogota D.C.,Bogotá,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,181.78.175.66
-27.152.167.89:1080,China,Fujian,Xiamen,Chinanet,Chinanet FJ,AS4134 CHINANET BACKBONE,False,False,False,66.92.50.33
-36.92.199.158:8080,Indonesia,West Java,Bekasi,PT. Telekomunikasi Indonesia,,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.92.199.158
-103.179.218.7:8080,Indonesia,Banten,Kampunglistrik,WIMATE,,AS141596 PT Wistel Teknologi Solusi,False,False,True,103.179.218.7
-103.172.120.33:8080,Indonesia,Central Java,Salatiga,PT Digital Akses Nusantara,PT Digital Akses Nusantara,AS142398 PT Digital Akses Nusantara,False,False,True,103.172.120.33
-49.146.233.166:8081,Philippines,Central Visayas,Cebu City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,49.146.233.166
-181.191.14.5:8080,Brazil,Pará,Castanhal,Linknet Telecomunicações LTDA,Linknet Telecomunicações LTDA,AS265981 Linknet Telecomunicações LTDA,False,False,True,181.191.12.130
-103.171.255.242:8086,Indonesia,Yogyakarta,Sleman,PT Zona Kolektif Indonesia,PT Zona Kolektif Indonesia,AS142399 PT Zona Kolektif Indonesia,False,False,True,103.171.255.242
-103.176.96.123:8082,Indonesia,Jakarta,Jakarta,PT Global Sarana Elektronika,PT Global Sarana Elektronika,AS147131 PT Global Sarana Elektronika,False,False,True,103.176.96.123
-181.119.86.178:999,Colombia,Antioquia,San Jerónimo,IFX Networks Argentina S.R.L,"UFINET COLOMBIA, S. A",AS52468 UFINET PANAMA S.A.,False,False,True,181.119.86.177
-1.20.178.208:80,Thailand,Chon Buri,Pattaya,TOT Public Company Limited,TOT Mobile Co LTD,AS23969 TOT Public Company Limited,False,False,True,1.20.178.208
-223.25.110.77:8090,Indonesia,Central Java,Banyumas,SinergiNet,,AS136873 MEGADATA-ISP,False,False,True,223.25.110.77
-103.148.44.118:8080,Indonesia,Jambi,Sarolangun,PT BUANA VISUALNET SENTRA,,AS139982 PT Buana Visualnet Sentra,False,False,True,103.148.44.118
-45.169.98.252:999,Colombia,Putumayo Department,Mocoa,NET ISP,Ingenieria Y Suministros TIC,AS267790 NET ISP S.A.S,False,False,False,45.169.98.248
-160.22.221.29:8080,Indonesia,Central Java,Tegal,PT Tomihonk Network Nusantara,PT Tomihonk Network Nusantara,AS153145 PT Tomihonk Network Nusantara,False,False,False,160.22.221.29
-163.61.112.247:8080,Indonesia,South Sumatra,Palembang,PT VESAKHA SECEPAT KILAT,Indonesia Network Information Center,AS153600 PT VESAKHA SECEPAT KILAT,False,False,True,163.61.112.247
-124.158.164.150:8080,Indonesia,West Java,Bekasi,ICON+,,AS9341 PT INDONESIA COMNETS PLUS,False,False,True,124.158.164.150
-160.22.45.134:8080,Indonesia,Gorontalo,Marisa,PT Celebes Multi Network,PT Celebes Multi Network,AS153067 PT Celebes Multi Network,False,False,False,160.22.45.134
-160.22.206.23:8082,Indonesia,Central Java,Pekalongan,PT Teradata Bintang Selaras,,AS152825 PT Teradata Bintang Selaras,False,False,True,160.22.206.23
-186.33.5.13:8080,Guatemala,Guatemala,Guatemala City,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,186.33.5.13
-200.59.191.27:999,Venezuela,Estado Trujillo,Trujillo,TotalCom Venezuela C.A.,TotalCom Venezuela C.A,AS264778 TotalCom Venezuela C.A.,False,False,True,154.59.56.73
-103.176.97.191:8082,Indonesia,Jakarta,Jakarta,PT Global Sarana Elektronika,PT Global Sarana Elektronika,AS147131 PT Global Sarana Elektronika,False,False,False,103.176.97.184
-201.4.65.174:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,201.4.65.176
-102.0.44.184:8080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,True,False,False,102.0.44.184
-103.66.62.125:8080,Indonesia,Jambi,Bangko,PT Buana Visualnet Sentra,PT Sinar Jambi Baru Intermedia,AS139982 PT Buana Visualnet Sentra,False,False,True,103.66.62.125
-179.60.219.64:999,Argentina,Santa Fe,Rosario,WNet Internet y Hosting,WNet Internet y Hosting,AS52465 WNet Internet y Hosting,False,True,True,179.60.219.64
-2.139.41.14:3128,Spain,Madrid,Madrid,RIMA (Red IP Multi Acceso),,AS3352 TELEFONICA DE ESPANA S.A.U.,False,False,True,2.139.41.14
-45.185.163.111:999,Ecuador,Cotopaxi,La Maná,Ufinet Panama S.A.,Negocios Y Telefonia Nedetel S.A,AS52468 UFINET PANAMA S.A.,False,False,True,45.185.163.111
-161.22.33.160:999,Venezuela,Distrito Federal,Caracas,"THUNDERNET, C.A",TOP COMUNICATIONS ESTEGIA C.A,"AS272809 THUNDERNET, C.A.",False,False,False,161.22.33.165
-103.124.139.140:8080,Indonesia,Central Java,Ungaran,Global Media Data Prima,,AS138089 PT.Global Media Data Prima,False,False,True,103.124.139.140
-45.167.125.221:999,Colombia,Cauca Department,Popayán,Sepcom Comunicaciones SAS,Sepcom Comunicaciones,AS269804 SEPCOM COMUNICACIONES SAS,False,False,False,45.167.125.221
-203.172.225.227:8080,Thailand,Bangkok,Pom Prap Sattru Phai,Ministry of Education - EMISC,Ministry of Education - EMISC,AS23974 Ministry of education,False,False,True,203.172.225.227
-14.241.133.207:8080,Vietnam,Ho Chi Minh,Ho Chi Minh City,VNPT,Vietnam Posts and Telecommunications Group,AS45899 VNPT Corp,False,False,True,14.241.133.207
-201.91.248.67:20183,Brazil,São Paulo,São Paulo,Vivo,TELEF�NICA BRASIL S.A,AS10429 TELEFÔNICA BRASIL S.A,False,False,True,201.91.248.67
-185.238.238.165:58080,Poland,Lower Silesia,Kończyce,LUKASZ KUZMINSKI trading as RADIO,RADIO,AS207221 LUKASZ KUZMINSKI trading as RADIO-NET,False,False,True,185.238.236.99
-122.54.120.79:8080,Philippines,Metro Manila,Makati City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,122.54.120.79
-45.70.52.248:8080,Brazil,Rio de Janeiro,Rio de Janeiro,NC BRASIL TELECOM E SERVICOS LTDA- ME,NC BRASIL TELECOM E SERVICOS LTDA- ME,AS264162 NC BRASIL TELECOM E SERVICOS LTDA- ME,False,False,True,45.70.52.248
-165.16.27.42:1976,Libya,Darnah,Darnah,Aljeel Aljadeed For Technology,Aljeel Aljadeed Technology,AS37284 Aljeel Aljadeed For Technology,False,False,True,165.16.27.23
-45.171.254.212:8080,Brazil,Tocantins,Buriti do Tocantins,CONECT TELECOM COMUNICAÇÃO LTDA,CONECT TELECOM COMUNICAÇÃO LTDA,AS268737 CONECT TELECOM COMUNICAÇÃO LTDA,False,False,False,45.171.255.52
-103.172.17.51:8080,Indonesia,West Java,Cintaratu,PT Media Access Telematika,PT Media Access Telematika,AS142381 PT Media Access Telematika,False,False,True,103.172.17.103
+190.8.164.64:999,Venezuela,Carabobo,Valencia,"CORPORACION FIBEX TELECOM, C.A.","CORPORACION FIBEX TELECOM, C.A","AS264628 CORPORACION FIBEX TELECOM, C.A.",False,False,True,190.8.164.66
+166.1.24.249:999,Peru,Tacna,Tacna,Grupo Powertel SAC,Grupo Powertel SAC,AS274031 GRUPO POWERTEL SAC,False,True,False,186.148.197.83
+170.84.147.216:8087,Brazil,Piauí,Piracuruca,Direct Telecom Ltda,Direct Telecom Ltda,AS264997 Direct Telecom Ltda,False,False,True,170.84.147.218
+45.183.11.246:8080,Brazil,Minas Gerais,Machacalis,V1 Informática,V1 Informática,AS269269 V1 Informática,False,False,True,45.183.11.194
+177.136.32.202:54443,Brazil,Bahia,Salvador,TASCOM TELECOMUNICAÇÕES LTDA,Edicarlos Cruz da Costa,AS52871 TASCOM TELECOMUNICAÇÕES LTDA,False,False,True,177.136.32.202
+139.162.78.109:3128,Japan,Tokyo,Tokyo,"Akamai Technologies, Inc.",Linode,AS63949 Akamai Connected Cloud,False,True,True,139.162.78.109
+193.33.157.101:8080,Syria,Aleppo Governorate,Aleppo,High Speed For Internet Services L.L.C,Enflow B.V,AS216472 High Speed For Internet Services L.L.C,False,False,True,79.98.32.17
+190.94.213.23:999,Venezuela,Distrito Federal,Caracas,IFX Networks Venezuela C.A.,IFX Networks Venezuela C.A,AS8053 IFX Networks Venezuela C.A.,False,False,True,190.94.213.23
+168.194.34.196:9001,Argentina,Cordoba,Malvinas Argentinas,Cordoba IP SRL,Cordoba IP SRL,AS264743 CORDOBA IP SRL,False,False,True,168.194.34.196
+45.175.59.17:61950,Brazil,Ceará,Fortaleza,Infortec - Informatica & Tecnologia Ltda - ME,Infortec - Informatica & Tecnologia Ltda - ME,AS268883 Infortec - Informatica & Tecnologia Ltda - ME,False,False,True,45.175.59.3
 212.112.106.210:3128,Kyrgyzstan,Bishkek,Bishkek,AKNET Ltd.,AkNet,AS12764 AKNET Ltd.,False,False,False,212.112.106.210
-5.58.97.89:8080,Ukraine,Ternopil Oblast,Ternopil,Columbus,Lanet Network Ltd,"AS16223 MAXNET TELECOM, LTD",False,False,True,5.58.97.89
-80.252.137.246:1194,Russia,Moscow Oblast,Noginsk,for Flex Ltd,Flex ISP,AS21453 Flex Ltd.,False,False,True,80.252.137.246
-118.97.164.19:8080,Indonesia,West Java,Karawang,Telekomunikasi Indonesia,,AS7713 PT Telekomunikasi Indonesia,False,False,True,118.97.164.19
-192.203.193.249:8080,Indonesia,East Java,Wirodayan,PT Josu Global Teknologi,Indonesia Network Information Center,AS142238 PT Josu Global Teknologi,False,False,False,192.203.193.249
-102.215.79.121:8080,Kenya,Nairobi County,Nairobi,Icon Fiber Solutions ltd v4,,AS329101 Icon Fiber Solutions ltd,False,False,True,102.215.79.121
-103.146.54.25:8080,Bangladesh,Dhaka Division,Tongi,Md. Sohel,,AS139850 Hi-Tec Enterprise,False,False,True,103.146.54.165
-102.68.128.212:8080,Libya,Tripoli,Tripoli,"LTT Autonomous System, Tripoli Libya",Rawafed,AS21003 General Post and Telecommunication Company (GPTC),False,False,True,102.68.128.205
-37.230.57.129:999,Paraguay,Central Department,Capiatá,Startelecom S.A.,,AS270052 STARTELECOM S.A.,False,False,True,138.59.227.80
-103.146.38.119:1111,Indonesia,West Java,Karawang,MEDIASOLUSISUKSES,,AS142393 PT Media Solusi Sukses,False,False,True,103.146.38.119
-154.18.255.147:1111,Indonesia,West Java,Karawang,PT Media Solusi Sukses,,AS142393 PT Media Solusi Sukses,False,False,False,154.18.255.147
-195.62.50.162:8080,Turkey,Istanbul,Istanbul,High Speed For Internet Services L.L.C,hiperonline iletisim hizmetleri san. tic. ltd. sti,AS216472 High Speed For Internet Services L.L.C,False,False,False,195.62.50.162
-45.235.41.162:8080,Colombia,Departamento de Córdoba,Cereté,Liberty Networks De Colombia S.A.S,HIZ TELECOMUNICACIONES,AS262191 LIBERTY NETWORKS DE COLOMBIA S.A.S,False,False,True,45.235.41.7
-181.225.96.137:999,Colombia,Bogota D.C.,Bogotá,TV AZTECA SUCURSAL COLOMBIA,TV AZTECA SUCURSAL COLOMBIA,AS262186 TV AZTECA SUCURSAL COLOMBIA,False,False,True,181.225.96.137
-103.158.121.59:8080,Indonesia,West Java,Indramayu,CDN,,AS141127 PT Anugerah Cimanuk Raya,False,True,True,103.158.121.59
-164.163.237.196:9091,Brazil,São Paulo,Luiziânia,Nets Telecomunicacoes Ltda,Garcia Telecomunicacoes Ltda,AS265989 GARCIA TELECOMUNICACOES LTDA,False,False,True,164.163.237.192
-49.151.180.194:8082,Philippines,Central Luzon,Clark Freeport Zone,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,False,49.151.180.241
-38.159.223.159:999,Dominican Republic,Monte Plata Province,Monte Plata,"REYNOSO, S.R.L","REYNOSO, S.R.L","AS272083 REYNOSO, S.R.L.",False,False,True,38.188.247.137
-101.255.119.26:8080,Indonesia,Jakarta,Central Jakarta,PT Remala Abadi,,AS38511 PT Remala Abadi,False,False,True,101.255.119.24
-103.106.236.19:3128,Bangladesh,Khulna Division,Morrelgonj,Carnival Internet,,AS63526 Systems Solutions & development Technologies Limited,False,False,False,103.106.236.19
-161.248.56.240:3128,Bangladesh,Dhaka Division,Narayanganj,NETX,IP Services,AS138346 NETX,False,False,True,161.248.56.242
-120.28.192.179:5050,Philippines,Northern Mindanao,Cagayan de Oro,Globe Telecom,,AS132199 Globe Telecom Inc.,True,False,True,120.28.192.179
-110.49.53.69:8081,Thailand,Bangkok,Bangkok,Advanced Wireless Network Company Limited,Advanced Wireless Network Company Limited,AS45458 SBN-ISP/AWN-ISP and SBN-NIX/AWN-NIX,True,False,True,110.49.53.69
-103.234.35.147:3128,Indonesia,East Java,Jember,PT. EXABIT GROUP NETWORK,PT. EXABIT GROUP NETWORK,AS151521 PT. Exabit Group Network,False,False,True,103.234.35.147
-46.147.153.227:8080,Russia,Udmurtiya Republic,Izhevsk,"CJSC ""ER-Telecom Holding"" Izhevsk branch","JSC ""ER-Telecom Holding"" Izhevsk branch","AS34590 JSC ""ER-Telecom Holding""",False,False,False,46.147.153.227
-37.26.86.206:47464,Albania,Elbasan County,Elbasan,ATU,,AS198279 Albanian Telecommunications Union SH. P.K.,False,False,True,37.26.86.206
-46.59.120.87:81,Sweden,Halland County,Halmstad,Bahnhof Internet,Bahnhof AB,AS8473 Bahnhof AB,False,False,True,46.59.120.87
-102.0.22.52:8080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,True,102.0.22.52
-178.124.195.80:8080,Belarus,Minsk City,Minsk,Republican Unitary Telecommunication Enterprise Beltelecom,Uchrejdenie Brestskoe Oblastnoe Upravlenie Ministerstva PO CHS RB Brest,AS6697 Republican Unitary Telecommunication Enterprise Beltelecom,False,False,True,178.124.195.80
-103.224.65.82:8080,Indonesia,East Java,Jember,BLAMBANGAN,,AS59158 PT Blambangan Cahaya Timur,False,False,True,103.224.65.82
-203.146.80.235:8080,Thailand,Bangkok,Phaya Thai,Advanced Wireless Network Company Limited,AWN,AS45458 SBN-ISP/AWN-ISP and SBN-NIX/AWN-NIX,False,False,True,203.146.80.235
-186.180.20.18:8080,Colombia,Bogota D.C.,Bogotá,EPM Telecomunicaciones S.A. E.S.P.,Colombia Móvil,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,True,186.180.20.18
-103.158.13.181:8080,Indonesia,East Java,Bojonegoro,PT.Global Media Data Prima,Fiberbyte,AS138089 PT.Global Media Data Prima,False,False,True,45.198.33.135
-77.232.155.2:3128,Russia,Moscow Oblast,Zhukovsky,Zhukovsky.net,OOO Teleservise/Zhukovsky.net,"AS50126 OOO ""Teleservis""",False,False,True,77.232.155.2
-179.63.6.239:999,Peru,Lima Province,Lima,RED AMONES S.A.C.,RED AMONES S.A.C,AS272801 RED AMONES S.A.C.,False,False,True,179.63.6.239
-36.94.149.149:8090,Indonesia,West Java,Bandung,PT. Telekomunikasi Indonesia,Telekomunikasi Indonesia,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.64.2.214
-103.190.120.79:10001,Vietnam,Ho Chi Minh,Ho Chi Minh City,KINGBOND,Kingbond Mien Trung Company Limited,AS135918 VIET DIGITAL TECHNOLOGY LIABILITY COMPANY,False,False,True,72.192.165.122
-115.77.59.72:8080,Vietnam,Ho Chi Minh,Ho Chi Minh City,Viettel Group,VIETTEL,AS7552 Viettel Group,False,False,False,14.186.45.46
-196.251.210.99:8081,South Africa,North West,Brits,Info-Gro (PTY) Ltd,Infogro DSL,AS37403 Info-Gro (PTY) Ltd,False,False,True,196.251.210.99
-36.93.56.58:8080,Indonesia,Jakarta,West Jakarta,Telekomunikasi Indonesia,HSI Indihome,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.93.56.58
-103.60.137.49:8080,India,Tamil Nadu,Chennai,Velocity Internet India Private Ltd,Velocity Internet India Private Ltd,AS134016 Velocity Internet India Private Ltd,False,False,True,103.60.137.145
+85.116.179.6:8080,Kazakhstan,East Kazakhstan,Ust-Kamenogorsk,Freedom Data Centers LLP,Freedomtelecom,AS58172 FREEDOM TELECOM LLP,False,True,True,85.116.179.6
+200.110.173.17:999,Colombia,Cauca Department,Suárez,Media Commerce Partners S.A,URB.E,AS27951 Media Commerce Partners S.A,False,False,True,200.110.173.17
+38.226.251.67:999,Argentina,San Juan,San Juan,SAN JUAN INNOVA S.E.,SAN JUAN INNOVA S.E.,AS272925 SAN JUAN INNOVA S.E.,False,False,True,38.226.251.67
+183.82.97.2:8080,India,Telangana,Hyderabad,Atria Convergence Technologies Pvt. Ltd.,Beam Telecom Pvt Ltd,"AS18209 Atria Convergence Technologies Ltd.,",False,False,False,183.82.97.2
+210.176.114.190:8080,Hong Kong,Central and Western,Central,Hong Kong Telecommunications (HKT) Limited Business Internet,Hong Kong Telecommunications (HKT) Limited,AS4515 PCCW IMS Ltd (PCCW Business Internet Access),False,False,True,210.176.114.164
+196.251.213.192:8081,South Africa,North West,Brits,Info-Gro (PTY) Ltd,Infogro DSL,AS37403 Info-Gro (PTY) Ltd,False,False,False,196.251.213.192
+128.199.202.122:8080,Singapore,South West,Singapore,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,128.199.202.122
+45.5.117.77:999,Guatemala,Departamento de Huehuetenango,San Sebastián Coatán,Ufinet Panama S.A.,Infinitum S.A,AS52468 UFINET PANAMA S.A.,False,False,True,45.5.117.77
+101.53.238.37:8080,Pakistan,Punjab,Lahore,Cyber Internet Services Pakistan,Cyber Internet Services (Private) Limited,AS9541 Cyber Internet Services (Pvt) Ltd.,False,False,True,149.40.242.118
+154.73.87.241:8080,Botswana,Gaborone,Gaborone,STATURE (PTY) LTD,Only Used for Clients Network for Their Public Services,AS327776 STATURE (PTY) LTD,False,False,True,102.134.172.37
+190.93.191.10:999,Dominican Republic,Santiago Province,Santiago de los Caballeros,Jose Digital Media Dominicana SRL,Jose Digital Media Dominicana SRL,AS269908 JOSE DIGITAL MEDIA DOMINICANA SRL,False,False,True,190.93.191.12
+52.39.212.235:3128,United States,Oregon,Boardman,"Amazon.com, Inc.",AWS EC2 (us-west-2),"AS16509 Amazon.com, Inc.",False,True,False,52.39.212.235
+91.234.54.83:81,Russia,Khabarovsk,Khabarovsk,"JSC ""Redcom-lnternet""",Redcom NAT,"AS8749 JSC ""Redcom-lnternet""",False,False,False,91.234.54.83
+161.22.33.213:999,Venezuela,Distrito Federal,Caracas,"THUNDERNET, C.A",TOP COMUNICATIONS ESTEGIA C.A,"AS272809 THUNDERNET, C.A.",False,False,True,161.22.33.213
+197.248.86.237:32650,Kenya,Nairobi County,Nairobi,Safaricom Limited,Safaricom Limited,AS37061 Safaricom Limited,False,False,True,197.248.86.237
+112.215.62.81:8080,Indonesia,Jakarta,Jakarta,XL-AXIATA Tbk GSM,,AS17885 PT XL Axiata Tbk,True,False,True,112.215.69.2
+103.155.169.158:8299,Indonesia,West Java,Karawang,PT Arozak Bima Yudho Sangkara,PT Arozak Bima Yudho Sangkara,AS141065 PT Arozak Bima Yudho Sangkara,False,False,True,103.155.168.156
+139.59.1.14:80,India,Karnataka,Bengaluru,DIGITALOCEAN,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,139.59.1.14
+180.191.234.166:8080,Philippines,Davao Region,Davao City,Globe Telecom,,AS4775 Globe Telecoms,False,False,True,180.191.234.166
+103.158.252.79:8080,Indonesia,Central Java,Brebes Regency,Rapid Network,,AS141137 PT Media Cepat Indonesia,False,False,True,103.158.252.78
+103.97.198.2:8080,Indonesia,Central Java,Temanggung,PT Borneo Global Persada,PT Borneo Global Persada,AS150915 PT Borneo Global Persada,False,False,True,103.97.198.2
+103.155.199.76:8080,Indonesia,West Java,Sumedang,PT Lintas Jaringan Nusantara,PT Lintas Jaringan Nasional,AS58821 PT Lintas Jaringan Nusantara,False,False,False,103.155.199.76
+1.10.248.242:8080,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,1.10.248.242
+81.90.158.110:3128,Iran,Tehran,Varāmīn,Afranet Co,,AS25184 Afranet,False,False,True,104.234.135.177
+103.157.79.58:8080,Indonesia,Jakarta,Jakarta,EASTMEDIA,,AS141114 PT Super Media Indonesia,False,False,True,103.157.79.58
+119.92.252.190:8082,Philippines,Metro Manila,Quezon City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,119.92.252.190
+157.20.207.57:3125,Indonesia,West Java,Cikampek,PT Erajaya Telco Indonesia,,AS152436 PT Erajaya Telco Indonesia,False,False,True,157.20.207.57
+125.25.167.135:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,125.25.167.135
+202.179.2.250:8080,Mongolia,Ulaanbaatar,Ulan Bator,Mongolia Telecom,MTC Network,AS9934 Mongolia Telecom,False,False,True,202.179.2.250
+103.163.80.172:8085,Indonesia,East Java,Caruban,PT Data Arta Sedaya,,AS141674 PT Data Arta Sedaya,False,False,True,103.163.80.121
+103.176.97.34:8082,Indonesia,Jakarta,Jakarta,PT Global Sarana Elektronika,PT Global Sarana Elektronika,AS147131 PT Global Sarana Elektronika,False,False,True,103.176.97.34
+206.135.47.107:999,Mexico,Guanajuato,Los Ramírez,GTT Americas,Ientc S De RL De CV,AS28458 IENTC S DE RL DE CV,False,False,True,206.135.47.106
+49.149.24.144:8082,Philippines,Northern Mindanao,Cagayan de Oro,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,49.149.24.144
+113.11.37.81:2505,Bangladesh,Dhaka Division,Dhaka,BDCOM Online Limited,BDCOM Online Limited,AS7565 BDCOM,False,False,True,113.11.126.186
+180.180.109.40:8080,Thailand,Chon Buri,Pattaya,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,False,180.180.109.40
+103.172.24.218:8080,Indonesia,Jakarta,East Jakarta,PT Integrasi Jaringan Ekosistem,PT Integrasi Jaringan Ekosistem,AS142387 PT Integrasi Jaringan Ekosistem,False,False,True,103.172.24.218
+148.224.12.147:999,Mexico,Michoacán,Uruapan,Jorge Luis Torres Fernandez,Jorge Luis Torres Fernandez,AS270186 Jorge Luis Torres Fernandez,False,False,True,148.224.12.147
+103.78.36.158:8080,Indonesia,West Java,Ciputat,MORATELINDO,Moratelindo,AS131111 PT Mora Telematika Indonesia,False,False,True,103.78.36.158
+203.172.225.227:8080,Thailand,Bangkok,Pom Prap Sattru Phai,Ministry of Education - EMISC,Ministry of Education - EMISC,AS23974 Ministry of education,False,False,True,203.172.225.227
+38.156.141.96:999,Mexico,Veracruz,Espinal,Digy Networks S.a. De C.V,Digy Networks S.a. De C.V,AS265606 DIGY NETWORKS,False,False,True,204.153.206.117
+141.144.206.124:1080,Netherlands,North Holland,Amsterdam,Oracle Corporation,Oracle Cloud Infrastructure (eu-amsterdam-1),AS31898 Oracle Corporation,False,True,True,141.144.206.124
+103.181.255.202:8080,Indonesia,Central Java,Dengok,PT Giga Digital Nusantara,CV Langit Bersama,AS141145 PT Giga Digital Nusantara,False,False,False,103.181.255.202
+113.53.29.222:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,113.53.29.222
+38.199.250.4:999,Mexico,Hidalgo,Pueblo Hidalgo,MAYSNET S.A. de C.V,MAYSNET S.A. de C.V,AS270143 MAYSNET SA DE CV,False,False,True,200.71.111.49
+103.48.69.98:84,India,Telangana,Hyderabad,Country Online Services PVT LTD,Country Online Services PVT LTD,AS136290 Country Online Services PVT LTD,False,False,True,103.48.69.98
+103.15.140.121:44759,Bangladesh,Dhaka Division,Dhaka,ICC COMMUNICATION,,AS58689 ICC Communication,False,False,True,103.135.134.165
+208.67.28.29:58090,United States,Wisconsin,Eagle River,SonicNet Inc.,SonicNet Inc,AS22436 SonicNet Inc.,False,False,True,38.104.197.226
+103.80.83.27:8080,Indonesia,South Sulawesi,Pinrang,Jaringanku Sarana Nusantara,,AS64300 PT JARINGANKU SARANA NUSANTARA,False,False,True,103.80.83.27
+103.176.96.140:8082,Indonesia,Jakarta,Jakarta,PT Global Sarana Elektronika,PT Global Sarana Elektronika,AS147131 PT Global Sarana Elektronika,False,False,True,103.176.96.140
+89.213.106.98:999,Mexico,Guanajuato,San Luis de la Paz,Wifimax Connection S.a.s De C.V,Wifimax Connection,AS270176 WIFIMAX CONNECTION S.A.S DE C.V,False,False,True,89.213.106.98
+103.56.205.84:8080,Indonesia,Jakarta,Jakarta,Argon Data Communication,,AS58477 Argon Data Communication,False,False,True,36.69.166.33
+114.130.153.46:58080,Bangladesh,Dhaka Division,Dhaka,Bangladesh Telegraph & Telephone Board,Bangladesh Telegraph & Telephone Board,"AS45588 Bangladesh Telecommunications Company Limited (BTCL), Nationwide PSTN Operator and Data and Internet Service Provider.",False,False,True,114.130.153.46
+58.69.182.53:8085,Philippines,Metro Manila,Quezon City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,58.69.182.53
+98.147.60.146:48678,United States,California,Tustin,Spectrum,Road Runner,AS20001 Charter Communications Inc,False,False,True,98.147.60.146
+190.0.246.213:4040,Colombia,Antioquia,La Ceja,Media Commerce Partners S.A,CABLE & TV YOPAL S.A.S (INTERNET INALÁMBRICO),AS27951 Media Commerce Partners S.A,False,False,True,190.0.246.210
+113.53.29.176:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,113.53.29.176
+181.198.55.155:999,Ecuador,Guayas,Guayaquil,Telconet S.A,Clientes Guayaquil,AS27947 Telconet S.A,False,False,True,181.198.55.155
+113.53.29.204:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,113.53.29.204
+190.93.177.153:999,Paraguay,Alto Paraná Department,Ciudad del Este,Multi Link S.A.,Multi Link S.A,AS262183 MULTI LINK S.A.,False,False,True,190.93.178.63
+190.104.35.30:8081,Argentina,Buenos Aires,Santos Lugares,Jumpnet Soluciones de Internet S.R.L.,Jumpnet Soluciones de Internet S.R.L,AS52363 Jumpnet Soluciones de Internet S.R.L.,False,False,True,190.104.35.30
+89.40.77.249:8787,Romania,Timiș County,Timișoara,DAM TELECOM SERVICES SRL,DAM TELECOM SERVICES SRL,AS214529 DAM TELECOM SERVICES SRL,False,False,True,109.99.150.102
+45.177.16.129:999,Paraguay,Alto Paraná Department,Ciudad del Este,MSW S.A.,Cross Connect Paraguay S.A,AS267885 MSW S.A.,False,False,True,45.177.16.254
+163.227.168.130:8080,Indonesia,Central Java,Kendal,PT Fiber Bahana Tatamitra Solusi,Indonesia Network Information Center,AS153888 PT Fiber Bahana Tatamitra Solusi,False,False,True,163.227.168.130
+176.111.37.5:39811,Hong Kong,Kowloon City,Tsim Sha Tsui,Cogento Backbone Limited,Cogento Backbone Limited,AS214743 Cogento Backbone Limited,False,False,True,176.111.37.5
+92.86.207.198:8080,Romania,Timiș County,Giroc,Romtelecom,,AS9050 Orange Romania S.A.,False,False,True,92.86.207.198
+103.150.152.27:83,India,Karnataka,Udupi,Deenet Networks Private Limited,Prisac Aviation Technologies Private Limited,AS136308 Deenet Networks Private Limited,False,False,True,103.150.152.27
+212.252.73.83:8080,Türkiye,Istanbul,Istanbul,Superonline Iletisim Hizmetleri A.S.,Guneydogu Telekom Internet Bilisim VE Iletisim HIZ TIC LTD,AS34984 Superonline Iletisim Hizmetleri A.S.,False,False,True,212.252.73.83
+181.174.231.26:999,Colombia,Huila Department,Pitalito,Sinergy Soluciones Integrales,Fibra Optica Colombia S.a.s. Zomac,AS265688 SINERGY SOLUCIONES INTEGRALES,False,False,True,181.174.231.26
+79.106.229.115:8989,Albania,Tirana,Tirana,DUR-ISP,,AS42313 ONE ALBANIA SH.A.,False,False,True,79.106.229.115
+212.125.21.189:1453,Türkiye,Istanbul,Istanbul,TurkNet Iletisim Hizmetleri A.S.,AcibademPOP XdslStatic,AS12735 TurkNet Iletisim Hizmetleri A.S.,False,False,True,212.125.21.189
+181.209.109.171:3128,Argentina,Buenos Aires,Benavídez,ARSAT - Empresa Argentina de Soluciones Satelitales S.A,Sideral,AS52361 ARSAT - Empresa Argentina de Soluciones Satelitales S.A.,False,False,False,181.209.109.171
+193.33.157.149:8085,Syria,Aleppo Governorate,Aleppo,High Speed For Internet Services L.L.C,Enflow B.V,AS216472 High Speed For Internet Services L.L.C,False,False,False,79.98.32.149
+69.171.214.128:999,Mexico,Guanajuato,Cortazar,Ipxo LLC,Ipxo LLC,AS270168 Alejandro Uballe Montoya,False,False,True,69.171.214.138
+213.169.33.8:8001,Bulgaria,Sofia-Capital,Sofia,A1 Bulgaria EAD,ESRI BULGARIA Network,AS8717 A1 Bulgaria EAD,False,False,True,213.169.33.7
+45.170.34.154:999,Honduras,El Paraíso Department,El Paraíso,Onda Network S de R.L,Onda Network S de R.L,AS267761 Onda Network S de R.L,False,False,True,45.170.34.154
+131.221.40.131:4040,Colombia,Casanare Department,Villanueva,CABLE & TV YOPAL S.A.S (INTERNET INALÁMBRICO),CABLE & TV YOPAL S.A.S (INTERNET INALÁMBRICO),AS272992 CABLE & TV YOPAL S.A.S (INTERNET INALÁMBRICO),False,False,True,190.0.246.210
+45.226.227.219:999,Argentina,San Juan,Pocito,CORTEZ RAUL OMAR (ZETRO INTERNET),CORTEZ RAUL OMAR (ZETRO INTERNET),AS265866 CORTEZ RAUL OMAR (ZETRO INTERNET),False,False,True,45.226.227.216
+103.87.202.94:5566,Indonesia,East Java,Lamongan,PT MULTI GUNA SINERGI,,AS150259 PT Multi Guna Sinergi,False,False,True,103.87.202.94
+200.58.180.75:999,Bolivia,Santa Cruz Department,Santa Cruz de la Sierra,Cotas Ltda.,Urmet Bolivia S.A,AS25620 COTAS LTDA.,False,False,True,190.186.84.119
+182.52.113.106:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,Addresses for,AS23969 TOT Public Company Limited,False,False,True,182.52.113.106
+181.10.138.226:8083,Argentina,Cordoba,Córdoba,Telecom Argentina S.A.,Telecom Personal Bs,AS7303 Telecom Argentina S.A.,False,False,True,200.91.34.25
+43.135.145.201:10808,United States,California,Santa Clara,Shenzhen Tencent Computer Systems Company Limited,Tencent Cloud Computing,"AS132203 Tencent Building, Kejizhongyi Avenue",False,True,True,104.28.233.73
+40.160.36.112:999,United States,Virginia,Reston,OVH SAS,OVH US LLC,AS16276 OVH SAS,False,True,True,40.160.36.112
+43.99.60.244:8089,Hong Kong,Kowloon,Hong Kong,"Alibaba (US) Technology Co., Ltd.",Alibaba.com LLC,"AS45102 Alibaba (US) Technology Co., Ltd.",False,True,True,43.99.60.244
+185.136.185.120:8080,Russia,Moscow,Moscow,"OOO ""L-Telecom""",OOO L-Telecom more_specific network,"AS205495 OOO ""L-Telecom""",False,False,True,185.136.185.120
+103.113.3.29:8080,Indonesia,Banten,South Tangerang,Diskominfo Tangerang Selatan,,AS137342 DISKOMINFO TANGERANG SELATAN,False,False,True,103.113.3.22
+116.80.43.203:6000,Japan,Tokyo,Shinjuku,InfoSphere,"NTTPC Communications, Inc","AS2514 NTT PC Communications, Inc.",False,False,True,116.80.43.203
+146.196.110.102:8080,Indonesia,East Java,Surabaya,PT Maxindo Mitra Solusi,PT Maxindo Content Solution,AS139460 PT Maxindo Mitra Solusi,False,False,False,146.196.110.102
+182.52.136.62:8080,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,182.52.136.62
+45.229.157.102:3128,Brazil,Minas Gerais,Ipatinga,Brnet Telecomunicacoes LTDA - ME,BR NET LTDA,AS267120 BR NET LTDA,False,False,False,45.229.157.102
+201.4.65.103:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,185.77.121.4
+190.188.131.87:8080,Argentina,Buenos Aires,Mar del Plata,Telecom Argentina S.A.,Telecom Argentina S.A,AS7303 Telecom Argentina S.A.,False,False,True,190.188.131.87
+187.249.112.147:999,Mexico,Oaxaca,Oaxaca City,Transtelco Inc,"IP Matrix, S.A. de C.V",AS32098 Transtelco Inc,False,False,False,187.249.112.147
+103.172.42.193:1111,Indonesia,West Java,Karawang,PT Media Solusi Sukses,PT Media Solusi Sukses,AS142393 PT Media Solusi Sukses,False,False,True,103.172.42.193
+63.151.67.7:8080,United States,Colorado,Steamboat Springs,CenturyLink Communications,Elektrafi Inc,AS10835 Visionary Communications LLC,False,False,True,63.151.67.7
+128.140.113.110:5678,Germany,Saxony,Falkenstein,Hetzner Online GmbH,Hetzner,AS24940 Hetzner Online GmbH,False,True,True,45.66.35.34
+200.110.218.12:999,Argentina,Buenos Aires,Guernica,CPS,CPS,AS11014 CPS,False,False,True,45.172.19.154
+103.247.21.83:8446,Indonesia,West Java,Bekasi,PT wifian Solution,,AS58485 WIFIAN ID,False,False,True,103.247.21.82
+103.84.228.73:8080,Indonesia,West Java,Bandung,STARNET,,AS55699 PT. Cemerlang Multimedia,False,False,True,103.84.228.73
+123.253.145.165:8080,Bangladesh,Chittagong,Dakshinpāra,ADN Telecom Ltd.,ADN Telecom Ltd.,AS38203 ADN Telecom Ltd.,False,False,True,123.253.145.165
+103.175.241.49:3128,Indonesia,Central Java,Purbalingga,LDP,,"AS45305 Lintas Data Prima, PT",False,False,True,103.175.241.49
+202.73.27.154:8080,Indonesia,West Java,Cicurug,PT. Usaha Adisanggoro,Indonesia Network Information Center,AS55701 PT. Usaha Adisanggoro,False,True,True,202.73.27.154
+45.10.53.62:81,Russia,Moscow,Moscow,JSC Mediasoft ekspert,JSC Mediasoft ekspert,AS48347 JSC Mediasoft ekspert,False,False,True,45.10.53.43
+157.15.64.85:8080,Indonesia,Central Java,Kendal,PT Cynet Indonesia Networks,PT Cynet Indonesia Networks,AS152375 PT Cynet Indonesia Networks,False,False,False,157.15.65.2
+210.79.141.157:8080,Indonesia,West Java,Margahayukencana,PT Reueus Sumber Data,PT Reueus Sumber Data,AS152048 PT Reueus Sumber Data,False,False,False,210.79.141.157
+103.177.153.121:8080,Indonesia,West Java,Bandung,PT Beibi Cemerlang Indonesia,,AS147159 PT Beibi Cemerlang Indonesia,False,False,True,103.177.153.121
+103.134.220.122:1080,Indonesia,Yogyakarta,Sleman,PT GLOBAL MEDIA PRATAMA SOLUSINDO,,AS138810 PT Global Media Pratama Solusindo,False,False,True,103.134.220.122
+190.43.92.72:999,Peru,Tacna,Tacna,Telefonica Del Peru,PE-TDPERX11-LACNIC,AS6147 INTEGRATEL PERÚ S.A.A.,False,False,False,190.43.92.72
+36.50.92.164:8080,Indonesia,West Java,Rancamulya,PT Ring Media Nusantara,PT Data Multimedia Network,AS141642 PT Ring Media Nusantara,False,False,True,36.50.92.140
+182.52.113.84:443,Thailand,Bangkok,Bangkok,TOT Public Company Limited,Addresses for,AS23969 TOT Public Company Limited,False,False,True,182.52.113.84
+103.162.16.74:8080,Indonesia,Central Java,Pati,PT Mega Data Perkasa,PT Mega Data Perkasa,AS141636 PT Mega Data Perkasa,False,False,True,103.162.16.7
+103.86.117.222:8080,Indonesia,East Java,Lenteng,PT Link Data Sumber Barokah,PT Link Data Sumber Barokah,AS150552 PT Link Data Sumber Barokah,False,False,False,103.86.116.234
+103.178.3.137:8818,Indonesia,West Java,Majalengka,RSTNET,,AS141077 RSTNET,False,False,True,103.173.162.95
+103.148.216.121:8080,Bangladesh,Dhaka Division,Narayanganj,Little Boys,,AS140226 Little Boys. Net,False,False,True,103.148.216.116
+103.55.22.236:8080,Indonesia,North Sumatra,Kisaran,PT General Media Network,PT General Media Network,AS150490 PT General Media Network,False,False,True,103.55.22.117
+190.242.46.51:999,Colombia,Valle del Cauca Department,Cali,Liberty Networks De Colombia,Harinera Pardo S.A,AS262191 LIBERTY NETWORKS DE COLOMBIA S.A.S,False,False,True,190.242.46.51
+152.231.25.52:999,Colombia,Valle del Cauca Department,Yotoco,Colombiatel Telecomunicaciones,Colombiatel Telecomunicaciones,AS266877 COLOMBIATEL TELECOMUNICACIONES,False,False,False,152.231.25.52
+123.20.131.191:8080,Vietnam,Ho Chi Minh,Ho Chi Minh City,VietNam Post and Telecom Corporation,Vietnam Posts and Telecommunications Group,AS45899 VNPT Corp,False,False,False,123.20.131.191
+103.188.169.93:8080,Indonesia,Jakarta,Utan,PT Lintas Jaringan Nusantara,PT Trinity Telekomunikasi Indonesia,AS58821 PT Lintas Jaringan Nusantara,False,False,True,38.58.114.183
+182.253.40.25:8080,Indonesia,East Java,Surabaya,BIZNET,,AS17451 BIZNET NETWORKS,False,False,True,182.253.40.25
+45.174.248.16:999,Mexico,Michoacán,Morelia,Wifmax S.A de C.V.,Wifmax S.A de C.V,AS265582 Wifmax S.A de C.V.,False,False,True,45.174.249.2
+38.194.250.66:999,Mexico,Guanajuato,Comonfort,Cogent Communications,IENTC S de RL de CV,AS28458 IENTC S DE RL DE CV,False,False,True,38.194.250.66
+45.118.35.169:8080,India,Tamil Nadu,Kallakurichi,Infonet Comm Enterprises,Imperial Communication Entrepreneurs PVT LTD,AS134032 INFONET COMM ENTERPRISES,False,False,True,45.118.35.169
+179.1.137.178:999,Colombia,Nariño,Tumaco,IP TECHNOLOGIES,Internexa S.a. E.S.P,AS267788 IP TECHNOLOGIES S.A.S.,False,False,False,179.1.137.178
+91.126.244.112:8080,Spain,Catalonia,Barcelona,Adamo Telecom Iberia S.A Catalonia,Adamo Telecom Iberia S.A.U,AS35699 Adamo Telecom Iberia S.A.,False,False,True,91.126.244.112
+181.78.82.147:999,Colombia,Bogota D.C.,Bogotá,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,181.78.82.147
+179.1.182.28:999,Colombia,Tolima Department,Ataco,Internexa S.a. E.S.P,INTERCOMM DE NARIÑO,AS18678 INTERNEXA S.A. E.S.P,False,False,True,179.1.182.27
+187.245.214.242:999,Mexico,Chiapas,Las Margaritas,"Mega Cable, S.A. de C.V.","Mega Cable, S.A. de C.V.","AS13999 Mega Cable, S.A. de C.V.",False,False,False,206.135.43.2
+45.149.24.194:3128,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,IPbnb LLC,AS216472 High Speed For Internet Services L.L.C,False,False,False,45.149.24.194
+103.117.108.59:8080,Bangladesh,Dhaka Division,Narayanganj,I Link Internet Service (I.T),,AS137935 I Link Internet Service,False,False,True,103.117.108.56
+190.131.205.150:999,Colombia,Departamento de Bolívar,Cartagena,Liberty Networks De Colombia S.A.S,Inmobiliaria Ospina Y CIA,AS262191 LIBERTY NETWORKS DE COLOMBIA S.A.S,False,False,True,190.131.205.150
+103.82.246.15:6080,Indonesia,East Java,Wedoro,PT Master Star Network,PT Aswatama Jaya Mandiri,AS142370 PT Master Star Network,False,False,True,103.82.246.17
+67.206.213.202:3120,Puerto Rico,San Juan,San Juan,Liberty Mobile Puerto Rico Inc.,Liberty Mobile Puerto Rico Inc,AS11992 Liberty Mobile Puerto Rico Inc.,False,False,True,67.206.213.202
+85.237.39.139:8080,Russia,Penza Oblast,Kuznetsk,PJSC Rostelecom,PJSC Rostelecom,AS12389 PJSC Rostelecom,False,False,True,85.237.39.139
+103.251.153.75:8282,Indonesia,East Java,Ponorogo,APEXNET,PT. Adisesha Palladium Interchange,"AS45305 Lintas Data Prima, PT",False,False,True,103.251.153.75
+103.66.47.87:8080,Indonesia,West Java,Bogor,PT Iconmedia Lintas Nusantara,PT Iconmedia Lintas Nusantara,AS23694 PT Iconmedia Lintas Nusantara,False,False,True,157.20.220.53
+41.93.63.66:8080,Tanzania,Dar es Salaam Region,Dar es Salaam,Tanzania Education And Research Network,Tanzania Education And Research Network,AS37182 Tanzania Education And Research Network,False,False,True,41.93.63.66
+49.146.130.71:8082,Philippines,Western Visayas,Bacolod City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,False,49.146.130.71
+119.92.188.29:8080,Philippines,Calabarzon,City of Muntinlupa,Philippine Long Distance Telephone Co.,Holcim Philippines,AS9299 Philippine Long Distance Telephone Company,False,False,True,119.92.188.29
+102.38.13.8:18000,Libya,Tripoli,Tripoli,Giga for Telecommunication and Technology Limited,GKL,AS328539 Giga for Telecommunication and Technology Limited,False,False,True,102.38.13.9
+177.234.217.45:999,Ecuador,Pichincha,Quito,Ufinet Panama S.A.,,AS52468 UFINET PANAMA S.A.,False,False,True,177.234.217.42
+116.204.166.51:8080,Turkey,Hatay,Antakya,High Speed For Internet Services L.L.C,High Speed,AS213791 XeniaGroup SRL,False,False,True,116.204.166.51
+113.53.29.74:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,113.53.29.74
+131.221.43.249:8080,Colombia,Casanare Department,Támara,CABLE & TV YOPAL S.A.S (INTERNET INALÁMBRICO),,AS272992 CABLE & TV YOPAL S.A.S (INTERNET INALÁMBRICO),False,False,True,186.96.102.83
+1.10.248.236:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,1.10.248.236
+103.130.182.85:8080,Indonesia,Jakarta,Jakarta,PT SUPRA BOGA INDONESIA,,AS58369 PT. Fiber Networks Indonesia,False,False,True,103.130.182.85
+102.68.128.210:8080,Libya,Tripoli,Tripoli,"LTT Autonomous System, Tripoli Libya",Rawafed,AS21003 General Post and Telecommunication Company (GPTC),False,False,True,102.68.128.206
+190.108.82.244:999,Peru,Piura,Piura,Internexa Peru S.A,Teleredes Peru S.A.C,AS18678 INTERNEXA S.A. E.S.P,False,False,True,190.108.82.244
+87.76.138.148:8080,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,False,87.76.138.148
+45.115.253.30:82,India,Haryana,Faridabad,Elxire IT Services Pvt. Ltd,Elxire IT Services Pvt. Ltd.,AS153252 ELXIRE,False,False,True,45.115.253.30
+202.180.21.213:80,Indonesia,West Java,Bekasi,PT. HIPERNET INDODATA,Hypernet,AS38758 PT. HIPERNET INDODATA,False,False,True,202.180.21.210
+190.61.37.142:999,Honduras,Copán Department,La Entrada,Ufinet Panama S.A.,"Ufinet Honduras, S. A",AS52468 UFINET PANAMA S.A.,False,False,True,190.61.37.142
+103.130.61.60:8081,Indonesia,West Java,West Bandung Regency,Fastama,,AS138079 PT. Fiqran Solusindo Mediatama,False,False,True,103.130.61.60
+177.234.217.82:999,Ecuador,Pichincha,Quito,Ufinet Panama S.A.,,AS52468 UFINET PANAMA S.A.,False,False,True,177.234.217.83
+188.191.18.66:15212,Russia,Krasnodar Krai,Sochi,CrimeaCom South LLC,CrimeaCom South LLC,AS28761 CrimeaCom South LLC,False,False,True,188.191.18.66
+103.179.218.14:8080,Indonesia,Banten,Kampunglistrik,WIMATE,,AS141596 PT Wistel Teknologi Solusi,False,False,True,103.179.218.14
+38.194.246.34:999,Mexico,Guanajuato,Los Ramírez,Cogent Communications,IENTC S de RL de CV,AS28458 IENTC S DE RL DE CV,False,False,True,206.135.47.106
+113.192.2.24:8081,Indonesia,East Java,Situbondo,PT Merak Lintas Nusantara,PT Merak Lintas Nusantara,AS152061 PT Merak Lintas Nusantara,False,False,False,113.192.2.24
+102.0.30.170:8090,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,False,102.0.30.170
+201.150.116.3:999,Mexico,Hidalgo,Tetepango,Hulux Telecomunicaciones,Yesenia Ramirez Garcia,AS265587 HULUX TELECOMUNICACIONES,False,False,True,201.150.118.82
+177.234.211.63:999,Ecuador,Guayas,Naranjal,VUELATECHNOLOGY,Negocios Y Telefonia Nedetel S.A,AS272954 VUELATECHNOLOGY S.A.S.,False,False,True,177.234.211.39
+206.135.20.94:999,Mexico,Oaxaca,San Pablo Huitzo,GTT Americas,Ientc S De RL De CV,AS28458 IENTC S DE RL DE CV,False,False,False,206.135.20.94
+103.189.254.18:8080,Indonesia,East Java,Surabaya,PT Lintas Daya Nusantara,Lintasdaya,AS149915 PT Lintas Daya Nusantara,False,False,True,103.189.254.18
+157.66.50.55:8080,Indonesia,West Java,Cikampek,PT BARAYA TELEKOMUNIKASI INDONESIA,PT BARAYA TELEKOMUNIKASI INDONESIA,AS152438 PT BARAYA TELEKOMUNIKASI INDONESIA,False,False,True,157.66.50.55
+193.33.157.74:8080,Syria,Aleppo Governorate,Aleppo,High Speed For Internet Services L.L.C,Enflow B.V,AS216472 High Speed For Internet Services L.L.C,False,False,False,213.247.41.58
+103.136.82.252:83,India,Jharkhand,Ranchi,Protoact Digital Network Pvt. Ltd,Protoact Digital Network Pvt Ltd,AS137678 Protoact Digital Network Pvt. Ltd.,False,False,True,103.117.203.222
+103.66.148.86:9999,Pakistan,Punjab,Sialkot,Sambrial Cable Network,Sambrial Cable,AS142647 Nasstec Airnet Networks Private Limited,False,False,True,103.66.148.86
+103.147.134.79:8082,Indonesia,East Java,Waru,PT.MURNI MAKMUR ABADI,,AS139963 PT.MURNI MAKMUR ABADI,False,False,True,103.147.134.79
+78.189.185.136:3310,Turkey,Istanbul,Ümraniye,Turk Telekomunikasyon Anonim Sirketi,Turk Telekomunikasyon A.S,AS47331 TTNet A.S.,False,False,False,78.189.185.136
+190.109.126.44:1010,Argentina,Cordoba,Córdoba,Internet Cordoba S.A.S,,AS270099 INTERNET CORDOBA S.A.S,False,False,True,190.109.124.16
+203.175.103.201:8080,Indonesia,Central Java,Margasari,PT. Mitra Kita Brilian,PT. Mitra Kita Brilian,AS152014 PT. Mitra Kita Brilian,False,False,True,203.175.103.201
+161.118.152.153:8118,South Korea,Seoul,Seoul,Oracle Corporation,Oracle Cloud Infrastructure (ap-seoul-1),AS31898 Oracle Corporation,False,True,True,161.118.152.153
+126.209.53.120:8082,Philippines,National Capital Region,Manila,Infinivan Incoporated,APNIC,AS135607 Infinivan Incorporated,False,False,False,126.209.53.120
+45.198.20.224:8080,Indonesia,West Java,Bekasi,PT IKHLAS CIPTA TEKNOLOGI,,AS140457 PT Ikhlas Cipta Teknologi,False,False,True,45.198.20.224
+124.106.122.97:8086,Philippines,Central Luzon,Peñaranda,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,124.106.122.97
+103.155.199.101:8080,Indonesia,West Java,Sumedang,PT Lintas Jaringan Nusantara,PT Lintas Jaringan Nasional,AS58821 PT Lintas Jaringan Nusantara,False,False,False,103.155.199.101
+160.22.223.11:8097,Indonesia,Central Java,Purbalingga,PT Juara Network Tegal,,AS153063 PT Juara Network Tegal,False,False,True,160.22.223.15
+103.156.217.101:1111,Indonesia,Jakarta,Jakarta,PT. Meiwa Mold Indonesia,,AS58369 PT. Fiber Networks Indonesia,False,False,True,103.156.217.101
+62.213.13.54:3128,Russia,Samara Oblast,Samara,Rostelecom networks,JSC VolgaTelecom Samara branch,AS12389 PJSC Rostelecom,False,False,True,62.213.13.54
+206.135.66.54:999,Mexico,México,Xala,GTT Americas,Ientc S De RL De CV,AS28458 IENTC S DE RL DE CV,False,False,True,206.135.66.54
+177.234.217.85:999,Ecuador,Pichincha,Quito,Ufinet Panama S.A.,,AS52468 UFINET PANAMA S.A.,False,False,True,177.234.217.83
+45.231.220.120:999,Mexico,Baja California,Tijuana,Distrokom S De RL De CV,Distrokom S De RL De CV,AS28424 DISTROKOM S DE RL DE CV,False,False,False,45.231.223.250
+103.81.65.77:8080,Indonesia,Lampung,Bandar Lampung,QIUNET,,AS136055 PT Queen Network Nusantara,False,False,True,103.81.64.42
+27.123.222.193:8080,Indonesia,Jakarta,Jakarta,FIBERNET,,AS58369 PT. Fiber Networks Indonesia,False,False,True,27.123.222.193
+157.15.211.48:8080,Indonesia,Banten,Serang,PT Gaisar Teknologi Bersama,PT Gaisar Teknologi Bersama,AS152393 PT Gaisar Teknologi Bersama,False,False,True,157.15.211.48
+160.22.24.74:8082,Indonesia,Central Java,Kudus,PT Giga Media Internet,,AS152800 PT Giga Media Internet,False,False,True,160.22.24.74
+103.253.246.49:8080,Bangladesh,Barisal Division,Burirchar,Innovative Online Ltd.,Innovative Online Ltd,AS38562 Innovative Online Limited,False,False,False,103.253.246.49
+103.133.24.75:8080,Indonesia,West Java,Bekasi,PT PHATRIA INTI PERSADA,,AS138130 PT PHATRIA INTI PERSADA,False,False,True,103.133.24.75
+45.7.67.158:999,Mexico,Hidalgo,Zacualtipán,Maysnet SA De CV,,AS270143 MAYSNET SA DE CV,False,False,True,45.7.67.151
+125.25.167.129:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,125.25.167.129
+103.162.16.7:8080,Indonesia,Central Java,Kajen,PT Mega Data Perkasa,PT Mega Data Perkasa,AS141636 PT Mega Data Perkasa,False,False,True,103.162.16.7
+154.88.136.182:999,Dominican Republic,Santiago Province,Santiago de los Caballeros,"DOMINICAN CABLE GROUP DCG, S.R.L.",Dominican Telecom Prime DTP SRL,"AS64126 DOMINICAN TELECOM PRIME, DTP, S.R.L.",False,False,True,154.88.136.182
+185.125.103.230:3128,Russia,Moscow,Moscow,xorek.cloud International LTD,xorek.cloud International LTD,AS210644 AEZA INTERNATIONAL LTD,False,True,False,185.125.103.230
+152.231.25.54:999,Colombia,Valle del Cauca Department,Yotoco,Colombiatel Telecomunicaciones,Colombiatel Telecomunicaciones,AS266877 COLOMBIATEL TELECOMUNICACIONES,False,False,False,152.231.25.50
+180.191.231.19:8082,Philippines,Central Visayas,Talisay City,Globe Telecom,,AS4775 Globe Telecoms,False,False,True,122.3.33.175
+110.74.195.34:25,Cambodia,Phnom Penh,Phnom Penh,"EZECOM CO., LTD.",EZECOM limited,"AS38901 EZECOM CO., LTD.",False,False,True,110.74.195.34
+103.48.71.34:82,India,Telangana,Hyderabad,Country Online Services PVT LTD,Country Online Services PVT LTD,AS136290 Country Online Services PVT LTD,False,False,True,103.48.71.34
+103.174.236.88:8080,Indonesia,West Java,Karangampel,PT Global Erasiber Teknologi,Gesitnet,AS147106 PT Global Erasiber Teknologi,False,False,True,103.174.236.88
+177.10.202.115:35452,Brazil,Paraíba,Campina Grande,ISPTEC Sistemas de Comunicação Eireli,Mercadinho Provisao Ltda,AS263025 ISPTEC Sistemas de Comunicação Eireli,False,False,True,177.10.202.115
+139.255.94.122:39635,Indonesia,Jakarta,North Jakarta,PT. LINKNET,,AS9905 Linknet ASN,False,False,True,139.255.94.122
+113.53.29.48:8080,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,113.53.29.48
+161.22.32.31:8080,Venezuela,Táchira,San Antonio del Táchira,TOP COMUNICATIONS ESTEGIA C.A.,TOP COMUNICATIONS ESTEGIA C.A,AS267789 TOP COMUNICATIONS ESTEGIA C.A.,False,False,True,161.22.32.31
+190.123.83.137:999,Argentina,Cordoba,Río Cuarto,Pogliotti & Construcciones S.A.,Pogliotti & Construcciones S.A,AS52444 Pogliotti & Pogliotti Construcciones S.A.,False,False,True,190.123.83.62
+58.147.186.214:3125,Indonesia,West Kalimantan,Mempawah,PT. Transhybrid Communication,,AS24534 PT. Transhybrid Communication,False,False,True,58.147.189.111
+74.62.179.122:8080,United States,California,Anaheim,Charter Communications Inc,Spectrum,AS20001 Charter Communications Inc,False,False,True,74.62.179.122
+181.204.81.178:999,Colombia,Risaralda Department,Pereira,EPM Telecomunicaciones S.A. E.S.P.,Colombia Móvil,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,True,181.204.81.178
+38.211.68.74:999,Colombia,Cauca Department,Popayán,Cogent Communications,Colombianet,AS269804 SEPCOM COMUNICACIONES SAS,False,False,True,45.167.125.221
+160.25.155.85:8080,Indonesia,West Java,Kuningan,Indonesia Network Information Center,PT Kuning Media Nusantara,AS153511 PT Kuning Media Nusantara,False,False,True,160.25.155.1
+203.192.217.6:8080,India,Maharashtra,Pune,Entire In2Cable,Indusind Media And Communication Ltd.,AS17665 ONEOTT INTERTAINMENT LIMITED,False,False,True,203.192.217.6
+45.5.57.58:999,Peru,Lima Province,Lima,GLOBAL FIBER PERÚ S.A.C,Universidad Peruana Los Andes,AS266757 SATELITAL TELECOMUNICACIONES S.A.C,False,False,False,45.5.57.57
+41.203.76.166:8080,Nigeria,Lagos,Lagos,Glo1 Enterprisez,,AS37148 Globacom Limited,False,False,True,41.203.76.166
+14.248.84.131:8080,Vietnam,Hanoi,Hanoi,VNPT,Vietnam Posts and Telecommunications Group,AS45899 VNPT Corp,False,False,True,14.248.84.131
+182.52.136.62:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,182.52.136.62
+181.78.95.30:999,Paraguay,Asuncion,Asunción,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,181.78.95.30
+181.78.95.217:999,Paraguay,Asuncion,Asunción,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,False,181.78.95.216
+180.180.217.53:80,Thailand,Bangkok,Bang Khun Thian,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,180.180.217.53
+163.61.245.9:8080,Indonesia,West Kalimantan,Kota Sambas,PT NAOMI AURORA TEKNOLOGI,Indonesia Network Information Center,AS153664 PT NAOMI AURORA TEKNOLOGI,False,False,False,163.61.245.9
+207.248.0.193:999,Chile,O'Higgins Region,Rancagua,Grupo Metrowan Telecom SPA,Grupo Metrowan Telecom SPA,AS64139 GRUPO METROWAN TELECOM SPA,False,False,True,207.248.0.193
+45.232.211.130:999,Chile,Santiago Metropolitan,El Bosque,Nanotik Telecomunicaciones SPA,Inversiones Francisco Lillo E.I.R.L,AS271846 NANOTIK TELECOMUNICACIONES SPA,False,False,True,45.232.211.130
+103.113.3.25:8080,Indonesia,Banten,South Tangerang,Diskominfo Tangerang Selatan,,AS137342 DISKOMINFO TANGERANG SELATAN,False,False,True,103.113.3.22
+103.180.127.60:3125,Indonesia,Jakarta,Jakarta,PT Alam Media Data,Amdnet,AS149374 PT Alam Media Data,False,False,True,103.180.127.60
+161.246.52.57:3128,Thailand,Bangkok,Nong Chok,King Mongkut's Institute of Technology Ladkrabang,King Mongkut's Institute of Technology Ladkrabang,AS9486 King Mongkut's Institute of Technology Ladkrabang,False,False,False,161.246.52.57
+217.24.245.58:8079,Albania,Tirana,Tirana,ONE ALBANIA SH.A.,Test13,AS42313 ONE ALBANIA SH.A.,False,False,True,217.24.245.58
+38.191.204.97:999,Colombia,Meta Department,Villavicencio,Hola Telecomunicacines Colombia S.A.S,,AS273134 HOLA TELECOMUNICACINES COLOMBIA S.A.S,False,False,False,16.221.194.180
+189.240.205.130:8080,Mexico,Veracruz,El Viejón Nuevo,Uninet S.A. de C.V.,Uninet S.A. de C.V,AS8151 Uninet S.A. de C.V.,False,False,False,189.240.205.130
+115.78.135.4:3334,Vietnam,Ho Chi Minh,Ho Chi Minh City,VIETELftth,,AS7552 Viettel Group,False,False,True,115.78.135.4
+103.146.17.148:8080,Bangladesh,Dhaka Division,Sonargaon,Md. Shohag Mia,,AS139841 STAR COMMUNICATION,False,False,True,103.146.17.150
+79.98.32.105:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,False,213.247.41.58
+190.60.60.37:8080,Colombia,Departamento de Bolívar,María la Baja,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,190.60.60.37
+103.138.185.17:84,India,Rajasthan,Rāwatbhāta,Mahrth Internet Service Private Limited,Mahrth Internet Service Private Limited,AS138772 Mahrth Internet Service Private Limited,False,False,True,103.138.185.2
+183.89.202.45:8081,Thailand,Buriram,Nang Rong,Triple T Broadband Public Company Limited,Triple T Broadband Public Company Limited,AS45758 Advanced Wireless Network Company Limited,False,False,True,183.89.202.45
+201.4.64.246:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,201.4.64.246
+119.92.251.193:8082,Philippines,Metro Manila,Quezon City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,False,119.92.251.193
+157.10.156.155:1111,Indonesia,West Java,Kresek,PT Singki Media Telekomunikasi,PT Singki Media Telekomunikasi,AS152089 PT Singki Media Telekomunikasi,False,False,True,157.10.156.155
+124.217.0.75:8082,Philippines,Central Visayas,Cebu City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,124.217.0.75
+181.209.125.189:999,Argentina,Buenos Aires,Benavídez,ARSAT - Empresa Argentina de Soluciones Satelitales S.A,Globalweb S.R.L,AS52361 ARSAT - Empresa Argentina de Soluciones Satelitales S.A.,False,False,True,181.209.125.186
+103.138.185.81:84,India,Rajasthan,Rāwatbhāta,Mahrth Internet Service Private Limited,Mahrth Internet Service Private Limited,AS138772 Mahrth Internet Service Private Limited,False,False,True,103.138.185.2
+190.12.150.244:999,Ecuador,Esmeraldas,Quininde,Servitelconet Cia. Ltda.,Onetelecom Cia.ltda,AS271795 ONETELECOM CIA.LTDA.,False,False,True,190.12.150.244
+201.4.68.80:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,201.4.68.80
+103.81.195.150:3125,Indonesia,West Java,Parung,PT Rtiga Global Media,,AS59150 PT Rtiga Global Media,False,False,True,103.81.195.150
+45.71.114.146:999,Ecuador,Guayas,Guayaquil,Ufinet Panama S.A.,Nedetel S.A,AS52468 UFINET PANAMA S.A.,False,False,True,45.71.114.146
 131.221.43.162:4040,Colombia,Casanare Department,Yopal,CABLE & TV YOPAL S.A.S (INTERNET INALÁMBRICO),CABLE & TV YOPAL S.A.S (INTERNET INALÁMBRICO),AS272992 CABLE & TV YOPAL S.A.S (INTERNET INALÁMBRICO),False,False,False,131.221.43.162
-181.209.107.154:999,Argentina,Formosa,Riacho He-He,ARSAT - Empresa Argentina de Soluciones Satelitales S.A,Imperio Verde SRL,AS52361 ARSAT - Empresa Argentina de Soluciones Satelitales S.A.,False,False,True,181.209.107.156
-103.173.72.34:1111,Indonesia,West Java,Cikarang,PT Eyza Kausa Sinergi Abadi,PT Eyza Kausa Sinergi Abadi,AS147113 PT Eyza Kausa Sinergi Abadi,False,False,True,103.173.72.3
-103.245.16.133:8080,Indonesia,West Java,Bekasi,PT Quantum Tera Network,PT Honeycom Kreasi Pratama,AS46023 PT Quantum Tera Network,False,False,True,103.245.16.133
-103.51.205.94:8080,Indonesia,Central Java,Karanganyar,"Lintas Data Prima, PT",CV Redjo Pawiro,"AS45305 Lintas Data Prima, PT",False,False,True,103.51.205.94
-103.124.138.70:8090,Indonesia,West Java,Pasarkemis,Global Media Data Prima,,AS138089 PT.Global Media Data Prima,False,False,True,103.124.138.70
-175.100.34.177:8080,Cambodia,Phnom Penh,Phnom Penh,"VIETTEL (CAMBODIA) PTE., LTD","Viettel (cambodia) Pte., Ltd.",AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.,False,False,True,175.100.34.177
-103.6.251.240:8080,Bangladesh,Dhaka Division,Dhaka,Shahjahan Kabir,,AS150330 Breeze Online,False,False,True,103.6.250.45
-103.76.91.110:8080,Indonesia,West Java,Bekasi,PT Kampung Dua Net,PT Kampung Dua Net,AS150242 PT Kampung Dua Net,False,False,False,103.76.91.110
-191.44.91.60:8080,France,Île-de-France,Paris,High Speed For Internet Services L.L.C,IPbnb LLC,AS216472 High Speed For Internet Services L.L.C,False,False,True,193.33.157.81
-117.240.151.205:8080,India,National Capital Territory of Delhi,New Delhi,Bharat Sanchar Nigam Ltd,NIB,AS9829 National Internet Backbone,False,False,True,117.240.151.205
-181.119.86.182:999,Colombia,Antioquia,San Jerónimo,IFX Networks Argentina S.R.L,"UFINET COLOMBIA, S. A",AS52468 UFINET PANAMA S.A.,False,False,True,181.119.86.177
-103.68.215.57:8181,Indonesia,West Java,Sepatan,PT Media Grasi Internet,PT Media Grasi Internet,AS150517 PT Media Grasi Internet,False,False,True,103.68.215.57
-103.189.110.50:8082,Indonesia,West Java,Banjaran,Morizt ID,Morizt,AS149749 Morizt ID,False,False,True,103.189.110.184
-103.66.44.34:8080,Indonesia,West Java,Bogor,PT Iconmedia Lintas Nusantara,PT Iconmedia Lintas Nusantara,AS23694 PT Iconmedia Lintas Nusantara,False,False,True,103.66.47.2
-116.204.166.4:8080,Turkey,Hatay,Antakya,High Speed For Internet Services L.L.C,High Speed,AS213791 XeniaGroup SRL,False,False,True,116.204.166.4
-20.33.10.79:9480,South Africa,Gauteng,Johannesburg,Microsoft Corporation,Microsoft Azure Cloud (southafricanorth),AS8069 Microsoft Corporation,False,True,True,20.33.10.79
-45.136.34.161:12350,Spain,Murcia,San Pedro del Pinatar,"AVATEL TELECOM, SA","AVATEL TELECOM, SA","AS200845 AVATEL TELECOM, SA",False,False,False,45.136.34.161
-177.53.154.219:999,Peru,Lima Province,Lima,Moreno Yanoc Nemias Bernardo,Moreno Yanoc Nemias Bernardo,AS270007 MORENO YANOC NEMIAS BERNARDO,False,False,True,38.159.166.123
-103.247.23.228:8080,Indonesia,West Java,Bekasi,PT wifian Solution,,AS58485 WIFIAN ID,False,False,True,103.247.23.228
-202.179.69.216:58080,India,Maharashtra,Pune,Ankhnet,Ankhnet Informations Pvt. Ltd.,AS138311 Limerick Technologies Pvt Ltd,False,False,True,202.179.69.217
+177.234.217.46:999,Ecuador,Pichincha,Quito,Ufinet Panama S.A.,,AS52468 UFINET PANAMA S.A.,False,False,True,177.234.217.42
+160.20.38.226:3125,Indonesia,West Java,Indramayu,PT SAMUDRA DIGITAL NETWORK,PT SAMUDRA DIGITAL NETWORK,AS152767 PT SAMUDRA DIGITAL NETWORK,False,False,False,160.20.38.226
+187.110.232.118:8080,Brazil,Ceará,Fortaleza,DB3 SERVICOS DE TELECOMUNICACOES S.A,DB3 SERVICOS DE TELECOMUNICACOES S.A,AS28598 DB3 SERVICOS DE TELECOMUNICACOES S.A,False,False,True,187.110.232.118
+1.20.101.33:80,Thailand,Ubon Ratchathani,Phibun Mangsahan,TOT Public Company Limited,TOT Mobile Co LTD,AS23969 TOT Public Company Limited,False,False,True,1.20.101.33
+103.146.38.119:1111,Indonesia,West Java,Karawang,MEDIASOLUSISUKSES,,AS142393 PT Media Solusi Sukses,False,False,True,103.146.38.119
+181.232.190.121:999,Dominican Republic,Santo Domingo Province,Santo Domingo Este,Airtime Technology SRL,Airtime Technology SRL,AS271935 AIRTIME TECHNOLOGY SRL,False,False,True,185.27.144.210
+116.204.166.39:8080,Turkey,Hatay,Antakya,High Speed For Internet Services L.L.C,High Speed,AS213791 XeniaGroup SRL,False,False,True,116.204.166.39
+36.64.18.91:80,Indonesia,West Java,Depok,Telekomunikasi Indonesia,,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.64.18.91
+88.135.210.179:8080,Ukraine,Ivano-Frankivsk Oblast,Ivano-Frankivsk,Uteam LTD,Uteam LTD,AS49125 Uteam LTD,False,False,True,88.135.210.179
+181.78.195.136:999,Ecuador,Guayas,Naranjito,Ufinet Panama S.A.,Negocios Y Telefonia Nedetel S.A,AS52468 UFINET PANAMA S.A.,False,False,True,205.235.1.36
+141.94.22.37:3128,France,Hauts-de-France,Gravelines,OVH SAS,OVH,AS16276 OVH SAS,False,True,True,141.94.22.37
+103.156.75.169:8181,Indonesia,Bali,Gianyar,PT Trika Global Media,PT Trika Global Media,AS141082 PT Trika Global Media,False,False,True,103.156.74.36
+180.191.143.6:8085,Philippines,Central Luzon,Talavera,Globe Telecom,,AS4775 Globe Telecoms,False,False,True,180.191.143.6
+138.117.13.65:999,Argentina,Santa Cruz,28 de Noviembre,Tamayo Magda Judith,Tamayo Magda Judith,AS272964 TAMAYO MAGDA JUDITH,False,False,True,179.40.47.204
+125.26.23.50:3128,Thailand,Phang Nga,Khao Lak,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,False,125.26.23.50
+202.179.95.174:58080,India,Maharashtra,Mumbai,Ankhnet,Ankhnet Informations Pvt. Ltd.,AS138296 Juweriyah Networks Private Limited,False,False,True,202.179.95.174
+36.64.18.91:8080,Indonesia,West Java,Depok,Telekomunikasi Indonesia,,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.64.18.91
+116.80.49.76:6000,Japan,Tokyo,Shinjuku,InfoSphere,"NTTPC Communications, Inc","AS2514 NTT PC Communications, Inc.",False,False,True,116.80.49.76
+154.73.29.65:8080,Libya,Tripoli,Tripoli,Rawafed,,AS21003 General Post and Telecommunication Company (GPTC),False,False,True,154.73.28.75
+182.52.113.105:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,Addresses for,AS23969 TOT Public Company Limited,False,False,True,182.52.113.105
+89.175.174.213:8080,Russia,Moscow,Moscow,Mobile TeleSystems PJSC,Svetoservis TeleMeshanika,AS8359 MTS PJSC,True,False,True,89.175.174.210
+102.0.35.122:8080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,False,102.0.35.122
+101.255.150.198:8080,Indonesia,Jakarta,North Jakarta,PT Remala Abadi,,AS38511 PT Remala Abadi,False,False,False,101.255.150.198
+103.238.232.70:8080,Indonesia,West Java,Citeureup,PT Digital Netcom Solution,PT Digital Netcom Solution,AS151540 PT Digital Netcom Solution,False,False,True,103.238.232.70
+181.119.111.59:999,Guatemala,San Marcos,El Quetzal,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,181.119.111.59
+103.176.96.178:8090,Indonesia,Jakarta,Jakarta,PT Global Sarana Elektronika,PT Global Sarana Elektronika,AS147131 PT Global Sarana Elektronika,False,False,True,103.176.96.178
+38.7.22.165:999,Mexico,Michoacán,Ciudad Hidalgo,Internet Telefonia Y TV De Michoacan SA De CV,,AS28398 INTERNET TELEFONIA Y TV DE MICHOACAN SA DE CV,False,False,True,38.7.22.165
+45.43.60.220:8080,Japan,Tokyo,Tokyo,Zenlayer Inc,UCLOUD,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,False,True,True,45.43.60.220
+102.68.128.217:8080,Libya,Tripoli,Tripoli,"LTT Autonomous System, Tripoli Libya",Rawafed,AS21003 General Post and Telecommunication Company (GPTC),False,False,True,102.68.128.205
+190.94.199.241:999,Venezuela,Distrito Federal,Caracas,IFX Networks Venezuela C.A.,IFX Networks Venezuela C.A,AS8053 IFX Networks Venezuela C.A.,False,False,True,45.168.174.204
+52.173.28.127:8080,United States,Iowa,Des Moines,Microsoft Corporation,Microsoft Azure Cloud (centralus),AS8075 Microsoft Corporation,False,True,True,40.113.234.46
+103.213.131.169:1080,Indonesia,Jakarta,Jakarta,PT. MNC Kabel Mediacom,,AS55701 PT. Usaha Adisanggoro,False,False,False,103.213.131.169
+103.141.70.18:8080,Bangladesh,Mymensingh Division,Rupsi,Md Mokbul Hossain,,AS139326 Digital One Broadband Internet Service,False,False,True,103.141.70.48
+192.58.98.210:8080,Indonesia,Banten,South Tangerang,PT Sinergi Jaringan Telekomunikasi,PT Sinergi Jaringan Telekomunikasi,AS142202 PT Sinergi Jaringan Telekomunikasi,False,False,False,192.58.98.210
+38.76.251.238:999,Dominican Republic,Santo Domingo Province,Santo Domingo Oeste,Cogent Communications,Linkzone SRL,"AS274105 LINKZONE, S.R.L.",False,False,True,38.76.251.234
+103.147.211.34:8080,Indonesia,Jakarta,Jakarta,PT Global Visi Vindici,PT Global Visi Vindici,AS150544 PT Global Visi Vindici,False,False,True,103.147.211.14
+126.209.2.2:8081,Philippines,Metro Manila,Manila,Infinivan Incorporated,Airfiber Tiaong,AS135607 Infinivan Incorporated,False,False,True,126.209.2.2
+41.139.144.185:8090,Kenya,Nairobi County,Nairobi,Safaricom Limited,Safaricom Limited,AS37061 Safaricom Limited,False,False,False,41.139.144.185
+201.139.183.210:999,Mexico,Puebla,Puebla City,Computadoras y Servicios Especiales SA de CV,"Telecomunicaciones Autónomas Sin Límite, S.A. de C.V",AS28387 Computadoras y Servicios Especiales SA de CV,False,False,True,201.139.183.210
+101.96.98.138:8080,Vietnam,Hanoi,Hanoi,NetNam Corporation,NETNAM,AS24173 Netnam Company,False,False,True,101.96.98.138
+36.50.112.174:8070,Indonesia,West Java,Bandung,MYREPUBLIC,,AS63859 PT. Eka Mas Republik,False,False,True,36.50.112.174
+175.106.14.126:3128,Indonesia,Jakarta,Jakarta,Quantum Dist POP GC,,AS46023 PT Quantum Tera Network,False,False,True,175.106.14.126
+110.34.8.110:8080,Nepal,Bagmati Province,Kathmandu,Subisu Cablenet,,"AS4007 Subisu Cablenet (Pvt) Ltd, Baluwatar, Kathmandu, Nepal",False,False,True,110.34.13.4
+38.194.253.83:999,Mexico,Guanajuato,Apaseo el Alto,Cogent Communications,IENTC S de RL de CV,AS28458 IENTC S DE RL DE CV,False,False,True,38.194.253.83
+180.191.234.82:8080,Philippines,Davao Region,Davao City,Globe Telecom,,AS4775 Globe Telecoms,False,False,True,180.191.233.145
+38.19.43.106:999,Colombia,Bogota D.C.,Bogotá,Super Redes S.A.S,,AS270075 SUPER REDES S.A.S,False,False,True,38.19.43.106
+180.149.232.117:311,Bangladesh,Barisal Division,Gaurnadi,Digi Jadoo Broadband Ltd,Digi Jadoo Broadband Ltd,AS131464 Digi Jadoo Broadband Ltd,False,False,False,103.69.150.167
+102.0.21.22:8080,Kenya,Nairobi County,Nairobi,Airtel KE Mobile & Fixed Internet,,AS36926 Airtel Networks Kenya Limited,False,False,True,102.0.21.22
+124.158.186.254:8080,Indonesia,Jakarta,Jakarta,PT Jala Lintas Media,,AS55685 PT Jala Lintas Media,False,False,True,202.51.209.106
+103.123.64.234:3128,Indonesia,Jakarta,East Jakarta,CEPATNET,,AS131111 PT Mora Telematika Indonesia,False,False,True,103.123.64.234
+203.175.103.193:8080,Indonesia,West Java,Luragung Tonggoh,PT. Mitra Kita Brilian,PT. Mitra Kita Brilian,AS152014 PT. Mitra Kita Brilian,False,False,True,203.175.103.193
+38.199.250.2:999,Mexico,Hidalgo,Pueblo Hidalgo,MAYSNET S.A. de C.V,MAYSNET S.A. de C.V,AS270143 MAYSNET SA DE CV,False,False,True,200.71.111.49
+203.172.136.211:8080,Thailand,Bangkok,Bangkok,Ministry of Education - EMISC,Ministry of Education - EMISC,AS23974 Ministry of education,False,False,True,101.109.179.107
+103.31.133.102:8080,Indonesia,Jakarta,Utan,PT Arthatama Adhiprima Persada,,AS131749 PT. Arthatama Adhiprima Persada,False,False,True,103.31.133.102
+103.242.104.150:8080,Indonesia,West Java,Karawang,PT Lintas Jaringan Nusantara,PT Lintas Jaringan Nusantara,AS58821 PT Lintas Jaringan Nusantara,False,False,True,103.242.104.150
+27.123.254.114:8082,Bangladesh,Mymensingh Division,Mymensingh,Kazi Sazzad Hossain T/A Millennium Computers & Networking,Millennium Computers & Networking,AS134113 Kazi Sazzad Hossain T/A Millennium Computers & Networking,False,False,False,27.123.253.222
+203.14.18.246:8080,Indonesia,Lampung,Metro,PT Izzinet Metro Multimedia,PT Izzinet Metro Multimedia,AS152084 PT Izzinet Metro Multimedia,False,False,True,203.14.18.246
+103.131.19.51:8080,Indonesia,East Java,Bilo,PT Global Media Data Prima,,AS138089 PT.Global Media Data Prima,False,False,True,103.131.19.51
+186.97.192.59:999,Colombia,Antioquia,Medellín,EPM Telecomunicaciones S.A. E.S.P.,Colombia Móvil,AS13489 UNE EPM TELECOMUNICACIONES S.A.,False,False,True,186.97.192.59
+203.171.115.116:8080,Afghanistan,Sar-e Pol Province,Sozmah Qal'ah,Etisalat Afghan,ISP Customers VOIP MZR,AS131284 Etisalat Afghan,False,False,True,203.171.115.116
+116.204.166.204:8080,Turkey,Hatay,Antakya,High Speed For Internet Services L.L.C,High Speed,AS213791 XeniaGroup SRL,False,False,True,116.204.166.204
+187.190.58.152:80,Mexico,Sinaloa,Culiacán,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,True,187.190.58.152
+103.168.148.129:8080,Indonesia,East Nusa Tenggara,Kupang,PT Skala Jaringan Indonesia,PT Skala Jaringan Indonesia,AS142350 PT Skala Jaringan Indonesia,False,False,True,103.168.148.129
+103.48.70.29:84,India,Telangana,Hyderabad,Country Online Services PVT LTD,Country Online Services PVT LTD,AS136290 Country Online Services PVT LTD,False,False,True,103.48.70.27
+103.125.174.83:8080,Indonesia,North Sumatra,Sunggal,PT Trinity Teknologi Nusantara,CV. JO TECHNOLOGY,AS139415 PT Trinity Teknologi Nusantara,False,False,True,103.125.174.83
+190.97.243.2:999,Venezuela,Lara,Carora,Viginet C.A,,AS263703 VIGINET C.A,False,False,True,190.97.243.22
+36.66.180.186:8080,Indonesia,Central Java,Surakarta,PT. Telekomunikasi Indonesia,,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.66.180.186
+118.137.63.115:8080,Indonesia,East Java,Surabaya,Linknet-Fastnet ASN,FastNet768,AS23700 Linknet-Fastnet ASN,False,False,True,118.137.63.115
+193.43.140.101:8080,Syria,Rif-dimashq,Zākīyah,Syrian Telecom,Wafa Telecom J.S.C,AS29256 STE PDN Internal AS,False,False,True,193.43.140.101
+78.131.59.191:8080,Hungary,Budapest,Budapest,DIGI,,AS20845 2Connect Telecommunications Infrastructure & Network Services Ltd.,False,False,False,78.131.59.191
+89.251.21.144:8080,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,ipbnb,AS216472 High Speed For Internet Services L.L.C,False,False,True,89.251.21.144
+103.176.97.24:8082,Indonesia,Jakarta,Jakarta,PT Global Sarana Elektronika,PT Global Sarana Elektronika,AS147131 PT Global Sarana Elektronika,False,False,False,103.176.97.24
+103.80.214.107:8181,Indonesia,East Java,Sidoarjo,PT Redi Revolusi Digital Solusi,PT Redi Revolusi Digital Solusi,AS153092 PT Redi Revolusi Digital Solusi,False,False,True,103.149.239.75
+186.3.76.227:999,Ecuador,Guayas,Guayaquil,Telconet S.A,Clientes Quininde,AS27947 Telconet S.A,False,False,True,186.3.76.226
+67.20.129.199:8080,United States,South Carolina,Beaufort,"Hargray Communications Group, Inc.","Hargray Communications Group, Inc.","AS22646 Hargray Communications Group, Inc.",False,False,True,67.20.129.199
+192.147.114.47:1111,Indonesia,East Java,Surabaya,PT Global Asta Systelematika,Indonesia Network Information Center,AS154146 PT Global Asta Systelematika,False,False,True,192.147.114.47
+161.248.176.5:8080,India,Punjab,Firozpur,SNA INTERNET PRIVATE LIMITED,SNA Internet Private Limited,AS153302 SNA INTERNET PRIVATE LIMITED,False,False,True,161.248.176.2
+177.53.153.168:999,Peru,Lima Province,Lima,Moreno Yanoc Nemias Bernardo,Moreno Yanoc Nemias Bernardo,AS270007 MORENO YANOC NEMIAS BERNARDO,False,False,False,132.255.239.34
+188.132.150.249:8080,Turkey,Istanbul,Istanbul,High Speed For Internet Services L.L.C,Guneydogu Telekom Int. Bil. VE Ilt. Hiz. Tic. Ltd. STI,AS216472 High Speed For Internet Services L.L.C,False,False,True,188.132.150.249
+45.163.199.227:8083,Brazil,São Paulo,Turiúba,Odete A dos Santos ME,Odete A dos Santos ME,AS268565 Odete A dos Santos ME,False,False,True,45.163.196.50
+151.242.116.35:8080,Singapore,North West,Singapore,PT Perwira Media Solusi,PT Perwira Media Solusi,AS211407 AS Perwira Media,False,False,True,36.70.152.59
+165.16.58.130:8080,Libya,Tripoli,Tripoli,Aljeel Aljadeed For Technology,Aljeel Aljadeed Technology,AS37284 Aljeel Aljadeed For Technology,False,False,False,165.16.58.130
+179.125.61.201:8080,Brazil,São Paulo,Urânia,Wconect Wireless Informatica LTDA - ME,Wconect Wireless Informatica LTDA - ME,AS263633 Wconect Wireless Informatica LTDA - ME,False,False,True,179.125.61.201
+157.20.38.7:8181,Indonesia,Riau,Pekanbaru,PT Sinyal Khatulistiwa Network,PT Sinyal Khatulistiwa Network,AS152388 PT Sinyal Khatulistiwa Network,False,False,True,157.20.38.2
+103.179.253.43:8181,Indonesia,West Java,Cibinong,PT Pusaka Kreasi Mandiri,PT Pusaka Kreasi Mandiri,AS149350 PT Pusaka Kreasi Mandiri,False,False,True,103.179.253.43
+178.124.195.80:8080,Belarus,Minsk City,Minsk,Republican Unitary Telecommunication Enterprise Beltelecom,Uchrejdenie Brestskoe Oblastnoe Upravlenie Ministerstva PO CHS RB Brest,AS6697 Republican Unitary Telecommunication Enterprise Beltelecom,False,False,True,178.124.195.80
+179.49.113.230:999,Honduras,Cortés Department,San Pedro Sula,Asociacion De Servicio De Internet S. De RL,Maldonado Network,AS262234 ASOCIACION DE SERVICIO DE INTERNET S. DE RL.,False,False,True,190.61.37.142
+79.98.32.72:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,79.98.32.72
+196.251.193.116:8084,South Africa,North West,Brits,Info-Gro (PTY) Ltd,Infogro DSL,AS37403 Info-Gro (PTY) Ltd,False,False,True,196.251.193.116
+95.85.24.83:8118,The Netherlands,North Holland,Amsterdam,"DigitalOcean, LLC",Digital Ocean,"AS14061 DigitalOcean, LLC",False,True,True,95.85.24.83
+103.126.87.125:8090,Indonesia,Central Java,Trucuk,PT. Rasi Bintang Perkasa,Rasibintang,AS138109 PT. Rasi Bintang Perkasa,False,False,True,103.126.87.125
+45.5.57.121:3128,Peru,Lima Province,Lima,GLOBAL FIBER PERÚ S.A.C,Cable Sistemas TV Peru SAC,AS266757 SATELITAL TELECOMUNICACIONES S.A.C,False,False,False,45.5.57.114
+45.174.168.10:999,Mexico,Hidalgo,Tulancingo,Telecomunicaciones Otomies,Wiiki Networks S De R.l. De C.V,AS265579 TELECOMUNICACIONES OTOMIES,False,False,True,45.174.171.138
+45.198.20.223:8080,Indonesia,West Java,Bekasi,PT IKHLAS CIPTA TEKNOLOGI,,AS140457 PT Ikhlas Cipta Teknologi,False,False,True,45.198.20.223
+186.249.185.41:3128,Brazil,Ceará,Fortaleza,VAS Freitas Servicos de Internet Ltda,NET ONDA SERVICOS DE INTERNET LTDA,AS262532 NET ONDA SERVICOS DE INTERNET LTDA,False,False,False,186.249.185.41
+45.198.11.147:8080,Indonesia,Central Java,Colomadu,PT Jaringan Lintas Artha,,AS142386 PT JARINGAN LINTAS ARTHA,False,False,True,45.198.11.147
+180.180.156.92:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,180.180.156.92
+201.219.194.118:8080,Colombia,Magdalena Department,Zona Bananera,ITELKOM,ITELKOM,AS262215 ITELKOM,False,False,True,186.159.114.74
+192.147.114.23:3127,Indonesia,East Java,Surabaya,PT Global Asta Systelematika,Indonesia Network Information Center,AS154146 PT Global Asta Systelematika,False,False,True,192.147.114.23
+36.92.199.158:8080,Indonesia,West Java,Bekasi,PT. Telekomunikasi Indonesia,,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.92.199.158
+201.4.68.243:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,201.4.68.243
+195.62.50.209:8080,Turkey,Istanbul,Istanbul,High Speed For Internet Services L.L.C,hiperonline iletisim hizmetleri san. tic. ltd. sti,AS216472 High Speed For Internet Services L.L.C,False,False,True,195.62.50.209
+103.146.54.25:8080,Bangladesh,Dhaka Division,Tongi,Md. Sohel,,AS139850 Hi-Tec Enterprise,False,False,True,103.146.54.174
+206.42.16.94:8080,Brazil,Ceará,Fortaleza,Brisanet Prestacao De Servicos De Internet Ltda,Brisanet Prestacao De Servicos De Internet Ltda,AS28126 BRISANET SERVICOS DE TELECOMUNICACOES S.A,False,False,True,206.42.16.94
+170.0.201.254:8080,Brazil,Ceará,Fortaleza,Carlos Henrique Santos de Oliveira ME,Linktop Telecom,AS263427 Carlos Henrique Santos de Oliveira ME,False,False,False,170.0.201.254
+122.54.212.18:8070,Philippines,Metro Manila,Mandaluyong,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,False,180.194.217.140
+212.175.50.85:8085,Turkey,Şanlıurfa,Sanliurfa,Turk Telekomunikasyon Anonim Sirketi,Sonet Internet Erisim Hizmetleri Sanayi VE Ticaret Limited,AS9121 Turk Telekomunikasyon Anonim Sirketi,False,False,True,212.175.50.85
+45.196.223.124:999,Colombia,Valle del Cauca Department,Cali,Ultranet Colombia,Ultranet Colombia S.A.,AS274310 ULTRANET COLOMBIA S.A.S.,False,False,False,45.196.223.122
+103.48.68.126:83,India,Telangana,Hyderabad,Country Online Services PVT LTD,Country Online Services PVT LTD,AS136290 Country Online Services PVT LTD,False,False,True,103.48.68.126
+186.5.94.207:999,Ecuador,Manabí,Manta,Telconet S.A,MINTEL,AS27947 Telconet S.A,False,False,True,186.5.94.207
+202.73.27.116:1080,Indonesia,West Java,Cicurug,PT. Usaha Adisanggoro,Indonesia Network Information Center,AS55701 PT. Usaha Adisanggoro,False,True,True,202.73.27.116
+177.234.226.83:1994,Ecuador,Pichincha,Quito,Ufinet Panama S.A.,Negocios Y Telefonia Nedetel S.A,AS52468 UFINET PANAMA S.A.,False,False,True,177.234.226.83
+59.153.82.236:8080,Indonesia,Jakarta,North Jakarta,ATSINDO,,AS56233 PT Asia Teknologi Solusi,False,False,True,59.153.82.236
+103.46.8.85:8080,Indonesia,Bali,Denpasar,PT JARINGANKU SARANA NUSANTARA,PT Jaringanku Sarana Nusantara Malang,AS64300 PT JARINGANKU SARANA NUSANTARA,False,False,True,103.46.8.85
+116.80.46.251:6000,Japan,Tokyo,Shinjuku,InfoSphere,"NTTPC Communications, Inc","AS2514 NTT PC Communications, Inc.",False,False,True,116.80.46.251
+185.167.120.183:8080,Russia,Moscow,Moscow,Maloe Innovacionnoe Predpriyatie Bonch IT LLC,Bonch Office LAN,AS207056 Maloe Innovacionnoe Predpriyatie Bonch IT LLC,False,False,True,185.167.120.182
+103.172.42.221:1111,Indonesia,West Java,Cikampek,PT Media Solusi Sukses,PT Media Solusi Sukses,AS142393 PT Media Solusi Sukses,False,False,True,150.107.104.170
+182.52.136.70:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,182.52.136.70
+27.147.28.73:8080,Taiwan,New Taipei City,Xindian District,"Extra-Lan Technologies Co., LTD",cgnet,"AS18429 Extra-Lan Technologies Co., LTD",False,False,True,27.147.28.73
+38.210.179.108:999,Mexico,Hidalgo,Alfajayucan,Jair Lozano / Intercom Internet,Jair Lozano / Intercom Internet,AS272405 Jair Lozano,False,False,True,38.210.179.190
+45.71.114.149:999,Ecuador,Guayas,Guayaquil,Ufinet Panama S.A.,Nedetel S.A,AS52468 UFINET PANAMA S.A.,False,False,True,45.71.114.146
+204.199.139.75:999,Chile,Santiago Metropolitan,Isla de Maipo,Ingbell Chile SPA,Cirion Technologies Solutions,AS273237 INGBELL CHILE SPA,False,False,True,204.199.139.75
+190.60.48.139:999,Colombia,Santander Department,Barrancabermeja,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,206.62.161.177
+103.145.176.162:8080,Indonesia,Banten,South Tangerang,PT. Indonesia Comnets Plus,,AS9341 PT INDONESIA COMNETS PLUS,False,False,True,103.145.176.162
+210.201.86.72:8080,Taiwan,Taipei,Banqiao,Far EasTone Telecommunication,"Far EasTone Telecommunication Co., Ltd.",AS7482 Asia Pacific On-line Service Inc.,False,False,True,210.201.86.73
+4.227.234.133:80,United States,Virginia,Boydton,Microsoft Corporation,Microsoft Azure Cloud (eastus),AS8075 Microsoft Corporation,False,True,False,4.227.234.133
+93.55.126.190:8080,Italy,Sicily,Porto Empedocle,Fastweb Networks,,AS12874 Fastweb SpA,False,False,False,93.55.126.162
+201.186.41.170:999,Chile,Los Lagos Region,Castro,Telefonica del Sur S.A.,Telefonica del Sur S.A,AS14117 Telefonica del Sur S.A.,False,False,True,201.186.41.171
+103.134.27.129:8080,Bangladesh,Dhaka Division,Dhaka,Md Abdur Rouf,Stardust Telecom Ltd.,AS137967 Digicon Telecommunication Ltd,False,False,True,116.204.148.31
+38.137.232.153:999,Venezuela,Distrito Federal,Caracas,CORPORACIÓN GALA IT C.A,CORPORACIÓN GALA IT C.A,"AS263767 CORPORACIÓN GALA IT, C.A.",False,False,True,38.137.232.78
+103.188.50.82:3127,Indonesia,West Java,Jatiwangi,PRIMACOM,,AS133815 PT Primacom Interbuana,False,False,True,103.188.50.82
+162.255.110.24:8080,United States,Washington,Richland,Desert Winds Wireless,Desert Winds Wireless Inc,AS54755 Desert Winds Wireless Inc,False,False,True,104.36.233.5
+103.138.27.125:8080,Bangladesh,Dhaka Division,Dhaka,HelloTech Limited,Hello Tech Limited,AS134153 Xplore Net BD,False,False,False,103.96.104.122
+104.36.236.101:8080,United States,Washington,Kennewick,Desert Winds Wireless,Desert Winds Wireless Inc,AS54755 Desert Winds Wireless Inc,False,False,True,104.36.233.5
+103.189.223.9:8080,Indonesia,West Java,Kresek,PT. WIKAPLUS GLOBAL NUSANTARA,PT. WIKAPLUS GLOBAL NUSANTARA,AS149881 PT. WIKAPLUS GLOBAL NUSANTARA,False,False,False,103.189.223.252
+148.230.212.70:8080,Mexico,Mexico City,Cuauhtémoc,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V","AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",False,False,True,148.230.212.70
+180.191.142.94:8081,Philippines,Central Luzon,Santa Rita,Globe Telecom,,AS4775 Globe Telecoms,False,False,False,180.191.142.94
+36.92.140.113:8080,Indonesia,Jakarta,North Jakarta,PT. Telekomunikasi Indonesia,Telekomunikasi Indonesia,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.92.140.113
+45.198.11.164:9191,Indonesia,Central Java,Colomadu,PT Jaringan Lintas Artha,,AS142386 PT JARINGAN LINTAS ARTHA,False,False,True,103.172.70.117
+206.135.53.53:999,Mexico,Hidalgo,Pachuca,GTT Americas,Ientc S De RL De CV,AS28458 IENTC S DE RL DE CV,False,False,True,206.135.53.53
+170.80.243.118:999,Mexico,Durango,Nuevo Ideal,TV CABLE DEL GUADIANA S.A DE C.V.,TV CABLE DEL GUADIANA S.A DE C.V,AS265525 TV CABLE DEL GUADIANA S.A DE C.V.,False,False,False,170.80.243.118
+177.93.36.153:999,Colombia,Putumayo Department,Puerto Asís,TV AZTECA SUCURSAL COLOMBIA,TV AZTECA SUCURSAL COLOMBIA,AS262186 TV AZTECA SUCURSAL COLOMBIA,False,False,True,177.93.36.155
+103.158.210.24:8090,Indonesia,East Java,Babat,DIGITNET,,AS136121 PT Digital Media Telematika,False,False,True,202.154.18.24
+1.4.141.80:8080,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,1.4.141.80
+103.181.255.105:8080,Indonesia,Central Java,Kudus,PT Giga Digital Nusantara,CV Langit Bersama,AS141145 PT Giga Digital Nusantara,False,False,True,103.181.255.102
+103.172.23.190:1080,Indonesia,Central Java,Batang,PT Tujuhlangit Lintas Nusantara,PT Tujuhlangit Lintas Nusantara,AS147127 PT Tujuhlangit Lintas Nusantara,False,False,True,103.172.23.190
+45.198.11.95:9191,Indonesia,Central Java,Colomadu,PT Jaringan Lintas Artha,,AS142386 PT JARINGAN LINTAS ARTHA,False,False,False,103.172.70.133
+88.119.139.237:53281,Lithuania,Klaipėda County,Klaipėda,Telia Lietuva,"Telia Lietuva, AB","AS8764 Telia Lietuva, AB",False,False,True,88.119.139.237
+103.175.84.6:80,Indonesia,Central Java,Kartasura,Proxy-registered,,AS147117 PT Blackfaos Data Nusantara,False,False,True,103.175.84.6
+27.124.81.146:8080,Indonesia,West Java,Pamulang,PT. JAWA POS NATIONAL NETWORK MEDIALINK,,AS9341 PT INDONESIA COMNETS PLUS,False,False,True,27.124.81.146
+45.167.124.133:999,Colombia,Cauca Department,Popayán,Sepcom Comunicaciones SAS,Sepcom Comunicaciones,AS269804 SEPCOM COMUNICACIONES SAS,False,False,True,45.167.124.134
+103.124.226.80:3128,Bangladesh,Mymensingh Division,Netrakona,Level3,,AS58682 Level3 Carrier Ltd.,False,False,True,103.124.226.80
+103.156.75.41:8181,Indonesia,Bali,Ubud,PT Trika Global Media,PT Trika Global Media,AS141082 PT Trika Global Media,False,False,True,103.156.75.41
+49.48.105.117:8080,Thailand,Nakhon Ratchasima,Nakhon Ratchasima,Advanced Wireless Network Company Limited,Advanced Wireless Network Company Limited,AS45758 Advanced Wireless Network Company Limited,False,False,False,49.48.105.117
+190.109.22.229:999,Colombia,Departamento de Bolívar,Cartagena,Liberty Networks De Colombia S.A.S,Liberty Networks De Colombia,AS262191 LIBERTY NETWORKS DE COLOMBIA S.A.S,False,False,False,190.109.22.226
+103.178.3.0:8080,Indonesia,West Java,Majalengka,RSTNET,,AS141077 RSTNET,False,False,True,103.178.3.0
+180.191.233.145:8080,Philippines,Davao Region,Davao City,Globe Telecom,,AS4775 Globe Telecoms,False,False,True,180.191.233.145
+103.245.97.228:8889,Bangladesh,Rajshahi Division,Shibganj,OptiMax Communication Ltd,OptiMax Communication Ltd,AS141731 Max Hub Limited,False,False,True,103.245.97.228
+103.148.225.82:3128,Philippines,Calabarzon,Mauban,Rising Star Cable TV Services,Rising Star Cable TV Services,AS132054 Rising Star Cable TV Services,False,False,True,103.148.225.82
+113.160.241.196:19132,Vietnam,Hanoi,Hanoi,VietNam Post and Telecom Corporation,Vietnam Posts and Telecommunications Group,AS45899 VNPT Corp,False,False,True,113.160.241.196
+165.99.95.3:8080,Indonesia,West Java,Cicurug,PT Timeless Network Group,PT Timeless Network Group,AS153925 PT Timeless Network Group,False,False,False,165.99.95.11
+103.146.38.121:8086,Indonesia,West Java,Karawang,MEDIASOLUSISUKSES,,AS142393 PT Media Solusi Sukses,False,False,True,103.146.38.121
+103.188.168.239:8080,Indonesia,West Java,Karawang,PT Lintas Jaringan Nusantara,PT Trinity Telekomunikasi Indonesia,AS149725 PT Lintas Jaringan Nusantara,False,False,False,103.188.168.239
+103.147.134.203:8080,Indonesia,East Java,Probolinggo,PT.MURNI MAKMUR ABADI,,AS139963 PT.MURNI MAKMUR ABADI,False,False,True,103.147.134.203
+43.252.107.151:8080,Indonesia,East Java,Kediri,PT Lintas Data Prima,,"AS45305 Lintas Data Prima, PT",False,False,True,180.254.102.15
+178.83.168.2:999,Colombia,Bogota D.C.,Bogotá,TV&MÁS S.A.S,TVYMAS,AS273103 TV&MÁS S.A.S,False,False,False,38.191.42.154
+181.78.198.7:8080,Ecuador,Azuay,Cuenca,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,181.78.198.7
+58.84.16.214:1231,Malaysia,Putrajaya,Putrajaya,Extreme Broadband,Extreme Broadband,AS38182 Extreme Broadband - Total Broadband Experience,False,False,True,58.84.16.214
+160.22.221.29:8080,Indonesia,Central Java,Tegal,PT Tomihonk Network Nusantara,PT Tomihonk Network Nusantara,AS153145 PT Tomihonk Network Nusantara,False,False,False,160.22.221.29
+36.64.181.83:8080,Indonesia,Central Papua,Nabire,PT. Telekomunikasi Indonesia,,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.83.215.5
+188.190.177.47:8989,Ukraine,Khmelnytskyi Oblast,Khmelnytskyi,Global Technology Ukraine Ltd,MASTER,AS28773 Global Technologies of Ukraine LLC,False,False,True,188.190.177.47
+45.167.124.250:999,Colombia,Cauca Department,Popayán,Sepcom Comunicaciones SAS,Sepcom Comunicaciones,AS269804 SEPCOM COMUNICACIONES SAS,False,False,True,45.167.124.254
+45.183.236.181:8085,Brazil,Mato Grosso do Sul,Água Clara,Wlan Network Ltda,Wlan Network Ltda,AS269295 WLAN NETWORK LTDA,False,False,True,45.183.236.26
+79.98.32.90:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,79.98.32.90
+182.52.136.73:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,182.52.136.73
+157.15.139.55:8090,Indonesia,Central Java,Purworejo,PT Ring Media Nusantara,PT Data Multimedia Network,AS141642 PT Ring Media Nusantara,False,False,True,157.15.139.55
+200.126.94.179:999,Chile,Ñuble,Quirihue,Telefonica del Sur S.A.,Telefonica del Sur S.A,AS14117 Telefonica del Sur S.A.,False,False,True,200.126.94.179
+201.4.65.79:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,191.44.71.166
+103.178.41.46:9291,Indonesia,Central Java,Purwokerto,PT Cakrawala Media Data,PT Cakrawala Media Data,AS149321 PT Cakrawala Media Data,False,False,True,36.65.86.142
 154.127.83.187:3128,Niger,Niamey,Niamey,Societe Nigerienne des Telecommunications,BLR,AS37385 Societe Nigerienne des Telecommunications (SONITEL),False,False,False,154.127.83.187
+165.22.99.36:8011,Singapore,South West,Singapore,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,165.22.99.36
+38.9.2.64:8080,Australia,Victoria,Melbourne,URL Networks,URL Networks,AS56087 URL Networks,False,False,False,38.9.2.64
+103.151.17.201:8080,India,Maharashtra,Aurangabad,Riyaz Internet Service Private Limited,Riyaz Internet Service Private Limited,AS140113 Riyaz Internet Service Private Limited,False,False,True,103.151.17.42
+87.76.138.50:8080,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,False,87.76.138.50
+103.130.61.61:8081,Indonesia,West Java,West Bandung Regency,Fastama,,AS138079 PT. Fiqran Solusindo Mediatama,False,False,True,103.130.61.61
+113.53.29.159:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,113.53.29.159
+103.82.246.75:6080,Indonesia,West Java,Ciputat,PT Master Star Network,PT Aswatama Jaya Mandiri,AS142370 PT Master Star Network,False,False,True,103.82.246.75
+190.119.41.162:3128,Peru,Lima Province,Lima,America Movil Peru S.A.C.,America Movil Peru S.A.C,AS12252 America Movil Peru S.A.C.,False,False,True,190.43.17.182
+182.52.113.109:8080,Thailand,Bangkok,Bangkok,TOT Public Company Limited,Addresses for,AS23969 TOT Public Company Limited,False,False,True,182.52.113.109
+103.132.54.242:8182,Indonesia,Central Java,Kajen,PT. ADEAKSA INDO JAYATAMA,Dexa,AS138123 PT. ADEAKSA INDO JAYATAMA,False,False,True,103.132.54.242
+202.160.174.83:8080,India,Uttar Pradesh,Greater Noida,D2V-RIL,,AS45117 Ishan's Network,False,False,False,121.241.64.115
+209.14.112.98:999,Colombia,Risaralda Department,Apía,Cogent Communications,Azteca Comunicaciones Colombia S. A. S,AS262186 TV AZTECA SUCURSAL COLOMBIA,False,False,True,209.14.112.101
+116.80.49.152:6000,Japan,Tokyo,Shinjuku,InfoSphere,"NTTPC Communications, Inc","AS2514 NTT PC Communications, Inc.",False,False,True,116.80.49.152
+41.254.48.190:1976,Libya,Tripoli,Tripoli,LTT Network Backbone and POPs,Libyan Telecom and Technology,AS21003 General Post and Telecommunication Company (GPTC),False,False,True,41.254.48.190
+103.177.11.118:8080,Indonesia,East Java,Krajan Wetan Wonojoyo,PT Nalendra Gigantara Media,PT Nalendra Gigantara Media,AS147164 PT Nalendra Gigantara Media,False,False,True,103.177.11.107
+101.51.121.149:8080,Thailand,Surat Thani,Ko Samui,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,101.51.121.149
+103.213.129.214:8080,Indonesia,Jakarta,Jakarta,PT. MNC Kabel Mediacom,,AS131775 PT. Jupiter Jala Arta,False,False,False,36.74.115.162
+157.10.88.179:8080,Indonesia,West Java,Depok,PT Infonusa Teknologi Telekomunikasi Nusantara,Infonusanet,AS152082 PT Infonusa Teknologi Telekomunikasi Nusantara,False,False,True,157.10.88.179
+165.22.99.36:8010,Singapore,South West,Singapore,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,165.22.99.36
+177.234.217.44:999,Ecuador,Pichincha,Quito,Ufinet Panama S.A.,,AS52468 UFINET PANAMA S.A.,False,False,True,177.234.217.42
+181.188.203.40:999,Ecuador,Los Ríos,Montalvo,Ufinet Panama S.A.,Negocios Y Telefonia Nedetel S.A,AS52468 UFINET PANAMA S.A.,False,False,True,181.188.203.42
+180.191.229.218:8080,Philippines,Central Visayas,Talisay City,Globe Telecom,,AS4775 Globe Telecoms,False,False,True,49.145.128.156
+103.157.78.102:8080,Indonesia,Jakarta,Jakarta,PT Super Media Indonesia,Sminet,AS141114 PT Super Media Indonesia,False,False,True,103.157.78.102
+165.101.102.25:8088,Philippines,Metro Manila,Quezon City,iRateNet Solutions,iRateNet Solutions,AS154002 iRateNet Solutions,False,False,True,165.101.102.55
+112.203.55.165:8082,Philippines,Metro Manila,Quezon City,Philippine Long Distance Telephone Co.,,AS9299 Philippine Long Distance Telephone Company,False,False,False,112.203.50.232
+41.79.9.229:8080,Kenya,Nairobi County,Nairobi,Frontier Optical Networks Ltd,,AS37305 Frontier Optical Networks Ltd,False,False,True,41.79.9.229
+103.133.71.154:8484,Indonesia,West Java,Depok,PT Maxindo Mitra Solusi,PT Maxindo Teknologi Solusi,AS38320 PT Maxindo Mitra Solusi,False,False,False,103.133.71.154
+103.30.193.21:8080,Indonesia,Jakarta,South Jakarta,PT Telindo Flash Mediatama,,AS150257 PT Telindo Flash Mediatama,False,False,False,103.30.193.21
+190.235.208.63:8080,Peru,Huánuco Department,Puerto Inca,TDP-GRS,PE-TDP-GRS,AS6147 INTEGRATEL PERÚ S.A.A.,False,False,False,190.235.208.63
+103.190.62.137:3125,Indonesia,Jakarta,Jakarta,PT Retbizz Exabit Indonesia,PT Retbizz Exabit Indonesia,AS149898 PT Retbizz Exabit Indonesia,False,False,True,103.190.62.146
+122.54.120.79:8080,Philippines,Metro Manila,Makati City,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,122.54.120.79
+203.128.75.196:8080,Indonesia,West Java,Bekasi,Neuviz,,AS18103 Neuviz Net,False,False,True,203.128.75.194
+177.234.217.89:999,Ecuador,Pichincha,Quito,Ufinet Panama S.A.,,AS52468 UFINET PANAMA S.A.,False,False,True,177.234.217.83
+180.180.156.95:80,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,180.180.156.95
+38.211.25.242:8080,Indonesia,Bali,Denpasar,PT Putra Garsel Interkoneksi,,AS152032 PT Putra Garsel Interkoneksi,False,False,True,38.211.25.242
+38.156.233.78:999,Dominican Republic,Santo Domingo Province,Santo Domingo Este,"BITNET DOMINICANA, S.R.L","BITNET DOMINICANA, S.R.L","AS272882 BITNET DOMINICANA, S.R.L.",False,False,True,38.156.233.74
+200.59.191.27:999,Venezuela,Estado Trujillo,Trujillo,TotalCom Venezuela C.A.,TotalCom Venezuela C.A,AS264778 TotalCom Venezuela C.A.,False,False,True,154.59.56.73
+103.151.177.221:8080,Indonesia,Jakarta,Jakarta,PT JASAMARGA TOLLROAD OPERATOR,PT JASAMARGA TOLLROAD OPERATOR,AS140415 PT JASAMARGA TOLLROAD OPERATOR,False,False,True,101.255.120.50
+103.169.53.145:8080,India,Mizoram,Aizawl,Hyosec Solutions Private Limited,,AS141253 Hyosec Solutions Private Limited,False,False,True,103.169.53.145
+103.18.205.162:8080,Bangladesh,Dhaka Division,Dhaka,Circle Network,,AS134371 CIRCLE NETWORK BANGLADESH,False,False,True,103.18.205.162
+200.81.249.75:999,Argentina,Cordoba,Colonia Caroya,Ertach S.A,Telmex Argentina S.A,AS11664 Techtel LMDS Comunicaciones Interactivas S.A.,False,False,False,200.81.249.74
+103.179.181.253:8080,Bangladesh,Rajshahi Division,Rajshahi,Unique Online,Uniqueonline,AS149451 Unique Online,False,False,False,103.179.181.198
+202.137.117.211:8080,Philippines,Northern Mindanao,Cagayan de Oro,DC Tech Micro Services Inc.,DctecH Microservices Incorporated,AS38553 DC Tech Micro Services Inc.,False,False,False,202.137.117.211
+103.188.168.225:8080,Indonesia,West Java,Karawang,PT Lintas Jaringan Nusantara,PT Trinity Telekomunikasi Indonesia,AS149725 PT Lintas Jaringan Nusantara,False,False,True,103.188.168.225
+181.79.95.65:999,Colombia,Bogota D.C.,Bogotá,Ufinet Panama S.A.,UFINET,AS52468 UFINET PANAMA S.A.,False,False,True,181.79.95.65
+125.25.167.187:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,125.25.167.187
+195.175.29.38:9090,Turkey,Adana,Adana,Turk Telekomunikasyon A.S,TTnetTurkTelekom,AS9121 Turk Telekomunikasyon Anonim Sirketi,False,False,True,195.175.29.38
+131.222.213.79:8080,Türkiye,Istanbul,Istanbul,E Sim international LLC,E Sim international LLC,AS214095 E Sim international LLC,False,False,False,131.222.213.79
+101.255.120.77:8085,Indonesia,Jakarta,Central Jakarta,PT Remala Abadi,,AS38511 PT Remala Abadi,False,False,True,101.255.120.77
+175.100.35.103:8080,Cambodia,Phnom Penh,Phnom Penh,"VIETTEL (CAMBODIA) PTE., LTD","Viettel (cambodia) Pte., Ltd.",AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.,False,False,True,175.100.35.103
+181.119.84.122:8080,Colombia,Valle del Cauca Department,Cali,IFX Networks Argentina S.R.L,"UFINET COLOMBIA, S. A",AS52468 UFINET PANAMA S.A.,False,False,True,38.224.55.2
+154.18.255.115:1111,Indonesia,West Java,Karawang,PT Media Solusi Sukses,,AS142393 PT Media Solusi Sukses,False,False,True,154.18.255.115
+119.82.242.8:8080,Indonesia,East Java,Surabaya,Indonesia Network Information Center,,AS24521 PT. DATA Utama Dinamika,False,False,False,119.82.242.8
+119.93.207.214:8082,Philippines,Central Visayas,Apas,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,119.93.207.214
+103.204.46.2:8090,Indonesia,East Java,Pacitan,PT Wifa Lintas Data,Wifa,AS151585 PT Wifa Lintas Data,False,False,True,103.204.46.10
+202.148.13.182:8080,Indonesia,East Java,Mojosari,DNET-SBY,,AS38778 PT. Dutakom Wibawa Putra,False,False,True,202.148.13.182
+103.19.59.186:8080,Indonesia,East Java,Banyuwangi,BITSNET,,AS132637 PT BINA INFORMATIKA SOLUSI,False,False,False,103.19.59.186
+157.66.16.36:5568,Indonesia,West Java,Indramayu,PT Mitra Mandiri Network,PT Mitra Mandiri Network,AS136089 PT Mitra Mandiri Network,False,False,True,157.66.16.36
+103.142.255.227:8080,Indonesia,East Java,Madiun,PT.CITRA BERDIKARI NUSANTARA,,AS139381 PT.CITRA BERDIKARI NUSANTARA,False,False,True,103.142.255.227
+102.68.78.175:8080,Kenya,Nairobi County,Nairobi,Unwired Communications Ltd,Unwired Communications Ltd,AS328490 Unwired Communications Limited,False,False,True,102.68.78.175
+103.176.97.208:8082,Indonesia,Jakarta,Jakarta,PT Global Sarana Elektronika,PT Global Sarana Elektronika,AS147131 PT Global Sarana Elektronika,False,False,True,103.176.97.181
+38.121.212.134:999,Venezuela,Distrito Federal,Caracas,Cogent Communications,Galanet Solution C.A,AS266841 GALANET SOLUTION C.A.,False,False,True,38.121.212.134
+103.146.54.6:8080,Bangladesh,Dhaka Division,Tongi,Md. Sohel,,AS139850 Hi-Tec Enterprise,False,False,True,103.146.54.163
+103.175.202.190:8090,Indonesia,South Kalimantan,Batulicin,PT Ameera Mega Buana,PT Ameera Mega Buana,AS147118 PT Ameera Mega Buana,False,False,True,103.175.202.190
+103.172.42.37:1111,Indonesia,West Java,Karawang,PT Media Solusi Sukses,PT Media Solusi Sukses,AS142393 PT Media Solusi Sukses,False,False,True,103.172.42.37
+103.176.174.100:8080,Bangladesh,Dhaka Division,Mānikganj,Penta-Six Communication,Penta-Six Communication,AS149019 Penta-Six Communication,False,False,True,103.176.174.100
+160.22.200.60:8080,Indonesia,West Java,Karawang,PT Karangmukti Global Netmedia,,AS153070 PT Karangmukti Global Netmedia,False,False,True,160.22.200.60
+181.119.190.196:999,Honduras,El Paraíso Department,Las Trojes,Ufinet Panama S.A.,"Ufinet Honduras, S. A",AS52468 UFINET PANAMA S.A.,False,False,True,181.119.190.211
+198.12.37.6:8080,Argentina,Chaco,Barranqueras,Servicios y Telecomunicaciones S.A,Onsys,AS27988 Servicios y Telecomunicaciones S.A.,False,False,True,198.12.37.6
+113.160.235.248:19132,Vietnam,Hanoi,Hanoi,VietNam Post and Telecom Corporation,Vietnam Posts and Telecommunications Group,AS45899 VNPT Corp,False,False,True,113.160.235.248
+193.43.140.85:8080,Syria,Rif-dimashq,Zākīyah,Syrian Telecom,Wafa Telecom J.S.C,AS29256 STE PDN Internal AS,False,False,False,193.43.140.85
+103.172.70.17:9191,Indonesia,Central Java,Sragen,AZNET,,AS142386 PT JARINGAN LINTAS ARTHA,False,False,True,103.172.70.17
+213.169.33.12:8001,Bulgaria,Sofia-Capital,Sofia,A1 Bulgaria EAD,ESRI BULGARIA Network,AS8717 A1 Bulgaria EAD,False,False,True,213.169.33.7
+180.195.99.168:8081,Philippines,Calabarzon,Kawit,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Co,AS9299 Philippine Long Distance Telephone Company,False,False,True,180.195.99.168
+39.109.76.241:8080,Hong Kong,Kowloon,Hong Kong,Union FU WAH Digital Technology Limited,Union FU WAH Digital Technology Limited,AS149175 UNION FU WAH DIGITAL TECHNOLOGY LIMITED,False,False,True,39.109.76.241
+200.53.2.161:8403,Brazil,Paraíba,Taperoá,HQV INFORMATICA LTDA,HQV INFORMATICA LTDA,AS270296 HQV INFORMATICA LTDA,False,False,True,200.53.2.160
+185.65.247.133:48049,Ukraine,Kyiv City,Kyiv,Hosting Ukraine LTD,VPS,AS200000 Hosting Ukraine LTD,False,True,True,185.65.247.133
+91.103.212.92:3128,Russia,Moscow,Moscow,OOO WestCall Ltd,WestCall Ltd. &,AS8595 OOO WestCall Ltd.,False,False,False,91.103.212.92
+201.4.64.239:8080,Turkey,Adana,Adana,High Speed For Internet Services L.L.C,High Speed,AS216472 High Speed For Internet Services L.L.C,False,False,True,201.4.64.239
+163.52.18.238:8087,Philippines,Metro Manila,Makati City,United Eight Internet Exchange Systems Corporation,United Eight Internet Exchange Systems Corporation,AS154845 United Eight Internet Exchange Systems Corporation,False,False,False,163.52.18.234
+1.20.101.16:8080,Thailand,Ubon Ratchathani,Phibun Mangsahan,TOT Public Company Limited,TOT Mobile Co LTD,AS23969 TOT Public Company Limited,False,False,True,1.20.101.16
+103.189.116.20:8080,Indonesia,Central Java,Purwokerto,PT Callysta Total Solusindo,PT Callysta Total Solusindo,AS149878 PT Callysta Total Solusindo,False,False,True,103.189.116.20
+103.48.68.6:83,India,Telangana,Hyderabad,Country Online Services PVT LTD,Country Online Services PVT LTD,AS136290 Country Online Services PVT LTD,False,False,True,103.48.71.114
+180.232.127.250:3128,Philippines,Metro Manila,Manila,"Eastern Telecommunications Philippines, Inc.",DSL Network,"AS9658 Eastern Telecoms Phils., Inc.",False,False,True,126.52.134.42
+183.88.231.188:34599,Thailand,Bangkok,Bangkok,Triple T Broadband Public Company Limited,Triple T Broadband Public Company Limited,AS45758 Advanced Wireless Network Company Limited,False,False,True,183.88.231.188
+41.57.139.93:6060,South Africa,Gauteng,Pretoria,FTH Scr P10,,AS327688 Screamer Telecommunications,False,False,True,41.57.139.93
+45.136.34.161:12350,Spain,Murcia,San Pedro del Pinatar,"AVATEL TELECOM, SA","AVATEL TELECOM, SA","AS200845 AVATEL TELECOM, SA",False,False,False,45.136.34.161
+181.119.86.182:999,Colombia,Antioquia,San Jerónimo,IFX Networks Argentina S.R.L,"UFINET COLOMBIA, S. A",AS52468 UFINET PANAMA S.A.,False,False,True,181.119.86.177
+54.36.101.53:3128,France,Hauts-de-France,Gravelines,OVH SAS,OVH,AS16276 OVH SAS,False,True,True,54.36.101.53
+195.154.233.154:8156,France,Île-de-France,Paris,Scaleway SAS,ONLINE,AS12876 Scaleway SAS,False,True,True,195.154.233.154
+183.87.160.62:83,India,Maharashtra,Navi Mumbai,JPR Digital Pvt Ltd,JPR Digital Pvt. Ltd.,AS132220 JPR Digital Pvt. Ltd.,False,False,True,183.87.160.62
+103.154.224.227:8080,Indonesia,Jambi,Jambi City,MORATELINDONAP,,AS131111 PT Mora Telematika Indonesia,False,False,True,103.154.224.227
+124.121.177.26:8080,Thailand,Bangkok,Bangkok,TRUE,,AS17552 True Online,False,False,False,124.121.177.26
+112.203.209.102:8082,Philippines,Metro Manila,Quezon City,Philippine Long Distance Telephone Co.,,AS9299 Philippine Long Distance Telephone Company,False,False,False,112.202.253.95
+113.53.29.159:8080,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,113.53.29.159
+200.110.106.72:999,Mexico,Jalisco,Yahualica de González Gallo,Wistarip S De RL De CV,Wistarip S De RL De CV,AS265622 WISTARIP S DE RL DE CV,False,False,True,204.157.105.42
+36.88.150.66:8080,Indonesia,Jakarta,Jakarta,PT. Telekomunikasi Indonesia,Telekomunikasi Indonesia,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.88.150.66
+180.190.24.163:9999,Philippines,Metro Manila,Marikina City,Globe Telecom,,AS4775 Globe Telecoms,False,False,True,180.190.24.163
+45.177.16.135:999,Paraguay,Alto Paraná Department,Ciudad del Este,MSW S.A.,Cross Connect Paraguay S.A,AS267885 MSW S.A.,False,False,True,45.177.16.254
+200.110.218.11:999,Argentina,Buenos Aires,Guernica,CPS,CPS,AS11014 CPS,False,False,True,45.172.19.154
+201.20.79.182:8088,Brazil,Ceará,Fortaleza,DB3 SERVICOS DE TELECOMUNICACOES S.A,DB3 SERVICOS DE TELECOMUNICACOES S.A,AS28598 DB3 SERVICOS DE TELECOMUNICACOES S.A,False,False,True,201.20.79.182
+209.198.150.36:80,Yemen,Aden,Aden,Starlink Nrbiken1,,AS14593 Space Exploration Technologies Corporation,False,False,False,209.198.150.36
+189.1.236.200:3128,Hong Kong,Central and Western District,Hong Kong,Huawei-Cloud,,AS136907 HUAWEI CLOUDS,False,True,True,189.1.236.200
+38.156.238.96:999,Dominican Republic,Santo Domingo Province,Santo Domingo Este,"BITNET DOMINICANA, S.R.L","BITNET DOMINICANA, S.R.L","AS272882 BITNET DOMINICANA, S.R.L.",False,False,True,38.156.238.110
+122.54.137.5:8082,Philippines,Metro Manila,Manila,Philippine Long Distance Telephone Co.,Philippine Long Distance Telephone Company,AS9299 Philippine Long Distance Telephone Company,False,False,True,122.54.137.5
+160.236.18.110:8082,Indonesia,West Java,Garut,PT Arkanova Cipta Inovasi,PT Arkanova Cipta Inovasi,AS154729 PT Arkanova Cipta Inovasi,False,False,False,160.236.18.110
+103.49.166.145:83,India,Maharashtra,Pune,Nettvox Private Limited,NIXI,AS150572 Nettvox Private Limited,False,False,True,103.171.55.34
+182.52.136.39:80,Thailand,Bangkok,Bangkok,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,182.52.136.39
+180.180.156.111:8080,Thailand,Bangkok,Khwaeng Thung Song Hong,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,180.180.156.111
+194.87.244.192:80,Russia,Moscow,Moscow,MT FINANCE LLC,MT FINANCE LLC,AS214822 MT FINANCE LLC,False,True,True,194.87.244.192
+126.209.107.170:8082,Philippines,Central Luzon,Cavite,Infinivan Incorporated,Infinivan Wholesale,AS135607 Infinivan Incorporated,False,False,True,126.209.124.214
+103.147.135.18:8082,Indonesia,East Java,Gunungtengah,PT.MURNI MAKMUR ABADI,,AS139963 PT.MURNI MAKMUR ABADI,False,False,True,103.147.135.18
+149.50.228.113:8080,Türkiye,Istanbul,Istanbul,Veganet Teknolojileri VE Hizmetleri Limited Sirketi,Veganet Teknolojileri VE Hizmetleri Limited Sirketi,AS206119 Veganet Teknolojileri ve Hizmetleri LTD STI,False,False,False,149.50.228.114
+160.19.146.80:2022,Indonesia,West Java,Tasikmalaya,PT Taska Sarana Nusantara,PT Taska Sarana Nusantara,AS152775 PT Taska Sarana Nusantara,False,False,True,160.19.146.80
+157.15.1.188:8080,Indonesia,East Java,Ngawi,Gopalnet,,AS152769 PT Gopal Network Solusindo,False,False,False,157.15.1.181
+119.2.44.152:8080,Indonesia,West Java,Bogor,PT. Laxo Global Akses,,"AS38524 Laxo Global Akses, PT",False,False,True,119.2.44.152
+167.249.29.105:999,Chile,Santiago Metropolitan,Santiago,Grupo Metrowan Telecom SPA,,AS64139 GRUPO METROWAN TELECOM SPA,False,False,True,167.249.29.109
+110.44.115.83:8080,Nepal,Bagmati Province,Kathmandu,Vianet Communications Pvt. Ltd,NET COMMUNICATION PUBLIC LIMITED,AS45650 VIA NET COMMUNICATION LTD.,False,False,True,110.44.115.83
+168.228.140.145:999,Argentina,Santa Cruz,Caleta Olivia,Luciano Gabriel Chersanaz (Ubnet Datacenter),Luciano Gabriel Chersanaz (Ubnet Datacenter),AS264689 Luciano Gabriel Chersanaz (Ubnet Datacenter),False,True,True,168.228.141.54
+203.2.151.21:8080,Indonesia,West Java,Subang,PT BARAYA BARENG SADULUR,Indonesia Network Information Center,AS142043 PT BARAYA BARENG SADULUR,False,False,True,203.2.151.21
+38.52.223.107:999,Dominican Republic,Nacional,Santo Domingo,"TELECABLE DOMINICANO, S.A.",Telecable Dominicano S.A,"AS272112 TELECABLE DOMINICANO, S.A.",False,False,True,38.52.223.98
+45.149.24.140:8080,Turkey,Kilis,Kilis,High Speed For Internet Services L.L.C,IPbnb LLC,AS216472 High Speed For Internet Services L.L.C,False,False,True,45.149.24.140
+36.64.241.218:8080,Indonesia,Jakarta,Jakarta,PT. Telekomunikasi Indonesia,,AS7713 PT Telekomunikasi Indonesia,False,False,True,36.64.241.218
+38.171.255.232:999,Venezuela,Zulia,Maracaibo,Cogent Communications,"Corporacion Matrix TV, C.A.",AS61461 Airtek Solutions C.A.,False,False,True,38.171.255.232
+103.98.116.13:8181,Indonesia,South Sulawesi,Pinrang,TESOLCITYNET,,AS136820 PT. LISAR INTERNATIONAL NETWORKING,False,False,True,103.98.116.13
+167.172.250.185:999,United States,New Jersey,Clifton,"DigitalOcean, LLC","DigitalOcean, LLC","AS14061 DigitalOcean, LLC",False,True,True,167.172.250.185
+103.97.141.142:8080,Indonesia,West Java,Cianjur,PT Jembatan Data Pangrango,PT Apik Media Inovasi,AS141071 PT Jembatan Data Pangrango,False,False,True,103.97.141.142
+103.48.71.2:84,India,Telangana,Hyderabad,Country Online Services PVT LTD,Country Online Services PVT LTD,AS136290 Country Online Services PVT LTD,False,False,True,103.48.71.2
+157.10.97.153:8080,Indonesia,South Sumatra,Palembang,PT Lintas Jaringan Nusantara,PT Javas Digital Telekomunikasi,AS58821 PT Lintas Jaringan Nusantara,False,False,True,157.10.97.153
+182.160.107.42:12331,Bangladesh,Dhaka Division,Dhaka,Aamra Networks Limited,,"AS24323 aamra networks limited,",False,False,True,182.160.107.42
+190.94.245.234:8080,Venezuela,Distrito Federal,Caracas,IFX Networks Venezuela C.A.,IFX Networks Venezuela C.A,AS8053 IFX Networks Venezuela C.A.,False,False,False,190.201.49.63
+38.156.233.75:999,Dominican Republic,Santo Domingo Province,Santo Domingo Este,"BITNET DOMINICANA, S.R.L","BITNET DOMINICANA, S.R.L","AS272882 BITNET DOMINICANA, S.R.L.",False,False,True,38.156.233.74
+201.230.15.57:999,Peru,Lima region,Jesus Maria,Telefonica del Peru,PE-TDPERX6-LACNIC,AS6147 INTEGRATEL PERÚ S.A.A.,False,False,True,201.230.15.57
+103.169.72.231:57413,Indonesia,Jakarta,Jakarta,PT Maxindo Mitra Solusi,PT Ekakarya Graha Flora,AS38320 PT Maxindo Mitra Solusi,False,False,True,103.169.72.231
+210.8.69.106:808,Australia,New South Wales,Forest Lodge,AAPT Limited,AAPT Limited,AS7600 Escape.net,False,False,False,210.8.69.106
+160.22.134.73:1111,Indonesia,West Java,Pasarkemis,PT GALAXY SINERGI NETWORK,PT GALAXY SINERGI NETWORK,AS152810 PT GALAXY SINERGI NETWORK,False,False,True,160.22.134.73
+103.164.222.116:8080,Indonesia,Jakarta,Central Jakarta,PT iForte Global Internet,Solusinet,AS17995 PT iForte Global Internet,False,False,True,116.197.130.108
+163.52.215.250:8080,Indonesia,Riau,Siak Sri Indrapura,PT Rayunet Broadcast Solution,PT Rayunet Broadcast Solution,AS154123 PT Rayunet Broadcast Solution,False,False,False,163.52.215.250
+190.131.205.147:999,Colombia,Departamento de Bolívar,Cartagena,Liberty Networks De Colombia S.A.S,Inmobiliaria Ospina Y CIA,AS262191 LIBERTY NETWORKS DE COLOMBIA S.A.S,False,False,True,190.131.205.147
+202.169.50.254:8080,Indonesia,Jakarta,Jakarta,Biznet - PSN-NAP,,AS17451 BIZNET NETWORKS,False,False,False,139.255.86.50
+1.20.178.251:80,Thailand,Chon Buri,Pattaya,TOT Public Company Limited,TOT Mobile Co LTD,AS23969 TOT Public Company Limited,False,False,True,1.20.178.251
+78.9.232.205:8080,Poland,West Pomerania,Świnoujście,Netia SA,Netia,AS12741 Netia SA,False,False,True,78.9.232.205
+139.198.113.42:10023,Hong Kong,Kowloon,Hong Kong,Yunify Technologies Inc,Yunify Technologies Inc.,AS134366 Cloud Computing HK Limited,False,True,True,139.198.113.42
+106.51.185.233:8080,India,Karnataka,Bengaluru,ACT Fibernet,Atria Convergence Technologies Pvt. Ltd.,AS24309 Atria Convergence Technologies Pvt. Ltd. Broadband Internet Service Provider INDIA,False,False,True,106.51.185.233
+190.61.57.97:999,Colombia,Cundinamarca,Ricaurte,Ufinet Panama S.A.,,AS52468 UFINET PANAMA S.A.,False,False,True,181.78.170.201
+103.208.101.21:8080,Indonesia,Jakarta,South Jakarta,PT Tidar Lintas Nusa,,AS134648 PT Tidar Lintas Nusa,False,False,False,103.208.101.21
+182.53.143.200:8180,Thailand,Nakhon Pathom,Nakhon Pathom,TOT Public Company Limited,TOT Public Company Limited,AS23969 TOT Public Company Limited,False,False,True,182.53.143.200
+193.43.140.222:7890,Syria,Rif-dimashq,Zākīyah,Syrian Telecom,Wafa Telecom J.S.C,AS29256 STE PDN Internal AS,False,False,True,193.43.140.222
+103.165.157.107:8080,Indonesia,Central Java,Taman,MEGADATA-ISP,CV Sampurno,AS136873 MEGADATA-ISP,False,False,True,103.105.55.211
+20.33.10.79:80,South Africa,Gauteng,Johannesburg,Microsoft Corporation,Microsoft Azure Cloud (southafricanorth),AS8069 Microsoft Corporation,False,True,True,20.33.10.79
